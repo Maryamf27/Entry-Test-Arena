@@ -4,7 +4,7 @@
 import { spawn, spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
-import { startMock, requests, rpcCalls, questions, attempts, profileRows, INACTIVE_ID, STUDENT, SUBJECT_ID } from "./mock-supabase.mjs";
+import { startMock, requests, rpcCalls, questions, questionSubjectAssociations, attempts, profileRows, INACTIVE_ID, STUDENT, SUBJECT_ID, ENGLISH_SUBJECT_ID, ECAT_ENGLISH_SUBJECT_ID } from "./mock-supabase.mjs";
 
 const MOCK_PORT = 54399;
 const APP_PORT = 3199;
@@ -175,7 +175,25 @@ await check("unknown subject in database returns 404", async () => {
   const r = await get("/api/practice/questions?subject=chemistry");
   assert.equal(r.status, 404); assert.equal(json(r).error.code, "subject_not_found");
 });
-await check("ECAT and NAT subject keys resolve to separate question scopes", async () => {
+await check("ECAT English practice uses the 19 draft associations and excludes indirect speech", async () => {
+  const r = await get("/api/practice/questions?subject=ecat_english&limit=50");
+  assert.equal(r.status, 200);
+  const { data } = json(r);
+  assert.equal(data.count, 19);
+  assert.ok(data.questions.every((q) => q.subject_id === ENGLISH_SUBJECT_ID), "source MDCAT ownership remains intact");
+  assert.ok(data.questions.every((q) => !q.question.startsWith("Choose the correct indirect speech:")));
+  assert.equal(questionSubjectAssociations.length, 19);
+  assert.ok(questionSubjectAssociations.every((a) => a.status === "draft" && !a.is_active));
+  assert.equal(rpcCalls.at(-1).body.p_subject_id, ECAT_ENGLISH_SUBJECT_ID);
+});
+await check("MDCAT English practice remains source-subject compatible", async () => {
+  const r = await get("/api/practice/questions?subject=english&limit=50");
+  assert.equal(r.status, 200);
+  const { data } = json(r);
+  assert.equal(data.count, 20);
+  assert.ok(data.questions.every((q) => q.subject_id === ENGLISH_SUBJECT_ID));
+});
+await check("other ECAT and NAT subject keys resolve to separate question scopes", async () => {
   for (const subject of ["ecat_mathematics", "nat_ie_english"]) {
     rpcCalls.length = 0;
     const r = await get(`/api/practice/questions?subject=${subject}`);

@@ -1,0 +1,23 @@
+# Supplemental physics questions. References are existing verified chapter headings.
+
+@ ecat_physics-i-chapter-4
+E|A constant force of 25 N moves an object 4 m in the direction of the force. How much work is done?|100 J|29 J|80 J|125 J|Work is force times displacement in the force direction: 25 times 4 = 100 J.
+M|A 2 kg object starts from rest and gains 36 J of net work. What is its final speed?|6 m/s|3 m/s|sqrt(18) m/s|18 m/s|The work-energy theorem gives 36 = one half times 2 times v squared. Thus v squared is 36 and the speed is 6 m/s.
+
+@ ecat_physics-i-chapter-5
+E|A 150 N force acts perpendicularly and uniformly on an area of 0.030 m^2. What pressure does it produce?|5000 Pa|4500 Pa|6000 Pa|7500 Pa|Pressure is force divided by area: 150/0.030 = 5000 Pa.
+M|An ideal hydraulic system has input-piston area 2 cm^2 and output-piston area 50 cm^2. What output force results from an input force of 40 N?|1000 N|800 N|400 N|2500 N|Equal pressure in the two pistons gives output force 40 times (50/2) = 1000 N.
+
+@ ecat_physics-i-chapter-6
+E|How much heat is needed to raise 0.20 kg of water by 5 K? Use a specific heat capacity of 4200 J kg^-1 K^-1.|4200 J|2100 J|840 J|42000 J|Using Q = mc delta T gives 0.20 times 4200 times 5 = 4200 J.
+M|A fixed amount of ideal gas is heated from 300 K to 450 K at constant volume. By what factor does its pressure change?|It becomes 1.5 times as large|It doubles|It becomes 0.67 times as large|It remains unchanged|At fixed volume and amount, pressure is proportional to absolute temperature. The ratio is 450/300 = 1.5.
+
+@ ecat_physics-i-chapter-7
+E|A wave has frequency 5 Hz and wavelength 2 m. What is its speed?|10 m/s|2.5 m/s|7 m/s|20 m/s|Wave speed equals frequency times wavelength: 5 times 2 = 10 m/s.
+M|Two coherent sources emit equal-amplitude waves in phase. At a point, their path difference is one half wavelength. What interference occurs there?|Destructive interference|Constructive interference|No interference|The waves continue without combining|A half-wavelength path difference gives a phase difference of pi radians, so equal amplitudes cancel.
+
+@ ecat_physics-i-chapter-9
+M|What is the equivalent resistance of 6 ohms and 3 ohms connected in parallel?|2 ohms|3 ohms|4.5 ohms|9 ohms|For parallel resistors, 1/R = 1/6 + 1/3 = 1/2, so R = 2 ohms.
+
+@ ecat_physics-i-chapter-10
+M|A 0.50 m wire carrying 3.0 A is perpendicular to a uniform magnetic field of 0.40 T. What is the magnetic force on the wire?|0.60 N|0.24 N|1.5 N|6.0 N|For a perpendicular wire, F = BIL = 0.40 times 3.0 times 0.50 = 0.60 N.

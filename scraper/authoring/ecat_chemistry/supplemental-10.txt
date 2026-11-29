@@ -1,0 +1,25 @@
+# Supplemental chemistry questions. References are existing verified chapter headings.
+
+@ ecat_chemistry-i-chapter-2
+E|How many electrons are in a neutral calcium atom with atomic number 20?|20|18|22|40|A neutral atom has equal numbers of protons and electrons. Calcium's atomic number is 20, so it has 20 electrons.
+M|How many neutrons are in a chlorine-37 atom? Chlorine has atomic number 17.|20|17|18|37|The mass number is protons plus neutrons. The neutron count is 37 - 17 = 20.
+
+@ ecat_chemistry-i-chapter-5
+E|What is the name of the change in which solid carbon dioxide changes directly into gas?|Sublimation|Condensation|Freezing|Deposition|A direct change from solid to gas is sublimation.
+M|A fixed amount of gas occupies 2.0 L at 300 K. At constant pressure, what volume does it occupy at 450 K?|3.0 L|2.5 L|1.5 L|4.0 L|At constant pressure, volume is proportional to absolute temperature. The new volume is 2.0 times (450/300) = 3.0 L.
+
+@ ecat_chemistry-i-chapter-6
+E|For an exothermic reaction, what is the sign of the reaction enthalpy change, delta H?|Negative|Positive|Always zero|It depends only on the catalyst|An exothermic reaction releases heat to its surroundings, so the reacting system's enthalpy decreases and delta H is negative.
+M|A reaction as written has delta H = -800 kJ per mole of reaction. How much energy is released when 0.25 mol of reaction occurs?|200 kJ|800 kJ|3200 kJ|100 kJ|The released energy is 0.25 times 800 kJ = 200 kJ; the negative sign denotes release.
+
+@ ecat_chemistry-i-chapter-7
+E|For a first-order reaction with rate = k[A], what happens to the rate if the reactant concentration [A] is tripled at constant temperature?|The rate is tripled|The rate is unchanged|The rate is doubled|The rate becomes nine times as large|With rate = k[A] and k unchanged, tripling [A] triples the rate.
+
+@ ecat_chemistry-i-chapter-8
+H|For the equilibrium N2(g) + 3H2(g) <=> 2NH3(g), which expression is Kc?|[NH3]^2/([N2][H2]^3)|[N2][H2]^3/[NH3]^2|[NH3]/([N2][H2])|[NH3]^2/([N2][H2])|The equilibrium expression places product concentrations over reactant concentrations, each raised to its stoichiometric coefficient.
+
+@ ecat_chemistry-i-chapter-9
+E|At 25 degrees C, what is the pH of an ideal 1.0 x 10^-3 mol L^-1 HCl solution, assuming complete dissociation?|3|2|7|11|HCl is a strong monoprotic acid, so the hydrogen-ion concentration is 1.0 x 10^-3 mol L^-1 and pH = -log10[H+] = 3.
+
+@ ecat_chemistry-i-chapter-10
+H|A galvanic cell uses Zn2+/Zn as the anode and Cu2+/Cu as the cathode. Given standard reduction potentials Cu2+/Cu = +0.34 V and Zn2+/Zn = -0.76 V, what is the standard cell potential?|+1.10 V|+0.42 V|-1.10 V|-0.42 V|The standard cell potential equals the cathode reduction potential minus the anode reduction potential: 0.34 - (-0.76) = +1.10 V.

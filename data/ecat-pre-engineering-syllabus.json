@@ -1,0 +1,2003 @@
+{
+  "metadata": {
+    "title": "Punjab FSc Pre-Engineering chapter references for UET ECAT",
+    "exam_key": "ecat",
+    "category_key": "pre_engineering",
+    "exam_name": "UET ECAT Pre-Engineering",
+    "verification_status": "partial",
+    "verified_at": "2026-11-28",
+    "coverage_status": "partial_chapter_reference_only",
+    "reference_model_note": "The accessible official PECTAA ALP appendices expose chapter/unit headings, not complete textbook topic lists. Each reference below is a stable Arena identifier pointing to an official chapter heading, not an official SLO. Topic-level coverage is not transcribed. UET confirms the examination standard and pattern but does not publish a detailed subject-topic syllabus. English unit names and ECAT English scope remain unresolved.",
+    "topic_granularity": "chapter_heading_only",
+    "local_reference_id_note": "IDs are Arena-local identifiers constructed from the official subject, part and chapter number. They are not represented as official SLO identifiers.",
+    "question_provenance_template": "Arena original item; independently authored for {exam_name} and mapped to PECTAA chapter-heading reference {slo}; UET topic-level inclusion is not individually confirmed.",
+    "reference_node_label": "Textbook reference",
+    "pattern": {
+      "mathematics": 30,
+      "physics": 30,
+      "chemistry": 30,
+      "english": 10,
+      "total": 100,
+      "duration_minutes": 100,
+      "marks_per_correct": 4,
+      "negative_marking": false,
+      "source_id": "uet_ecat_about",
+      "verification_status": "verified"
+    },
+    "english_coverage_note": "PECTAA identifies 14 Grade XI and 13 Grade XII English textbook units, but complete unit titles and topic hierarchy are unavailable in the accessible official appendices. UET does not specify English topic distribution; no English reference nodes are asserted.",
+    "topic_coverage_note": "Chapter headings are a coarse authoring reference only. This is not complete Punjab FSc topic/subtopic coverage and does not establish ECAT mock-test readiness.",
+    "sources": [
+      {
+        "id": "uet_ecat_about",
+        "name": "UET ECAT — About ECAT",
+        "url": "https://ecat.uet.edu.pk/general/ecat",
+        "verification_status": "verified",
+        "verified_at": "2026-11-28",
+        "supports": "Intermediate-level standard, combinations and examination pattern; no subject-topic list."
+      },
+      {
+        "id": "uet_admissions_faq",
+        "name": "UET Undergraduate Admissions — Program FAQ",
+        "url": "https://admission.uet.edu.pk/program/1",
+        "verification_status": "verified",
+        "verified_at": "2026-11-28",
+        "supports": "The syllabus is not shortened and covers the full Intermediate/A-Level/DAE syllabus; no topic-level Punjab FSc mapping."
+      },
+      {
+        "id": "pectaa_curriculum",
+        "name": "PECTAA — Curriculum & Compliance",
+        "url": "https://pectaa.edu.pk/curriculum-compliance/",
+        "verification_status": "verified",
+        "verified_at": "2026-11-28",
+        "supports": "Official Class XI, XII and XI-XII curriculum and e-book listings."
+      },
+      {
+        "id": "pectaa_books",
+        "name": "PECTAA — Books and Publications",
+        "url": "https://pectaa.edu.pk/books-and-publications/",
+        "verification_status": "verified",
+        "verified_at": "2026-11-28",
+        "supports": "Official textbook titles and linked e-book files; file contents not independently examined."
+      },
+      {
+        "id": "pectaa_grade_11_alp_2026_27",
+        "name": "PECTAA — Smart Syllabus / ALP, Grade 11, Annual Exam 2027",
+        "url": "https://pectaa.edu.pk/wp-content/uploads/2026/11/ALP-Notification-Grade-11.pdf",
+        "verification_status": "verified",
+        "verified_at": "2026-11-28",
+        "supports": "Chapter/unit names for Mathematics-11, Physics-11 and Chemistry-11; English-11 unit count and BISE paper skills. A reduced BISE syllabus appendix, not an ECAT topic list."
+      },
+      {
+        "id": "pectaa_grade_12_alp_2026_27",
+        "name": "PECTAA — Smart Syllabus / ALP, Grade 12, Annual Exam 2027",
+        "url": "https://pectaa.edu.pk/wp-content/uploads/2026/11/ALPs-Notification-14.11.2026-1258-2.pdf",
+        "verification_status": "verified",
+        "verified_at": "2026-11-28",
+        "supports": "Chapter/unit names for Mathematics-12, Physics-12 and Chemistry-12; English-12 unit count. A reduced BISE syllabus appendix, not an ECAT topic list."
+      }
+    ],
+    "textbooks": [
+      {
+        "subject_id": "ecat_mathematics",
+        "part": "I",
+        "listing_title": "Math 11 2025-26",
+        "file_label": "MATH 11 pdf for web.pdf",
+        "url": "https://drive.google.com/file/d/12KTRPM54MV7_Nc9ifN_kjPMek6wT1oRX/view?usp=sharing",
+        "content_status": "official_link_verified_contents_not_reviewed"
+      },
+      {
+        "subject_id": "ecat_mathematics",
+        "part": "II",
+        "listing_title": "Mathematics (27.08.2026)",
+        "file_label": "Maths 12 EM for web 2026-27.pdf",
+        "url": "https://drive.google.com/file/d/1Dm1yRrWyxA7xxXvTDQGpu8C5AONdAsPb/view?usp=sharing",
+        "content_status": "official_link_verified_contents_not_reviewed"
+      },
+      {
+        "subject_id": "ecat_physics",
+        "part": "I",
+        "listing_title": "Physics 11 2025-26",
+        "file_label": "Physics 11 NCP 2023 again send.pdf",
+        "url": "https://drive.google.com/file/d/1l4lEddAJvJ_KjPOaU3hAeBmdZkG6RGiW/view?usp=sharing",
+        "content_status": "official_link_verified_contents_not_reviewed"
+      },
+      {
+        "subject_id": "ecat_physics",
+        "part": "II",
+        "listing_title": "Physics (27.08.2026)",
+        "file_label": "Physics 12 for web.pdf",
+        "url": "https://drive.google.com/file/d/1j0fVpaaMbChf0LYUdiizmSq5ZKy7myyP/view?usp=sharing",
+        "content_status": "official_link_verified_contents_not_reviewed"
+      },
+      {
+        "subject_id": "ecat_chemistry",
+        "part": "I",
+        "listing_title": "Chemistry 11 2025-26",
+        "file_label": "Chemistry 11 Watermark 09-07-25.pdf",
+        "url": "https://drive.google.com/file/d/1l-XyH9tA6AQ-DRP9QlUgG8FreYzoHjR3/view?usp=sharing",
+        "content_status": "official_link_verified_contents_not_reviewed"
+      },
+      {
+        "subject_id": "ecat_chemistry",
+        "part": "II",
+        "listing_title": "Chemistry (EM) 2020",
+        "file_label": "2018-G12-Chemistry-E-clor.pdf",
+        "url": "https://drive.google.com/file/d/1_3_fJt9AWxRP7AQEmvhVb8n6rOOlqv3q/view?usp=sharing",
+        "content_status": "official_link_verified_contents_not_reviewed",
+        "edition_note": "PECTAA listing year (2020) differs from linked filename year (2018); edition needs confirmation."
+      },
+      {
+        "subject_id": "ecat_english",
+        "part": "I",
+        "listing_title": "English 11 2025-26",
+        "file_label": "English 11 for Website_compressed file.pdf",
+        "url": "https://drive.google.com/file/d/1pGGeTfA_icnSQcNCyw_74UaVLhSXveS8/view?usp=sharing",
+        "content_status": "official_link_verified_contents_not_reviewed"
+      },
+      {
+        "subject_id": "ecat_english",
+        "part": "II",
+        "listing_title": "English (27.08.2026)",
+        "file_label": "ENGLISH 12 web version.pdf",
+        "url": "https://drive.google.com/file/d/1SUNMFPtc7RoW35MdX4vFT2f4D7Xo3B8C/view?usp=sharing",
+        "content_status": "official_link_verified_contents_not_reviewed"
+      }
+    ]
+  },
+  "subjects": [
+    {
+      "id": "ecat_mathematics",
+      "name": "Mathematics",
+      "official_units": [
+        {
+          "unit_number": "part-i-chapter-01",
+          "part": "I",
+          "chapter_number": 1,
+          "title": "Complex Numbers",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Complex Numbers",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-1",
+                  "text": "Part I, Chapter 1: Complex Numbers",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-02",
+          "part": "I",
+          "chapter_number": 2,
+          "title": "Functions and Graphs",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Functions and Graphs",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-2",
+                  "text": "Part I, Chapter 2: Functions and Graphs",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-03",
+          "part": "I",
+          "chapter_number": 3,
+          "title": "Theory of Quadratic Functions",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Theory of Quadratic Functions",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-3",
+                  "text": "Part I, Chapter 3: Theory of Quadratic Functions",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-04",
+          "part": "I",
+          "chapter_number": 4,
+          "title": "Matrices and Determinants",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Matrices and Determinants",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-4",
+                  "text": "Part I, Chapter 4: Matrices and Determinants",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-05",
+          "part": "I",
+          "chapter_number": 5,
+          "title": "Partial Fractions",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Partial Fractions",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-5",
+                  "text": "Part I, Chapter 5: Partial Fractions",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-06",
+          "part": "I",
+          "chapter_number": 6,
+          "title": "Sequences and Series",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Sequences and Series",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-6",
+                  "text": "Part I, Chapter 6: Sequences and Series",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-07",
+          "part": "I",
+          "chapter_number": 7,
+          "title": "Permutations and Combinations",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Permutations and Combinations",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-7",
+                  "text": "Part I, Chapter 7: Permutations and Combinations",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-08",
+          "part": "I",
+          "chapter_number": 8,
+          "title": "Mathematical Induction and Binomial Theorem",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Mathematical Induction and Binomial Theorem",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-8",
+                  "text": "Part I, Chapter 8: Mathematical Induction and Binomial Theorem",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-09",
+          "part": "I",
+          "chapter_number": 9,
+          "title": "Division of Polynomials",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Division of Polynomials",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-9",
+                  "text": "Part I, Chapter 9: Division of Polynomials",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-10",
+          "part": "I",
+          "chapter_number": 10,
+          "title": "Trigonometric Identities",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Trigonometric Identities",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-10",
+                  "text": "Part I, Chapter 10: Trigonometric Identities",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-11",
+          "part": "I",
+          "chapter_number": 11,
+          "title": "Trigonometric Functions and their Graphs",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Trigonometric Functions and their Graphs",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-11",
+                  "text": "Part I, Chapter 11: Trigonometric Functions and their Graphs",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-12",
+          "part": "I",
+          "chapter_number": 12,
+          "title": "Limit and Continuity",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Limit and Continuity",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-12",
+                  "text": "Part I, Chapter 12: Limit and Continuity",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-13",
+          "part": "I",
+          "chapter_number": 13,
+          "title": "Differentiations",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Differentiations",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-13",
+                  "text": "Part I, Chapter 13: Differentiations",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-14",
+          "part": "I",
+          "chapter_number": 14,
+          "title": "Vectors in Space",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 23–25",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Vectors in Space",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-i-chapter-14",
+                  "text": "Part I, Chapter 14: Vectors in Space",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-01",
+          "part": "II",
+          "chapter_number": 1,
+          "title": "Graphical Representation of Functions",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 35–36",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Graphical Representation of Functions",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-ii-chapter-1",
+                  "text": "Part II, Chapter 1: Graphical Representation of Functions",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-02",
+          "part": "II",
+          "chapter_number": 2,
+          "title": "Further Differentiation",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 35–36",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Further Differentiation",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-ii-chapter-2",
+                  "text": "Part II, Chapter 2: Further Differentiation",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-03",
+          "part": "II",
+          "chapter_number": 3,
+          "title": "Integration",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 35–36",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Integration",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-ii-chapter-3",
+                  "text": "Part II, Chapter 3: Integration",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-04",
+          "part": "II",
+          "chapter_number": 4,
+          "title": "Differential Equations",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 35–36",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Differential Equations",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-ii-chapter-4",
+                  "text": "Part II, Chapter 4: Differential Equations",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-05",
+          "part": "II",
+          "chapter_number": 5,
+          "title": "Analytical Geometry",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 35–36",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Analytical Geometry",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-ii-chapter-5",
+                  "text": "Part II, Chapter 5: Analytical Geometry",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-06",
+          "part": "II",
+          "chapter_number": 6,
+          "title": "Conics",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 35–36",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Conics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-ii-chapter-6",
+                  "text": "Part II, Chapter 6: Conics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-07",
+          "part": "II",
+          "chapter_number": 7,
+          "title": "Kinematics",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 35–36",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Kinematics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-ii-chapter-7",
+                  "text": "Part II, Chapter 7: Kinematics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-08",
+          "part": "II",
+          "chapter_number": 8,
+          "title": "Numerical Solutions of Nonlinear Equations",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 35–36",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Numerical Solutions of Nonlinear Equations",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-ii-chapter-8",
+                  "text": "Part II, Chapter 8: Numerical Solutions of Nonlinear Equations",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-09",
+          "part": "II",
+          "chapter_number": 9,
+          "title": "Inverse Trigonometric Functions and Their Graphs",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 35–36",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Inverse Trigonometric Functions and Their Graphs",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-ii-chapter-9",
+                  "text": "Part II, Chapter 9: Inverse Trigonometric Functions and Their Graphs",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-10",
+          "part": "II",
+          "chapter_number": 10,
+          "title": "Solution of Trigonometric Equations",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 35–36",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Solution of Trigonometric Equations",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-ii-chapter-10",
+                  "text": "Part II, Chapter 10: Solution of Trigonometric Equations",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-11",
+          "part": "II",
+          "chapter_number": 11,
+          "title": "Vector Valued Functions and Their Derivatives",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 35–36",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Vector Valued Functions and Their Derivatives",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_mathematics-ii-chapter-11",
+                  "text": "Part II, Chapter 11: Vector Valued Functions and Their Derivatives",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecat_physics",
+      "name": "Physics",
+      "official_units": [
+        {
+          "unit_number": "part-i-chapter-01",
+          "part": "I",
+          "chapter_number": 1,
+          "title": "Measurements",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Measurements",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-1",
+                  "text": "Part I, Chapter 1: Measurements",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-02",
+          "part": "I",
+          "chapter_number": 2,
+          "title": "Force and Motion",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Force and Motion",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-2",
+                  "text": "Part I, Chapter 2: Force and Motion",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-03",
+          "part": "I",
+          "chapter_number": 3,
+          "title": "Circular and Rotational Motion",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Circular and Rotational Motion",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-3",
+                  "text": "Part I, Chapter 3: Circular and Rotational Motion",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-04",
+          "part": "I",
+          "chapter_number": 4,
+          "title": "Work, Energy and Power",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Work, Energy and Power",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-4",
+                  "text": "Part I, Chapter 4: Work, Energy and Power",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-05",
+          "part": "I",
+          "chapter_number": 5,
+          "title": "Solids and Fluid Dynamics",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Solids and Fluid Dynamics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-5",
+                  "text": "Part I, Chapter 5: Solids and Fluid Dynamics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-06",
+          "part": "I",
+          "chapter_number": 6,
+          "title": "Heat and Thermodynamics",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Heat and Thermodynamics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-6",
+                  "text": "Part I, Chapter 6: Heat and Thermodynamics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-07",
+          "part": "I",
+          "chapter_number": 7,
+          "title": "Waves and Vibrations",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Waves and Vibrations",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-7",
+                  "text": "Part I, Chapter 7: Waves and Vibrations",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-08",
+          "part": "I",
+          "chapter_number": 8,
+          "title": "Physical Optics and Gravitational Waves",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Physical Optics and Gravitational Waves",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-8",
+                  "text": "Part I, Chapter 8: Physical Optics and Gravitational Waves",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-09",
+          "part": "I",
+          "chapter_number": 9,
+          "title": "Electrostatics and Current Electricity",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Electrostatics and Current Electricity",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-9",
+                  "text": "Part I, Chapter 9: Electrostatics and Current Electricity",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-10",
+          "part": "I",
+          "chapter_number": 10,
+          "title": "Electromagnetism",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Electromagnetism",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-10",
+                  "text": "Part I, Chapter 10: Electromagnetism",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-11",
+          "part": "I",
+          "chapter_number": 11,
+          "title": "Special Theory of Relativity",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Special Theory of Relativity",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-11",
+                  "text": "Part I, Chapter 11: Special Theory of Relativity",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-12",
+          "part": "I",
+          "chapter_number": 12,
+          "title": "Nuclear and Particle Physics",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 32–34",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Nuclear and Particle Physics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-i-chapter-12",
+                  "text": "Part I, Chapter 12: Nuclear and Particle Physics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-01",
+          "part": "II",
+          "chapter_number": 1,
+          "title": "Thermal Physics",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 18–20",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Thermal Physics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-ii-chapter-1",
+                  "text": "Part II, Chapter 1: Thermal Physics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-02",
+          "part": "II",
+          "chapter_number": 2,
+          "title": "Simple Harmonic Motion",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 18–20",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Simple Harmonic Motion",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-ii-chapter-2",
+                  "text": "Part II, Chapter 2: Simple Harmonic Motion",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-03",
+          "part": "II",
+          "chapter_number": 3,
+          "title": "Physical Optics",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 18–20",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Physical Optics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-ii-chapter-3",
+                  "text": "Part II, Chapter 3: Physical Optics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-04",
+          "part": "II",
+          "chapter_number": 4,
+          "title": "Electrostatics",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 18–20",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Electrostatics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-ii-chapter-4",
+                  "text": "Part II, Chapter 4: Electrostatics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-05",
+          "part": "II",
+          "chapter_number": 5,
+          "title": "Alternating Current",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 18–20",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Alternating Current",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-ii-chapter-5",
+                  "text": "Part II, Chapter 5: Alternating Current",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-06",
+          "part": "II",
+          "chapter_number": 6,
+          "title": "Quantum Physics",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 18–20",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Quantum Physics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-ii-chapter-6",
+                  "text": "Part II, Chapter 6: Quantum Physics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-07",
+          "part": "II",
+          "chapter_number": 7,
+          "title": "Nuclear and Particle Physics",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 18–20",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Nuclear and Particle Physics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-ii-chapter-7",
+                  "text": "Part II, Chapter 7: Nuclear and Particle Physics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-08",
+          "part": "II",
+          "chapter_number": 8,
+          "title": "Medical Physics",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 18–20",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Medical Physics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-ii-chapter-8",
+                  "text": "Part II, Chapter 8: Medical Physics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-09",
+          "part": "II",
+          "chapter_number": 9,
+          "title": "Space and Environment",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 18–20",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Space and Environment",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_physics-ii-chapter-9",
+                  "text": "Part II, Chapter 9: Space and Environment",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecat_chemistry",
+      "name": "Chemistry",
+      "official_units": [
+        {
+          "unit_number": "part-i-chapter-01",
+          "part": "I",
+          "chapter_number": 1,
+          "title": "Periodic Table and Periodic Properties",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Periodic Table and Periodic Properties",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-1",
+                  "text": "Part I, Chapter 1: Periodic Table and Periodic Properties",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-02",
+          "part": "I",
+          "chapter_number": 2,
+          "title": "Atomic Structure",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Atomic Structure",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-2",
+                  "text": "Part I, Chapter 2: Atomic Structure",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-03",
+          "part": "I",
+          "chapter_number": 3,
+          "title": "Chemical Bonding",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Chemical Bonding",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-3",
+                  "text": "Part I, Chapter 3: Chemical Bonding",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-04",
+          "part": "I",
+          "chapter_number": 4,
+          "title": "Stoichiometry",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Stoichiometry",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-4",
+                  "text": "Part I, Chapter 4: Stoichiometry",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-05",
+          "part": "I",
+          "chapter_number": 5,
+          "title": "States and Phases of Matter",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "States and Phases of Matter",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-5",
+                  "text": "Part I, Chapter 5: States and Phases of Matter",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-06",
+          "part": "I",
+          "chapter_number": 6,
+          "title": "Chemical Energetics",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Chemical Energetics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-6",
+                  "text": "Part I, Chapter 6: Chemical Energetics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-07",
+          "part": "I",
+          "chapter_number": 7,
+          "title": "Reaction Kinetics",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Reaction Kinetics",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-7",
+                  "text": "Part I, Chapter 7: Reaction Kinetics",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-08",
+          "part": "I",
+          "chapter_number": 8,
+          "title": "Chemical Equilibrium",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Chemical Equilibrium",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-8",
+                  "text": "Part I, Chapter 8: Chemical Equilibrium",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-09",
+          "part": "I",
+          "chapter_number": 9,
+          "title": "Acid-Base Chemistry",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Acid-Base Chemistry",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-9",
+                  "text": "Part I, Chapter 9: Acid-Base Chemistry",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-10",
+          "part": "I",
+          "chapter_number": 10,
+          "title": "Electrochemistry",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Electrochemistry",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-10",
+                  "text": "Part I, Chapter 10: Electrochemistry",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-11",
+          "part": "I",
+          "chapter_number": 11,
+          "title": "Hydrocarbons",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Hydrocarbons",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-11",
+                  "text": "Part I, Chapter 11: Hydrocarbons",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-12",
+          "part": "I",
+          "chapter_number": 12,
+          "title": "Nitrogen and Sulfur",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Nitrogen and Sulfur",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-12",
+                  "text": "Part I, Chapter 12: Nitrogen and Sulfur",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-13",
+          "part": "I",
+          "chapter_number": 13,
+          "title": "Halogens",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Halogens",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-13",
+                  "text": "Part I, Chapter 13: Halogens",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-14",
+          "part": "I",
+          "chapter_number": 14,
+          "title": "Atmosphere",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Atmosphere",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-14",
+                  "text": "Part I, Chapter 14: Atmosphere",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-15",
+          "part": "I",
+          "chapter_number": 15,
+          "title": "Basic Separation Techniques",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Basic Separation Techniques",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-15",
+                  "text": "Part I, Chapter 15: Basic Separation Techniques",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-i-chapter-16",
+          "part": "I",
+          "chapter_number": 16,
+          "title": "Lab Safety and Practical Skills",
+          "source_id": "pectaa_grade_11_alp_2026_27",
+          "source_pages": "PDF pp. 60–63",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Lab Safety and Practical Skills",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-i-chapter-16",
+                  "text": "Part I, Chapter 16: Lab Safety and Practical Skills",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_11_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-01",
+          "part": "II",
+          "chapter_number": 1,
+          "title": "Group 2 Elements",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Group 2 Elements",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-1",
+                  "text": "Part II, Chapter 1: Group 2 Elements",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-02",
+          "part": "II",
+          "chapter_number": 2,
+          "title": "Transition Metals",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Transition Metals",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-2",
+                  "text": "Part II, Chapter 2: Transition Metals",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-03",
+          "part": "II",
+          "chapter_number": 3,
+          "title": "Basics of Organic Chemistry",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Basics of Organic Chemistry",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-3",
+                  "text": "Part II, Chapter 3: Basics of Organic Chemistry",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-04",
+          "part": "II",
+          "chapter_number": 4,
+          "title": "Aromatic Hydrocarbons",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Aromatic Hydrocarbons",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-4",
+                  "text": "Part II, Chapter 4: Aromatic Hydrocarbons",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-05",
+          "part": "II",
+          "chapter_number": 5,
+          "title": "Halogenoalkanes",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Halogenoalkanes",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-5",
+                  "text": "Part II, Chapter 5: Halogenoalkanes",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-06",
+          "part": "II",
+          "chapter_number": 6,
+          "title": "Hydroxy Compounds",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Hydroxy Compounds",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-6",
+                  "text": "Part II, Chapter 6: Hydroxy Compounds",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-07",
+          "part": "II",
+          "chapter_number": 7,
+          "title": "Carbonyl Compounds and Carboxylic Acids",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Carbonyl Compounds and Carboxylic Acids",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-7",
+                  "text": "Part II, Chapter 7: Carbonyl Compounds and Carboxylic Acids",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-08",
+          "part": "II",
+          "chapter_number": 8,
+          "title": "Organic Nitrogen Compounds",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Organic Nitrogen Compounds",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-8",
+                  "text": "Part II, Chapter 8: Organic Nitrogen Compounds",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-09",
+          "part": "II",
+          "chapter_number": 9,
+          "title": "Organic Synthesis",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Organic Synthesis",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-9",
+                  "text": "Part II, Chapter 9: Organic Synthesis",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-10",
+          "part": "II",
+          "chapter_number": 10,
+          "title": "Polymers",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Polymers",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-10",
+                  "text": "Part II, Chapter 10: Polymers",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-11",
+          "part": "II",
+          "chapter_number": 11,
+          "title": "Biochemistry",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Biochemistry",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-11",
+                  "text": "Part II, Chapter 11: Biochemistry",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-12",
+          "part": "II",
+          "chapter_number": 12,
+          "title": "Chromatography",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Chromatography",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-12",
+                  "text": "Part II, Chapter 12: Chromatography",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-13",
+          "part": "II",
+          "chapter_number": 13,
+          "title": "Spectroscopy-1",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Spectroscopy-1",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-13",
+                  "text": "Part II, Chapter 13: Spectroscopy-1",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "unit_number": "part-ii-chapter-14",
+          "part": "II",
+          "chapter_number": 14,
+          "title": "Spectroscopy-2 NMR",
+          "source_id": "pectaa_grade_12_alp_2026_27",
+          "source_pages": "PDF pp. 53–57",
+          "source_reference_status": "verified_chapter_heading",
+          "topics": [
+            {
+              "name": "Spectroscopy-2 NMR",
+              "reference_granularity": "chapter_heading",
+              "mapping_status": "verified_heading_only",
+              "slos": [
+                {
+                  "id": "ecat_chemistry-ii-chapter-14",
+                  "text": "Part II, Chapter 14: Spectroscopy-2 NMR",
+                  "reference_type": "official_chapter_reference",
+                  "source_id": "pectaa_grade_12_alp_2026_27"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecat_english",
+      "name": "English",
+      "official_units": [],
+      "coverage_status": "partial_counts_only",
+      "unit_count_by_part": {
+        "part_i": 14,
+        "part_ii": 13
+      },
+      "reference_model_note": "PECTAA ALP appendices state 14 Grade XI and 13 Grade XII English textbook units, and PECTAA links official English books. Complete unit names and topic hierarchy were not verified. UET does not specify English topics. No question-authoring references are asserted."
+    }
+  ]
+}
+

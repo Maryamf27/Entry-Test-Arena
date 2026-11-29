@@ -1,0 +1,562 @@
+{
+  "schema_version": 1,
+  "reference_scheme": "subject/unit/{unit_number}/topic/{topic_slug}",
+  "answer_index_base": 0,
+  "metadata": {
+    "exam_key": "ecat",
+    "category_key": "pre_engineering",
+    "syllabus_source_url": "https://ecat.uet.edu.pk/general/ecat",
+    "syllabus_source_urls": [
+      "https://ecat.uet.edu.pk/general/ecat",
+      "https://admission.uet.edu.pk/program/1",
+      "https://pectaa.edu.pk/curriculum-compliance/",
+      "https://pectaa.edu.pk/books-and-publications/",
+      "https://pectaa.edu.pk/wp-content/uploads/2026/11/ALP-Notification-Grade-11.pdf",
+      "https://pectaa.edu.pk/wp-content/uploads/2026/11/ALPs-Notification-14.11.2026-1258-2.pdf"
+    ],
+    "verification_status": "partial",
+    "coverage_status": "partial_chapter_reference_only"
+  },
+  "questions": [
+    {
+      "question": "Across a period from left to right, how does atomic radius generally change?",
+      "options": [
+        "It increases",
+        "It decreases",
+        "It remains constant",
+        "It first increases and then remains constant"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Nuclear charge increases across a period while added electrons enter the same main shell, so the effective attraction generally increases.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-01",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-01/topic/periodic-table-and-periodic-properties",
+      "slo_reference": "ecat_chemistry-i-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "How many valence electrons do the halogens generally have?",
+      "options": [
+        "1",
+        "2",
+        "7",
+        "8"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Halogens have an outer configuration of ns^2 np^5, giving seven valence electrons.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-01",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-01/topic/periodic-table-and-periodic-properties",
+      "slo_reference": "ecat_chemistry-i-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "Which element is generally the most metallic among sodium, magnesium and chlorine?",
+      "options": [
+        "Magnesium",
+        "Chlorine",
+        "They are equally metallic",
+        "Sodium"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Metallic character decreases from left to right across a period, placing sodium highest among these three.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-01",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-01/topic/periodic-table-and-periodic-properties",
+      "slo_reference": "ecat_chemistry-i-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "Which halogen has the greatest electronegativity?",
+      "options": [
+        "Fluorine",
+        "Chlorine",
+        "Bromine",
+        "Iodine"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Electronegativity decreases down the halogen group, so fluorine is greatest.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-01",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-01/topic/periodic-table-and-periodic-properties",
+      "slo_reference": "ecat_chemistry-i-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "Why is the first ionization energy of magnesium greater than that of aluminium?",
+      "options": [
+        "Magnesium has one more occupied shell",
+        "Aluminium's outer electron is in a higher-energy 3p subshell",
+        "Aluminium has a smaller atomic radius than magnesium",
+        "Magnesium has fewer protons than aluminium"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The electron removed from aluminium is a 3p electron, which is higher in energy and easier to remove than magnesium's 3s electron.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-01",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-01/topic/periodic-table-and-periodic-properties",
+      "slo_reference": "ecat_chemistry-i-chapter-1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A galvanic cell uses Zn2+/Zn as the anode and Cu2+/Cu as the cathode. Given standard reduction potentials Cu2+/Cu = +0.34 V and Zn2+/Zn = -0.76 V, what is the standard cell potential?",
+      "options": [
+        "+1.10 V",
+        "+0.42 V",
+        "-1.10 V",
+        "-0.42 V"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The standard cell potential equals the cathode reduction potential minus the anode reduction potential: 0.34 - (-0.76) = +1.10 V.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-10",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-10/topic/electrochemistry",
+      "slo_reference": "ecat_chemistry-i-chapter-10",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-10; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "How many electrons are in a neutral calcium atom with atomic number 20?",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "40"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "A neutral atom has equal numbers of protons and electrons. Calcium's atomic number is 20, so it has 20 electrons.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-02",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-02/topic/atomic-structure",
+      "slo_reference": "ecat_chemistry-i-chapter-2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "How many neutrons are in a chlorine-37 atom? Chlorine has atomic number 17.",
+      "options": [
+        "17",
+        "18",
+        "20",
+        "37"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The mass number is protons plus neutrons. The neutron count is 37 - 17 = 20.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-02",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-02/topic/atomic-structure",
+      "slo_reference": "ecat_chemistry-i-chapter-2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What type of bonding primarily holds sodium and chloride ions together in solid sodium chloride?",
+      "options": [
+        "Metallic bonding",
+        "Nonpolar covalent bonding",
+        "Hydrogen bonding",
+        "Ionic bonding"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Sodium chloride consists of oppositely charged ions held by electrostatic attraction.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-03",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-03/topic/chemical-bonding",
+      "slo_reference": "ecat_chemistry-i-chapter-3",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the molecular shape of methane, CH4?",
+      "options": [
+        "Tetrahedral",
+        "Trigonal planar",
+        "Bent",
+        "Linear"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Four bonding pairs around carbon arrange tetrahedrally to minimize repulsion.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-03",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-03/topic/chemical-bonding",
+      "slo_reference": "ecat_chemistry-i-chapter-3",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the molecular shape of ammonia, NH3?",
+      "options": [
+        "Trigonal planar",
+        "Trigonal pyramidal",
+        "Tetrahedral",
+        "Linear"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Nitrogen has three bonding pairs and one lone pair, giving a trigonal-pyramidal molecular shape.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-03",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-03/topic/chemical-bonding",
+      "slo_reference": "ecat_chemistry-i-chapter-3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the bond order of the O-O bond in an oxygen molecule, O2, in the elementary molecular orbital model?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The molecular orbital configuration of O2 gives a bond order of 2.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-03",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-03/topic/chemical-bonding",
+      "slo_reference": "ecat_chemistry-i-chapter-3",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "Why is a water molecule polar?",
+      "options": [
+        "Its O-H bonds are nonpolar",
+        "Its linear shape adds the two bond dipoles",
+        "It has no bond dipoles",
+        "Its bent shape prevents the polar O-H bond dipoles from cancelling"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Water has polar O-H bonds and a bent geometry, so the bond dipoles have a nonzero resultant.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-03",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-03/topic/chemical-bonding",
+      "slo_reference": "ecat_chemistry-i-chapter-3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "How many molecules are present in 0.25 mol of carbon dioxide? Use N_A for Avogadro's constant.",
+      "options": [
+        "4 N_A",
+        "0.25 N_A",
+        "N_A",
+        "0.50 N_A"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The number of molecules is amount in moles times Avogadro's constant, or 0.25 N_A.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-04",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-04/topic/stoichiometry",
+      "slo_reference": "ecat_chemistry-i-chapter-4",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "In 2Al + 3Cl2 -> 2AlCl3, how many moles of aluminium are needed to react with 3 mol of chlorine gas?",
+      "options": [
+        "1 mol",
+        "3 mol",
+        "2 mol",
+        "6 mol"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The balanced equation requires 2 mol Al for every 3 mol Cl2.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-04",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-04/topic/stoichiometry",
+      "slo_reference": "ecat_chemistry-i-chapter-4",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What mass of sodium chloride corresponds to 0.50 mol? Use a molar mass of 58.5 g/mol.",
+      "options": [
+        "58.5 g",
+        "117 g",
+        "0.50 g",
+        "29.25 g"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Mass equals amount times molar mass: 0.50(58.5) = 29.25 g.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-04",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-04/topic/stoichiometry",
+      "slo_reference": "ecat_chemistry-i-chapter-4",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A compound contains 12 g of carbon and 2 g of hydrogen. What is its empirical formula? Use atomic masses C = 12 and H = 1.",
+      "options": [
+        "CH2",
+        "CH",
+        "CH4",
+        "C2H"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The amounts are 1 mol carbon and 2 mol hydrogen, giving the simplest ratio CH2.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-04",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-04/topic/stoichiometry",
+      "slo_reference": "ecat_chemistry-i-chapter-4",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "For 2H2 + O2 -> 2H2O, what amount of water can form from 5 mol H2 and 2 mol O2?",
+      "options": [
+        "5 mol",
+        "4 mol",
+        "2 mol",
+        "7 mol"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Two moles of O2 require four moles of H2, so O2 is limiting and forms 4 mol H2O.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-04",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-04/topic/stoichiometry",
+      "slo_reference": "ecat_chemistry-i-chapter-4",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the name of the change in which solid carbon dioxide changes directly into gas?",
+      "options": [
+        "Condensation",
+        "Freezing",
+        "Deposition",
+        "Sublimation"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "A direct change from solid to gas is sublimation.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-05",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-05/topic/states-and-phases-of-matter",
+      "slo_reference": "ecat_chemistry-i-chapter-5",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-5; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A fixed amount of gas occupies 2.0 L at 300 K. At constant pressure, what volume does it occupy at 450 K?",
+      "options": [
+        "3.0 L",
+        "2.5 L",
+        "1.5 L",
+        "4.0 L"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "At constant pressure, volume is proportional to absolute temperature. The new volume is 2.0 times (450/300) = 3.0 L.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-05",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-05/topic/states-and-phases-of-matter",
+      "slo_reference": "ecat_chemistry-i-chapter-5",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-5; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "For an exothermic reaction, what is the sign of the reaction enthalpy change, delta H?",
+      "options": [
+        "Positive",
+        "Always zero",
+        "Negative",
+        "It depends only on the catalyst"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "An exothermic reaction releases heat to its surroundings, so the reacting system's enthalpy decreases and delta H is negative.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-06",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-06/topic/chemical-energetics",
+      "slo_reference": "ecat_chemistry-i-chapter-6",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-6; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A reaction as written has delta H = -800 kJ per mole of reaction. How much energy is released when 0.25 mol of reaction occurs?",
+      "options": [
+        "800 kJ",
+        "3200 kJ",
+        "100 kJ",
+        "200 kJ"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The released energy is 0.25 times 800 kJ = 200 kJ; the negative sign denotes release.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-06",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-06/topic/chemical-energetics",
+      "slo_reference": "ecat_chemistry-i-chapter-6",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-6; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "For a first-order reaction with rate = k[A], what happens to the rate if the reactant concentration [A] is tripled at constant temperature?",
+      "options": [
+        "The rate is unchanged",
+        "The rate is doubled",
+        "The rate becomes nine times as large",
+        "The rate is tripled"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "With rate = k[A] and k unchanged, tripling [A] triples the rate.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-07",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-07/topic/reaction-kinetics",
+      "slo_reference": "ecat_chemistry-i-chapter-7",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-7; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "For the equilibrium N2(g) + 3H2(g) <=> 2NH3(g), which expression is Kc?",
+      "options": [
+        "[NH3]^2/([N2][H2]^3)",
+        "[N2][H2]^3/[NH3]^2",
+        "[NH3]/([N2][H2])",
+        "[NH3]^2/([N2][H2])"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The equilibrium expression places product concentrations over reactant concentrations, each raised to its stoichiometric coefficient.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-08",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-08/topic/chemical-equilibrium",
+      "slo_reference": "ecat_chemistry-i-chapter-8",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-8; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "At 25 degrees C, what is the pH of an ideal 1.0 x 10^-3 mol L^-1 HCl solution, assuming complete dissociation?",
+      "options": [
+        "3",
+        "2",
+        "7",
+        "11"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "HCl is a strong monoprotic acid, so the hydrogen-ion concentration is 1.0 x 10^-3 mol L^-1 and pH = -log10[H+] = 3.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-i-chapter-09",
+      "topic_id": "ecat_chemistry/unit/part-i-chapter-09/topic/acid-base-chemistry",
+      "slo_reference": "ecat_chemistry-i-chapter-9",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-i-chapter-9; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "How does atomic radius generally change down Group 2?",
+      "options": [
+        "It decreases",
+        "It stays constant",
+        "It alternates regularly",
+        "It increases"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Each step down Group 2 adds an occupied electron shell, so the atomic radius generally increases.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-ii-chapter-01",
+      "topic_id": "ecat_chemistry/unit/part-ii-chapter-01/topic/group-2-elements",
+      "slo_reference": "ecat_chemistry-ii-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-ii-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "Which products form when calcium reacts with water?",
+      "options": [
+        "Calcium hydroxide and hydrogen",
+        "Calcium oxide and oxygen",
+        "Calcium hydride and oxygen",
+        "Calcium carbonate and hydrogen"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The reaction is Ca + 2H2O -> Ca(OH)2 + H2.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-ii-chapter-01",
+      "topic_id": "ecat_chemistry/unit/part-ii-chapter-01/topic/group-2-elements",
+      "slo_reference": "ecat_chemistry-ii-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-ii-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What are the products when magnesium carbonate is heated strongly?",
+      "options": [
+        "Magnesium and carbon monoxide",
+        "Magnesium oxide and carbon dioxide",
+        "Magnesium hydroxide and carbon dioxide",
+        "Magnesium oxide and carbon monoxide"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "A Group 2 carbonate thermally decomposes to its oxide and carbon dioxide: MgCO3 -> MgO + CO2.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-ii-chapter-01",
+      "topic_id": "ecat_chemistry/unit/part-ii-chapter-01/topic/group-2-elements",
+      "slo_reference": "ecat_chemistry-ii-chapter-1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-ii-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "Which hydroxide is more soluble in water, magnesium hydroxide or barium hydroxide?",
+      "options": [
+        "Magnesium hydroxide",
+        "They have equal solubility",
+        "Barium hydroxide",
+        "Neither dissolves at all"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The solubility of Group 2 hydroxides generally increases down the group, making barium hydroxide more soluble.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-ii-chapter-01",
+      "topic_id": "ecat_chemistry/unit/part-ii-chapter-01/topic/group-2-elements",
+      "slo_reference": "ecat_chemistry-ii-chapter-1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-ii-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "How does the thermal stability of Group 2 carbonates generally change down the group?",
+      "options": [
+        "It decreases",
+        "It remains constant",
+        "It becomes zero after magnesium",
+        "It increases"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Larger cations lower the carbonate ion's polarization, so the carbonates become more thermally stable down the group.",
+      "subject": "ecat_chemistry",
+      "unit_id": "ecat_chemistry/unit/part-ii-chapter-01",
+      "topic_id": "ecat_chemistry/unit/part-ii-chapter-01/topic/group-2-elements",
+      "slo_reference": "ecat_chemistry-ii-chapter-1",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_chemistry-ii-chapter-1; UET topic-level inclusion is not individually confirmed."
+    }
+  ]
+}

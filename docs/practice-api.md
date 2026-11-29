@@ -19,10 +19,13 @@ Query params (at least one of subject, unit, topic):
 curl "http://localhost:3000/api/practice/questions?subject=biology&limit=5"
 curl "http://localhost:3000/api/practice/questions?subject=biology&unit=3&difficulty=easy"
 curl "http://localhost:3000/api/practice/questions?subject=biology&unit=3&topic=structure-of-dna"
+curl "http://localhost:3000/api/practice/questions?subject=ecat_english&limit=19"
 ```
 **Difficulty vocabulary.** The API and UI use `easy` / `medium` / `hard`; the database column stores `easy` / `moderate` / `difficult`. The mapping (`easy→easy`, `medium→moderate`, `hard→difficult`) lives in `lib/practice/difficulty.ts` and is applied at the repository boundary: requests are mapped to database words for filtering, and every returned question's `difficulty` is presented as `easy`, `medium` or `hard`.
 
 **Sampling.** Questions are drawn inside Postgres by `public.sample_practice_questions` (migration `20261124000000_practice_question_sampling.sql`): active questions only, all filters applied first, then `ORDER BY random() LIMIT n`. Every matching question can be selected (no 500-row cap), a result never repeats a question, and only the `n` selected rows leave the database. That migration must be applied before this endpoint is deployed.
+
+**Shared English questions.** After migration `20261128000200_shared_exam_subject_questions.sql` is applied, `subject=ecat_english` selects the 19 explicitly associated active MDCAT English questions. Their returned `subject_id` and syllabus references remain MDCAT provenance; ECAT English curriculum alignment is unconfirmed. The association remains draft and inactive, which keeps these questions out of mock selection until separately reviewed and published.
 
 Returns `{ "data": { "count": n, "questions": [ { id, question, options, difficulty, subject_id, unit_id, topic_id, slo_node_id, slo_reference, syllabus_node_id, created_at } ] } }`. No `correct_answer_index`, no `explanation`.
 

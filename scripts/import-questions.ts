@@ -97,7 +97,28 @@ const datasetPath = path.resolve(
   flagValue("--dataset") ??
     "scraper/output/biology/authored-sample.json"
 );
-const syllabusPath = path.resolve(flagValue("--syllabus") ?? "data/mdcat-syllabus.json");
+const explicitSyllabusPath = flagValue("--syllabus");
+const SYLLABUS_BY_EXAM: Record<string, string> = {
+  mdcat: "data/mdcat-syllabus.json",
+  ecat: "data/ecat-pre-engineering-syllabus.json",
+  nts_nat: "data/nts-nat-ie-syllabus.json",
+};
+
+function resolveSyllabusPath(): string {
+  if (explicitSyllabusPath) return path.resolve(explicitSyllabusPath);
+  if (fs.existsSync(datasetPath)) {
+    try {
+      const dataset = JSON.parse(fs.readFileSync(datasetPath, "utf-8")) as { metadata?: { exam_key?: unknown } };
+      const examKey = dataset.metadata?.exam_key;
+      if (typeof examKey === "string" && SYLLABUS_BY_EXAM[examKey]) {
+        return path.resolve(SYLLABUS_BY_EXAM[examKey]);
+      }
+    } catch {
+      // The validator reports malformed dataset JSON with its normal error.
+    }
+  }
+  return path.resolve(SYLLABUS_BY_EXAM.mdcat);
+}
 
 const statusOverride = flagValue("--status");
 
@@ -139,6 +160,9 @@ function runPythonValidator(): void {
   const validator = path.resolve(
     "scraper/validate_question_dataset.py"
   );
+
+  const syllabusPath = resolveSyllabusPath();
+  console.log(`Syllabus: ${syllabusPath}`);
 
   for (const python of ["python3", "python"]) {
     const result = spawnSync(
@@ -312,7 +336,7 @@ async function resolveRefs(
   if (rows.length !== 1) {
     return (
       `resolver returned ${rows.length} rows for ` +
-      `${q.topic_id} / SLO ${q.slo_reference} (expected 1)`
+      `${q.topic_id} / reference ${q.slo_reference} (expected 1)`
     );
   }
 
@@ -536,7 +560,7 @@ async function main(): Promise<void> {
 
     questions.forEach((q, i) => {
       console.log(
-        `  [${i}] ${q.topic_id} | SLO ${q.slo_reference} | ` +
+        `  [${i}] ${q.topic_id} | Ref ${q.slo_reference} | ` +
           `${q.difficulty} -> ${toDatabaseDifficulty(q.difficulty)} | hash ${hashes[i]}`
       );
     });

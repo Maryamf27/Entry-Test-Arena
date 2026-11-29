@@ -2,6 +2,7 @@ import { requireUser } from "@/lib/auth/user";
 import { ApiError } from "@/lib/practice/errors";
 import { errorResponse, ok } from "@/lib/practice/http";
 import { assertAdmin, subjectKeys } from "@/lib/practice/mock-exams";
+import { countMockEligibleQuestions } from "@/lib/practice/mock-question-count";
 import { createAdminClient } from "@/lib/supabase/admin";
 
 export async function GET() {
@@ -27,9 +28,9 @@ export async function GET() {
       return { ...test, config: configMap.get(test.id) ?? null, attempts: rows.length, submitted: submitted.length,
         averagePercentage: submitted.length ? Math.round(submitted.reduce((sum, a) => sum + (Number(a.total_points) ? Number(a.score) / Number(a.total_points) * 100 : 0), 0) / submitted.length * 10) / 10 : null };
     });
-    const subjectIds = (subjects ?? []).map((subject) => subject.id as string);
-    const counts = await Promise.all(subjectIds.map(async (subjectId) => {
-      const { count, error: countError } = await db.from("questions").select("id", { count: "exact", head: true }).eq("subject_id", subjectId).eq("is_active", true);
+    const counts = await Promise.all((subjects ?? []).map(async (subject) => {
+      const subjectId = subject.id as string;
+      const { count, error: countError } = await countMockEligibleQuestions(db, subjectId, subject.exam_key as string);
       if (countError) throw new ApiError(502, "database_error", "Question availability could not be checked");
       return [subjectId, count ?? 0] as const;
     }));

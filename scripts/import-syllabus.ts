@@ -1,24 +1,37 @@
-import { createClient } from "@supabase/supabase-js";
+import { createClient, type SupabaseClient } from "@supabase/supabase-js";
 import dotenv from "dotenv";
 import fs from "node:fs";
 import path from "node:path";
+import { SUBJECT_META } from "@/lib/subjects";
 
 dotenv.config({ path: ".env" });
 
 type SLO = {
   id: string;
   text: string;
+  reference_type?: string;
+  source_id?: string;
+  question_count?: number;
 };
 
 type Topic = {
   name: string;
   slos: SLO[];
+  reference_granularity?: string;
+  mapping_status?: string;
 };
 
 type Unit = {
   // Some official unit identifiers are decimal strings (for example, "5.1").
   unit_number: number | string;
   title: string;
+  // A path identifier can be composite to distinguish equal chapter numbers
+  // across parts; retain the printed number and part separately when supplied.
+  part?: string;
+  chapter_number?: number | string;
+  source_id?: string;
+  source_pages?: string;
+  source_reference_status?: string;
   topics: Topic[];
 };
 
@@ -28,6 +41,15 @@ type SyllabusSubject = {
 };
 
 type SyllabusFile = {
+  metadata?: {
+    exam_key?: string;
+    category_key?: string | null;
+    verification_status?: string;
+    coverage_status?: string;
+    reference_node_label?: string;
+    source_url?: string;
+    sources?: Array<{ url: string; verification_status?: string }>;
+  };
   subjects: SyllabusSubject[];
 };
 
@@ -63,21 +85,16 @@ const SUBJECT_CODES: Record<string, string> = {
 
 const BATCH_SIZE = 100;
 
-const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
-
-if (!supabaseUrl || !supabaseKey) {
-  throw new Error(
-    "Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY in .env"
-  );
+function createSupabaseClient(): SupabaseClient {
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!supabaseUrl || !supabaseKey) {
+    throw new Error("Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY in .env");
+  }
+  return createClient(supabaseUrl, supabaseKey, {
+    auth: { autoRefreshToken: false, persistSession: false },
+  });
 }
-
-const supabase = createClient(supabaseUrl, supabaseKey, {
-  auth: {
-    autoRefreshToken: false,
-    persistSession: false,
-  },
-});
 
 const argv = process.argv.slice(2);
 function flagValue(name: string): string | undefined {
@@ -125,8 +142,16 @@ function validateSyllabus(data: SyllabusFile): void {
   const subjectIds = new Set<string>();
 
   for (const subject of data.subjects) {
-    if (!SUBJECT_CODES[subject.id]) {
+    const subjectMeta = SUBJECT_META.find((item) => item.key === subject.id);
+    if (!SUBJECT_CODES[subject.id] || !subjectMeta) {
       throw new Error(`Unknown subject ID: ${subject.id}`);
+    }
+
+    if (data.metadata?.exam_key && subjectMeta.examKey !== data.metadata.exam_key) {
+      throw new Error(`Subject ${subject.id} belongs to ${subjectMeta.examKey}, not ${data.metadata.exam_key}.`);
+    }
+    if (data.metadata?.category_key && subjectMeta.categoryKey !== data.metadata.category_key) {
+      throw new Error(`Subject ${subject.id} does not belong to category ${data.metadata.category_key}.`);
     }
 
     if (subjectIds.has(subject.id)) {
@@ -233,6 +258,7 @@ function buildSourcePath(
 }
 
 async function upsertNodes(
+  supabase: SupabaseClient,
   nodes: SyllabusNode[]
 ): Promise<Map<string, string>> {
   const result = new Map<string, string>();
@@ -269,6 +295,47 @@ async function main() {
   const syllabus = loadSyllabus();
 
   validateSyllabus(syllabus);
+
+  const coverageStatus = syllabus.metadata?.coverage_status;
+  if (coverageStatus === "subject_combination_only" || coverageStatus === "unavailable") {
+    console.error(`\nSyllabus coverage is not importable: ${coverageStatus}.`);
+    console.error("The selected official source does not provide verified unit/topic/reference IDs.");
+    if (dryRun) console.error("Dry run completed without a database connection; no syllabus nodes were previewed.");
+    process.exitCode = 2;
+    return;
+  }
+
+  if (dryRun) {
+    const counts = { units: 0, topics: 0, slos: 0 };
+    const allPaths = new Set<string>();
+    for (const subject of syllabus.subjects) {
+      for (const unit of subject.official_units) {
+        const unitPath = buildSourcePath(subject.id, unit.unit_number);
+        if (allPaths.has(unitPath)) throw new Error(`Duplicate source_path: ${unitPath}`);
+        allPaths.add(unitPath);
+        counts.units++;
+        for (const topic of unit.topics) {
+          const topicPath = buildSourcePath(subject.id, unit.unit_number, slugify(topic.name));
+          if (allPaths.has(topicPath)) throw new Error(`Duplicate source_path: ${topicPath}`);
+          allPaths.add(topicPath);
+          counts.topics++;
+          for (const reference of topic.slos) {
+            const referencePath = buildSourcePath(subject.id, unit.unit_number, slugify(topic.name), reference.id);
+            if (allPaths.has(referencePath)) throw new Error(`Duplicate source_path: ${referencePath}`);
+            allPaths.add(referencePath);
+            counts.slos++;
+          }
+        }
+      }
+    }
+    console.log(`\nSyllabus validation successful (${coverageStatus ?? "legacy MDCAT source"}).`);
+    console.table(counts);
+    console.log(`Total syllabus nodes: ${counts.units + counts.topics + counts.slos}`);
+    console.log("\nDRY RUN: local validation only; no database connection or modification.");
+    return;
+  }
+
+  const supabase = createSupabaseClient();
 
   const { data: subjects, error } = await supabase
     .from("subjects")
@@ -352,11 +419,6 @@ async function main() {
 
   console.log(`Total official nodes: ${totalNodes}`);
 
-  if (dryRun) {
-    console.log("\nDRY RUN: No database records were modified.");
-    return;
-  }
-
   // Import units first.
   const unitNodes: SyllabusNode[] = [];
 
@@ -380,13 +442,26 @@ async function main() {
         // sort_order is an integer; the original identifier stays in source_path.
         sort_order: unitIndex + 1,
         metadata: {
-          official_unit_number: String(unit.unit_number),
+          official_unit_number: String(unit.chapter_number ?? unit.unit_number),
+          official_unit_part: unit.part ?? null,
+          unit_path_identifier: String(unit.unit_number),
+          source_id: unit.source_id ?? null,
+          source_pages: unit.source_pages ?? null,
+          source_reference_status: unit.source_reference_status ?? null,
+          exam_key: syllabus.metadata?.exam_key ?? "mdcat",
+          category_key: syllabus.metadata?.category_key ?? null,
+          verification_status: syllabus.metadata?.verification_status ?? "verified",
+          coverage_status: syllabus.metadata?.coverage_status ?? "legacy_mdcat",
+          source_urls: [
+            ...(syllabus.metadata?.source_url ? [syllabus.metadata.source_url] : []),
+            ...(syllabus.metadata?.sources ?? []).map((source) => source.url),
+          ],
         },
       });
     });
   }
 
-  const unitIds = await upsertNodes(unitNodes);
+  const unitIds = await upsertNodes(supabase, unitNodes);
 
   // Import topics after units.
   const topicNodes: SyllabusNode[] = [];
@@ -422,13 +497,20 @@ async function main() {
             slugify(topic.name)
           ),
           sort_order: index + 1,
-          metadata: {},
+          metadata: {
+            exam_key: syllabus.metadata?.exam_key ?? "mdcat",
+            category_key: syllabus.metadata?.category_key ?? null,
+            verification_status: syllabus.metadata?.verification_status ?? "verified",
+            coverage_status: syllabus.metadata?.coverage_status ?? "legacy_mdcat",
+            reference_granularity: topic.reference_granularity ?? null,
+            mapping_status: topic.mapping_status ?? null,
+          },
         });
       });
     }
   }
 
-  const topicIds = await upsertNodes(topicNodes);
+  const topicIds = await upsertNodes(supabase, topicNodes);
 
   // Import SLOs after topics.
   const sloNodes: SyllabusNode[] = [];
@@ -457,7 +539,9 @@ async function main() {
             subject_id: databaseSubjectId,
             parent_id: topicId,
             node_type: "slo",
-            title: `SLO ${slo.id}`,
+            title: (syllabus.metadata?.reference_node_label ?? "SLO") === "SLO"
+              ? `SLO ${slo.id}`
+              : topic.name,
             content: slo.text,
             source_identifier: slo.id,
             source_path: buildSourcePath(
@@ -467,14 +551,22 @@ async function main() {
               slo.id
             ),
             sort_order: index + 1,
-            metadata: {},
+            metadata: {
+              exam_key: syllabus.metadata?.exam_key ?? "mdcat",
+              category_key: syllabus.metadata?.category_key ?? null,
+              verification_status: syllabus.metadata?.verification_status ?? "verified",
+              coverage_status: syllabus.metadata?.coverage_status ?? "legacy_mdcat",
+              reference_type: slo.reference_type ?? "official_slo",
+              source_id: slo.source_id ?? unit.source_id ?? null,
+              official_question_count: slo.question_count ?? null,
+            },
           });
         });
       }
     }
   }
 
-  await upsertNodes(sloNodes);
+  await upsertNodes(supabase, sloNodes);
 
   console.log("\nSyllabus import completed successfully.");
   console.table(counts);

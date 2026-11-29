@@ -1,0 +1,30 @@
+# Original initial ECAT practice set. @ values are existing chapter references,
+# not invented SLOs or topic-level UET claims.
+
+@ ecat_chemistry-i-chapter-1
+E|Across a period from left to right, how does atomic radius generally change?|It decreases|It increases|It remains constant|It first increases and then remains constant|Nuclear charge increases across a period while added electrons enter the same main shell, so the effective attraction generally increases.
+E|How many valence electrons do the halogens generally have?|7|1|2|8|Halogens have an outer configuration of ns^2 np^5, giving seven valence electrons.
+E|Which element is generally the most metallic among sodium, magnesium and chlorine?|Sodium|Magnesium|Chlorine|They are equally metallic|Metallic character decreases from left to right across a period, placing sodium highest among these three.
+E|Which halogen has the greatest electronegativity?|Fluorine|Chlorine|Bromine|Iodine|Electronegativity decreases down the halogen group, so fluorine is greatest.
+M|Why is the first ionization energy of magnesium greater than that of aluminium?|Aluminium's outer electron is in a higher-energy 3p subshell|Magnesium has one more occupied shell|Aluminium has a smaller atomic radius than magnesium|Magnesium has fewer protons than aluminium|The electron removed from aluminium is a 3p electron, which is higher in energy and easier to remove than magnesium's 3s electron.
+
+@ ecat_chemistry-i-chapter-3
+E|What type of bonding primarily holds sodium and chloride ions together in solid sodium chloride?|Ionic bonding|Metallic bonding|Nonpolar covalent bonding|Hydrogen bonding|Sodium chloride consists of oppositely charged ions held by electrostatic attraction.
+E|What is the molecular shape of methane, CH4?|Tetrahedral|Trigonal planar|Bent|Linear|Four bonding pairs around carbon arrange tetrahedrally to minimize repulsion.
+M|What is the molecular shape of ammonia, NH3?|Trigonal pyramidal|Trigonal planar|Tetrahedral|Linear|Nitrogen has three bonding pairs and one lone pair, giving a trigonal-pyramidal molecular shape.
+E|What is the bond order of the O-O bond in an oxygen molecule, O2, in the elementary molecular orbital model?|2|1|3|0|The molecular orbital configuration of O2 gives a bond order of 2.
+M|Why is a water molecule polar?|Its bent shape prevents the polar O-H bond dipoles from cancelling|Its O-H bonds are nonpolar|Its linear shape adds the two bond dipoles|It has no bond dipoles|Water has polar O-H bonds and a bent geometry, so the bond dipoles have a nonzero resultant.
+
+@ ecat_chemistry-i-chapter-4
+E|How many molecules are present in 0.25 mol of carbon dioxide? Use N_A for Avogadro's constant.|0.25 N_A|4 N_A|N_A|0.50 N_A|The number of molecules is amount in moles times Avogadro's constant, or 0.25 N_A.
+M|In 2Al + 3Cl2 -> 2AlCl3, how many moles of aluminium are needed to react with 3 mol of chlorine gas?|2 mol|1 mol|3 mol|6 mol|The balanced equation requires 2 mol Al for every 3 mol Cl2.
+E|What mass of sodium chloride corresponds to 0.50 mol? Use a molar mass of 58.5 g/mol.|29.25 g|58.5 g|117 g|0.50 g|Mass equals amount times molar mass: 0.50(58.5) = 29.25 g.
+M|A compound contains 12 g of carbon and 2 g of hydrogen. What is its empirical formula? Use atomic masses C = 12 and H = 1.|CH2|CH|CH4|C2H|The amounts are 1 mol carbon and 2 mol hydrogen, giving the simplest ratio CH2.
+H|For 2H2 + O2 -> 2H2O, what amount of water can form from 5 mol H2 and 2 mol O2?|4 mol|5 mol|2 mol|7 mol|Two moles of O2 require four moles of H2, so O2 is limiting and forms 4 mol H2O.
+
+@ ecat_chemistry-ii-chapter-1
+E|How does atomic radius generally change down Group 2?|It increases|It decreases|It stays constant|It alternates regularly|Each step down Group 2 adds an occupied electron shell, so the atomic radius generally increases.
+E|Which products form when calcium reacts with water?|Calcium hydroxide and hydrogen|Calcium oxide and oxygen|Calcium hydride and oxygen|Calcium carbonate and hydrogen|The reaction is Ca + 2H2O -> Ca(OH)2 + H2.
+M|What are the products when magnesium carbonate is heated strongly?|Magnesium oxide and carbon dioxide|Magnesium and carbon monoxide|Magnesium hydroxide and carbon dioxide|Magnesium oxide and carbon monoxide|A Group 2 carbonate thermally decomposes to its oxide and carbon dioxide: MgCO3 -> MgO + CO2.
+M|Which hydroxide is more soluble in water, magnesium hydroxide or barium hydroxide?|Barium hydroxide|Magnesium hydroxide|They have equal solubility|Neither dissolves at all|The solubility of Group 2 hydroxides generally increases down the group, making barium hydroxide more soluble.
+H|How does the thermal stability of Group 2 carbonates generally change down the group?|It increases|It decreases|It remains constant|It becomes zero after magnesium|Larger cations lower the carbonate ion's polarization, so the carbonates become more thermally stable down the group.

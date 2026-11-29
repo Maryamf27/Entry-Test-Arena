@@ -1,0 +1,562 @@
+{
+  "schema_version": 1,
+  "reference_scheme": "subject/unit/{unit_number}/topic/{topic_slug}",
+  "answer_index_base": 0,
+  "metadata": {
+    "exam_key": "ecat",
+    "category_key": "pre_engineering",
+    "syllabus_source_url": "https://ecat.uet.edu.pk/general/ecat",
+    "syllabus_source_urls": [
+      "https://ecat.uet.edu.pk/general/ecat",
+      "https://admission.uet.edu.pk/program/1",
+      "https://pectaa.edu.pk/curriculum-compliance/",
+      "https://pectaa.edu.pk/books-and-publications/",
+      "https://pectaa.edu.pk/wp-content/uploads/2026/11/ALP-Notification-Grade-11.pdf",
+      "https://pectaa.edu.pk/wp-content/uploads/2026/11/ALPs-Notification-14.11.2026-1258-2.pdf"
+    ],
+    "verification_status": "partial",
+    "coverage_status": "partial_chapter_reference_only"
+  },
+  "questions": [
+    {
+      "question": "For z = 3 - 4i, what is the modulus of z?",
+      "options": [
+        "1",
+        "7",
+        "5",
+        "25"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The modulus is sqrt(3^2 + (-4)^2), which equals 5.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-01",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-01/topic/complex-numbers",
+      "slo_reference": "ecat_mathematics-i-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the complex conjugate of 2 + 5i?",
+      "options": [
+        "2 + 5i",
+        "-2 - 5i",
+        "-2 + 5i",
+        "2 - 5i"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Conjugation changes the sign of the imaginary part and leaves the real part unchanged.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-01",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-01/topic/complex-numbers",
+      "slo_reference": "ecat_mathematics-i-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is i^6?",
+      "options": [
+        "-1",
+        "1",
+        "i",
+        "-i"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Since i^4 = 1, i^6 = i^4 times i^2 = -1.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-01",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-01/topic/complex-numbers",
+      "slo_reference": "ecat_mathematics-i-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the product (2 + i)(1 - 2i)?",
+      "options": [
+        "4 + 3i",
+        "4 - 3i",
+        "2 - 3i",
+        "3 - 4i"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Expanding gives 2 - 4i + i - 2i^2, and i^2 = -1, so the result is 4 - 3i.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-01",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-01/topic/complex-numbers",
+      "slo_reference": "ecat_mathematics-i-chapter-1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "If z = a + bi and z plus its conjugate equals 10, what is a?",
+      "options": [
+        "10",
+        "0",
+        "5",
+        "-5"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The sum of z and its conjugate is 2a, so 2a = 10 and a = 5.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-01",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-01/topic/complex-numbers",
+      "slo_reference": "ecat_mathematics-i-chapter-1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "For x measured in radians, what is the derivative of sin x with respect to x?",
+      "options": [
+        "-cos x",
+        "cos x",
+        "sin x",
+        "-sin x"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The derivative of sin x with respect to x, when x is in radians, is cos x.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-13",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-13/topic/differentiations",
+      "slo_reference": "ecat_mathematics-i-chapter-13",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-13; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "If f(x) = 3x - 2, what is f(4)?",
+      "options": [
+        "8",
+        "12",
+        "14",
+        "10"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Substituting x = 4 gives 3 times 4 minus 2, which is 10.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-02",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-02/topic/functions-and-graphs",
+      "slo_reference": "ecat_mathematics-i-chapter-2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the domain of f(x) = sqrt(x - 5) over the real numbers?",
+      "options": [
+        "x >= 5",
+        "x > 5",
+        "x <= 5",
+        "All real numbers"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The radicand must be nonnegative, so x - 5 >= 0 and x >= 5.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-02",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-02/topic/functions-and-graphs",
+      "slo_reference": "ecat_mathematics-i-chapter-2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "If f(x) = 2x + 7, what is the inverse function f^-1(x)?",
+      "options": [
+        "(x + 7)/2",
+        "(x - 7)/2",
+        "2x - 7",
+        "7 - 2x"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Writing y = 2x + 7 and solving for x gives x = (y - 7)/2.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-02",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-02/topic/functions-and-graphs",
+      "slo_reference": "ecat_mathematics-i-chapter-2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the range of f(x) = (x - 1)^2 over the real numbers?",
+      "options": [
+        "y > 0",
+        "y <= 0",
+        "y >= 0",
+        "All real numbers"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "A square is never negative and equals zero at x = 1.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-02",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-02/topic/functions-and-graphs",
+      "slo_reference": "ecat_mathematics-i-chapter-2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "Let f(x) = x^2 - 1 and g(x) = 2x + 1. What is f(g(-1))?",
+      "options": [
+        "-1",
+        "1",
+        "3",
+        "0"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "First g(-1) = -1, then f(-1) = (-1)^2 - 1 = 0.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-02",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-02/topic/functions-and-graphs",
+      "slo_reference": "ecat_mathematics-i-chapter-2",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "For x^2 - 7x + 10 = 0, what is the product of the roots?",
+      "options": [
+        "10",
+        "7",
+        "-10",
+        "-7"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "For ax^2 + bx + c = 0, the product of the roots is c/a, which here is 10.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-03",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-03/topic/theory-of-quadratic-functions",
+      "slo_reference": "ecat_mathematics-i-chapter-3",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "How many real roots does 2x^2 + 3x + 4 = 0 have?",
+      "options": [
+        "1",
+        "0",
+        "2",
+        "Infinitely many"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Its discriminant is 3^2 - 4(2)(4) = -23, which is negative.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-03",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-03/topic/theory-of-quadratic-functions",
+      "slo_reference": "ecat_mathematics-i-chapter-3",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the vertex of y = x^2 - 6x + 5?",
+      "options": [
+        "(-3, -4)",
+        "(3, 4)",
+        "(3, -4)",
+        "(6, 5)"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The vertex x-coordinate is -b/(2a) = 3; substituting 3 gives y = -4.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-03",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-03/topic/theory-of-quadratic-functions",
+      "slo_reference": "ecat_mathematics-i-chapter-3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What are the solutions of x^2 - 9 = 0?",
+      "options": [
+        "x = -9 or x = 9",
+        "x = 3 only",
+        "x = -3 only",
+        "x = -3 or x = 3"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Factoring gives (x - 3)(x + 3) = 0, so both -3 and 3 are solutions.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-03",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-03/topic/theory-of-quadratic-functions",
+      "slo_reference": "ecat_mathematics-i-chapter-3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What are the roots of 2x^2 - 5x + 3 = 0?",
+      "options": [
+        "x = 1 and x = 3/2",
+        "x = -1 and x = -3/2",
+        "x = 2 and x = 3",
+        "x = 1/2 and x = 3"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Factoring gives (2x - 3)(x - 1) = 0, so the roots are 3/2 and 1.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-03",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-03/topic/theory-of-quadratic-functions",
+      "slo_reference": "ecat_mathematics-i-chapter-3",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the determinant of the matrix with rows [2, 3] and [1, 4]?",
+      "options": [
+        "11",
+        "8",
+        "-5",
+        "5"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The determinant is 2 times 4 minus 3 times 1, which equals 5.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-04",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-04/topic/matrices-and-determinants",
+      "slo_reference": "ecat_mathematics-i-chapter-4",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "For any 2 by 2 matrix A, what is I times A when I is the 2 by 2 identity matrix?",
+      "options": [
+        "A",
+        "The zero matrix",
+        "The transpose of A",
+        "2A"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The identity matrix leaves a matrix unchanged under multiplication.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-04",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-04/topic/matrices-and-determinants",
+      "slo_reference": "ecat_mathematics-i-chapter-4",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "If A has rows [1, 2] and [3, 0], what is A times the column vector [2, -1]?",
+      "options": [
+        "[0, 5]",
+        "[0, 6]",
+        "[4, 6]",
+        "[2, -3]"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The first component is 1(2) + 2(-1) = 0; the second is 3(2) + 0(-1) = 6.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-04",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-04/topic/matrices-and-determinants",
+      "slo_reference": "ecat_mathematics-i-chapter-4",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "For what value of k does the determinant of the matrix with rows [k, 2] and [3, 4] equal 2?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The determinant is 4k - 6. Setting it equal to 2 gives 4k = 8, so k = 2.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-04",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-04/topic/matrices-and-determinants",
+      "slo_reference": "ecat_mathematics-i-chapter-4",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "If A is a 2 by 2 matrix, how does det(3A) relate to det(A)?",
+      "options": [
+        "det(3A) = 3 det(A)",
+        "det(3A) = det(A) + 3",
+        "det(3A) = 27 det(A)",
+        "det(3A) = 9 det(A)"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Scaling each of two rows by 3 scales the determinant by 3 times 3, or 9.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-04",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-04/topic/matrices-and-determinants",
+      "slo_reference": "ecat_mathematics-i-chapter-4",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "In the decomposition (3x + 5)/((x + 1)(x + 2)) = A/(x + 1) + B/(x + 2), what are A and B?",
+      "options": [
+        "A = 1, B = 2",
+        "A = 3, B = 2",
+        "A = 2, B = 3",
+        "A = 2, B = 1"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Combining the fractions gives [A(x + 2) + B(x + 1)]/((x + 1)(x + 2)). Matching coefficients gives A + B = 3 and 2A + B = 5, so A = 2 and B = 1.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-05",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-05/topic/partial-fractions",
+      "slo_reference": "ecat_mathematics-i-chapter-5",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-5; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "An arithmetic sequence begins 4, 7, 10, ... What is its 12th term?",
+      "options": [
+        "37",
+        "34",
+        "36",
+        "40"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The first term is 4 and the common difference is 3. The 12th term is 4 + 11(3) = 37.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-06",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-06/topic/sequences-and-series",
+      "slo_reference": "ecat_mathematics-i-chapter-6",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-6; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the sum of the first 8 terms of the arithmetic sequence 3, 7, 11, ...?",
+      "options": [
+        "124",
+        "136",
+        "132",
+        "140"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The eighth term is 3 + 7(4) = 31. The sum is 8(3 + 31)/2 = 136.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-06",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-06/topic/sequences-and-series",
+      "slo_reference": "ecat_mathematics-i-chapter-6",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-6; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "How many different groups of 3 students can be selected from 7 students?",
+      "options": [
+        "21",
+        "42",
+        "35",
+        "210"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Order does not matter, so the number is 7 choose 3 = 7!/(3!4!) = 35.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-07",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-07/topic/permutations-and-combinations",
+      "slo_reference": "ecat_mathematics-i-chapter-7",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-7; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "In how many ways can 2 different books be selected and arranged from 6 different books?",
+      "options": [
+        "15",
+        "12",
+        "36",
+        "30"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The first position has 6 choices and the second has 5, giving 6 times 5 = 30 arrangements.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-07",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-07/topic/permutations-and-combinations",
+      "slo_reference": "ecat_mathematics-i-chapter-7",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-7; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the coefficient of x^3 in the expansion of (1 + 2x)^5?",
+      "options": [
+        "40",
+        "60",
+        "120",
+        "80"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The x^3 term is choose(5, 3)(2x)^3, so its coefficient is 10 times 8 = 80.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-08",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-08/topic/mathematical-induction-and-binomial-theorem",
+      "slo_reference": "ecat_mathematics-i-chapter-8",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-8; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the remainder when x^3 + 2x^2 - 5 is divided by x - 2?",
+      "options": [
+        "5",
+        "8",
+        "11",
+        "13"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "By the remainder theorem, the remainder is the polynomial evaluated at 2: 2^3 + 2(2^2) - 5 = 11.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-i-chapter-09",
+      "topic_id": "ecat_mathematics/unit/part-i-chapter-09/topic/division-of-polynomials",
+      "slo_reference": "ecat_mathematics-i-chapter-9",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-i-chapter-9; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the value of the definite integral from 0 to 2 of 3x^2 dx?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "An antiderivative is x^3. Evaluating at the bounds gives 2^3 - 0^3 = 8.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-ii-chapter-03",
+      "topic_id": "ecat_mathematics/unit/part-ii-chapter-03/topic/integration",
+      "slo_reference": "ecat_mathematics-ii-chapter-3",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-ii-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the distance between the points (1, 2) and (4, 6) in the coordinate plane?",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The distance is sqrt((4 - 1)^2 + (6 - 2)^2) = sqrt(9 + 16) = 5.",
+      "subject": "ecat_mathematics",
+      "unit_id": "ecat_mathematics/unit/part-ii-chapter-05",
+      "topic_id": "ecat_mathematics/unit/part-ii-chapter-05/topic/analytical-geometry",
+      "slo_reference": "ecat_mathematics-ii-chapter-5",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_mathematics-ii-chapter-5; UET topic-level inclusion is not individually confirmed."
+    }
+  ]
+}

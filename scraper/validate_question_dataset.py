@@ -11,6 +11,11 @@ from pathlib import Path
 SCRAPER_DIR = Path(__file__).resolve().parent
 PROJECT_DIR = SCRAPER_DIR.parent
 SYLLABUS_PATH = PROJECT_DIR / "data" / "mdcat-syllabus.json"
+SYLLABUS_PATHS_BY_EXAM = {
+    "mdcat": SYLLABUS_PATH,
+    "ecat": PROJECT_DIR / "data" / "ecat-pre-engineering-syllabus.json",
+    "nts_nat": PROJECT_DIR / "data" / "nts-nat-ie-syllabus.json",
+}
 DEFAULT_DATASET_PATH = (
     SCRAPER_DIR / "output" / "biology" / "authored-sample.json"
 )
@@ -54,6 +59,101 @@ def load_syllabus(path=SYLLABUS_PATH):
     if not isinstance(data.get("subjects"), list):
         raise ValueError("Official syllabus must contain a subjects array.")
     return data
+
+
+def validate_syllabus_structure(syllabus):
+    """Check source manifest integrity without assuming each reference is an SLO."""
+    errors = []
+    if not isinstance(syllabus, dict):
+        return ["Syllabus root must be a JSON object."]
+    metadata = syllabus.get("metadata", {})
+    metadata = metadata if isinstance(metadata, dict) else {}
+    exam_key = metadata.get("exam_key")
+    sources = metadata.get("sources", [])
+    known_source_ids = {
+        source.get("id")
+        for source in sources
+        if isinstance(source, dict) and isinstance(source.get("id"), str)
+    } if isinstance(sources, list) else set()
+    subjects = syllabus.get("subjects")
+    if not isinstance(subjects, list) or not subjects:
+        return ["Official syllabus must contain a non-empty subjects array."]
+
+    seen_subjects = set()
+    for subject in subjects:
+        if not isinstance(subject, dict):
+            errors.append("Each syllabus subject must be an object.")
+            continue
+        subject_id = subject.get("id")
+        if not isinstance(subject_id, str) or not subject_id:
+            errors.append("Each syllabus subject must have a non-empty id.")
+            continue
+        if subject_id in seen_subjects:
+            errors.append(f"Duplicate syllabus subject: {subject_id}.")
+        seen_subjects.add(subject_id)
+
+        if exam_key == "ecat" and not subject_id.startswith("ecat_"):
+            errors.append(f"Subject {subject_id} does not belong to ECAT.")
+        elif exam_key == "nts_nat" and not subject_id.startswith("nat_ie_"):
+            errors.append(f"Subject {subject_id} does not belong to NTS NAT.")
+        elif exam_key == "mdcat" and subject_id.startswith(("ecat_", "nat_ie_")):
+            errors.append(f"Subject {subject_id} does not belong to MDCAT.")
+
+        units = subject.get("official_units")
+        if not isinstance(units, list):
+            errors.append(f"official_units must be an array for {subject_id}.")
+            continue
+        seen_units = set()
+        seen_references = set()
+        for unit in units:
+            if not isinstance(unit, dict):
+                errors.append(f"Each unit must be an object in {subject_id}.")
+                continue
+            number = str(unit.get("unit_number", "")).strip()
+            if not number or not isinstance(unit.get("title"), str) or not unit["title"].strip():
+                errors.append(f"Unit number and title are required for {subject_id}.")
+            if number in seen_units:
+                errors.append(f"Duplicate unit/chapter reference {number} in {subject_id}.")
+            seen_units.add(number)
+            source_id = unit.get("source_id")
+            if source_id and source_id not in known_source_ids:
+                errors.append(f"Unit {number} in {subject_id} references an unknown source id {source_id}.")
+            topics = unit.get("topics")
+            if not isinstance(topics, list):
+                errors.append(f"topics must be an array for {subject_id}, unit {number}.")
+                continue
+            seen_topics = set()
+            for topic in topics:
+                if not isinstance(topic, dict) or not isinstance(topic.get("name"), str) or not topic["name"].strip():
+                    errors.append(f"Topic name is required for {subject_id}, unit {number}.")
+                    continue
+                slug = slugify(topic["name"])
+                if slug in seen_topics:
+                    errors.append(f"Duplicate topic reference {topic['name']} in {subject_id}, unit {number}.")
+                seen_topics.add(slug)
+                references = topic.get("slos")
+                if not isinstance(references, list):
+                    errors.append(f"Reference list must be an array for {subject_id}, topic {topic['name']}.")
+                    continue
+                for reference in references:
+                    if not isinstance(reference, dict):
+                        errors.append(f"Each source reference must be an object for {subject_id}, topic {topic['name']}.")
+                        continue
+                    reference_id = reference.get("id")
+                    reference_text = reference.get("text")
+                    if not isinstance(reference_id, str) or not reference_id.strip() or not isinstance(reference_text, str) or not reference_text.strip():
+                        errors.append(f"Reference id and text are required for {subject_id}, topic {topic['name']}.")
+                        continue
+                    if reference_id in seen_references:
+                        errors.append(f"Duplicate source reference {reference_id} in {subject_id}.")
+                    seen_references.add(reference_id)
+                    reference_type = reference.get("reference_type")
+                    if reference_type is not None and (not isinstance(reference_type, str) or not reference_type.strip()):
+                        errors.append(f"Invalid reference_type for {subject_id}, reference {reference_id}.")
+                    reference_source_id = reference.get("source_id")
+                    if reference_source_id and reference_source_id not in known_source_ids:
+                        errors.append(f"Reference {reference_id} in {subject_id} uses unknown source id {reference_source_id}.")
+    return errors
 
 
 def build_syllabus_index(syllabus):
@@ -128,6 +228,29 @@ def validate_dataset(dataset, syllabus):
         return errors + ["questions must be an array."]
     if not questions:
         errors.append("questions must contain at least one question.")
+
+    syllabus_metadata = syllabus.get("metadata", {})
+    if not isinstance(syllabus_metadata, dict):
+        syllabus_metadata = {}
+    coverage_status = syllabus_metadata.get("coverage_status")
+    if coverage_status in {"subject_combination_only", "unavailable"}:
+        errors.append(
+            "The selected syllabus source does not provide verified unit/topic/reference coverage; "
+            "questions cannot be validated against invented references."
+        )
+    dataset_metadata = dataset.get("metadata", {})
+    syllabus_exam = syllabus_metadata.get("exam_key")
+    dataset_exam = dataset_metadata.get("exam_key") if isinstance(dataset_metadata, dict) else None
+    dataset_category = dataset_metadata.get("category_key") if isinstance(dataset_metadata, dict) else None
+    syllabus_category = syllabus_metadata.get("category_key")
+    if isinstance(dataset_exam, str) and isinstance(syllabus_exam, str) and dataset_exam != syllabus_exam:
+        errors.append(
+            f"Dataset examination '{dataset_exam}' does not match syllabus examination '{syllabus_exam}'."
+        )
+    if dataset_category and syllabus_category and dataset_category != syllabus_category:
+        errors.append(
+            f"Dataset category '{dataset_category}' does not match syllabus category '{syllabus_category}'."
+        )
 
     subjects, units, topics = build_syllabus_index(syllabus)
     seen_questions = {}
@@ -207,7 +330,7 @@ def validate_dataset(dataset, syllabus):
                 or slo_reference not in topic["slo_references"]
             ):
                 errors.append(
-                    f"{location}.slo_reference is not an SLO of the selected topic."
+                    f"{location}.slo_reference is not an official reference of the selected topic."
                 )
 
         difficulty = item.get("difficulty")
@@ -248,21 +371,36 @@ def main(argv=None):
     parser.add_argument(
         "--syllabus",
         type=Path,
-        default=SYLLABUS_PATH,
-        help="Syllabus JSON used to validate this dataset (defaults to MDCAT).",
+        default=None,
+        help="Syllabus JSON; inferred from dataset metadata when omitted, otherwise defaults to MDCAT.",
     )
     args = parser.parse_args(argv)
 
     try:
         dataset = json.loads(args.dataset.read_text(encoding="utf-8"))
-        syllabus = load_syllabus(args.syllabus)
+        syllabus_path = args.syllabus
+        if syllabus_path is None:
+            dataset_metadata = dataset.get("metadata") if isinstance(dataset, dict) else None
+            exam_key = dataset_metadata.get("exam_key") if isinstance(dataset_metadata, dict) else None
+            if not isinstance(exam_key, str):
+                exam_key = None
+            syllabus_path = SYLLABUS_PATHS_BY_EXAM.get(exam_key, SYLLABUS_PATH)
+        syllabus = load_syllabus(syllabus_path)
     except (OSError, json.JSONDecodeError, ValueError) as error:
         print(f"Validation could not run: {error}", file=sys.stderr)
+        return 2
+
+    syllabus_errors = validate_syllabus_structure(syllabus)
+    if syllabus_errors:
+        print(f"Syllabus structure errors: {len(syllabus_errors)}", file=sys.stderr)
+        for error in syllabus_errors:
+            print(f"  ERROR: {error}", file=sys.stderr)
         return 2
 
     errors = validate_dataset(dataset, syllabus)
     question_count = len(dataset.get("questions", [])) if isinstance(dataset, dict) else 0
     print(f"Dataset: {args.dataset}")
+    print(f"Syllabus: {syllabus_path}")
     print(f"Questions: {question_count}")
     print(f"Validation errors: {len(errors)}")
     for error in errors:

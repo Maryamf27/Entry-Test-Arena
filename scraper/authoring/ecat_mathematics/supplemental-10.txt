@@ -1,0 +1,27 @@
+# Supplemental mathematics questions. References are existing verified chapter headings.
+
+@ ecat_mathematics-i-chapter-5
+M|In the decomposition (3x + 5)/((x + 1)(x + 2)) = A/(x + 1) + B/(x + 2), what are A and B?|A = 2, B = 1|A = 1, B = 2|A = 3, B = 2|A = 2, B = 3|Combining the fractions gives [A(x + 2) + B(x + 1)]/((x + 1)(x + 2)). Matching coefficients gives A + B = 3 and 2A + B = 5, so A = 2 and B = 1.
+
+@ ecat_mathematics-i-chapter-6
+E|An arithmetic sequence begins 4, 7, 10, ... What is its 12th term?|37|34|36|40|The first term is 4 and the common difference is 3. The 12th term is 4 + 11(3) = 37.
+M|What is the sum of the first 8 terms of the arithmetic sequence 3, 7, 11, ...?|136|124|132|140|The eighth term is 3 + 7(4) = 31. The sum is 8(3 + 31)/2 = 136.
+
+@ ecat_mathematics-i-chapter-7
+E|How many different groups of 3 students can be selected from 7 students?|35|21|42|210|Order does not matter, so the number is 7 choose 3 = 7!/(3!4!) = 35.
+M|In how many ways can 2 different books be selected and arranged from 6 different books?|30|15|12|36|The first position has 6 choices and the second has 5, giving 6 times 5 = 30 arrangements.
+
+@ ecat_mathematics-i-chapter-8
+H|What is the coefficient of x^3 in the expansion of (1 + 2x)^5?|80|40|60|120|The x^3 term is choose(5, 3)(2x)^3, so its coefficient is 10 times 8 = 80.
+
+@ ecat_mathematics-i-chapter-9
+M|What is the remainder when x^3 + 2x^2 - 5 is divided by x - 2?|11|5|8|13|By the remainder theorem, the remainder is the polynomial evaluated at 2: 2^3 + 2(2^2) - 5 = 11.
+
+@ ecat_mathematics-i-chapter-13
+E|For x measured in radians, what is the derivative of sin x with respect to x?|cos x|-cos x|sin x|-sin x|The derivative of sin x with respect to x, when x is in radians, is cos x.
+
+@ ecat_mathematics-ii-chapter-5
+E|What is the distance between the points (1, 2) and (4, 6) in the coordinate plane?|5|4|6|7|The distance is sqrt((4 - 1)^2 + (6 - 2)^2) = sqrt(9 + 16) = 5.
+
+@ ecat_mathematics-ii-chapter-3
+H|What is the value of the definite integral from 0 to 2 of 3x^2 dx?|8|4|6|12|An antiderivative is x^3. Evaluating at the bounds gives 2^3 - 0^3 = 8.

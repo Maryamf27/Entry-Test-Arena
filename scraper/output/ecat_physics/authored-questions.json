@@ -1,0 +1,562 @@
+{
+  "schema_version": 1,
+  "reference_scheme": "subject/unit/{unit_number}/topic/{topic_slug}",
+  "answer_index_base": 0,
+  "metadata": {
+    "exam_key": "ecat",
+    "category_key": "pre_engineering",
+    "syllabus_source_url": "https://ecat.uet.edu.pk/general/ecat",
+    "syllabus_source_urls": [
+      "https://ecat.uet.edu.pk/general/ecat",
+      "https://admission.uet.edu.pk/program/1",
+      "https://pectaa.edu.pk/curriculum-compliance/",
+      "https://pectaa.edu.pk/books-and-publications/",
+      "https://pectaa.edu.pk/wp-content/uploads/2026/11/ALP-Notification-Grade-11.pdf",
+      "https://pectaa.edu.pk/wp-content/uploads/2026/11/ALPs-Notification-14.11.2026-1258-2.pdf"
+    ],
+    "verification_status": "partial",
+    "coverage_status": "partial_chapter_reference_only"
+  },
+  "questions": [
+    {
+      "question": "What is the SI base unit of thermodynamic temperature?",
+      "options": [
+        "degree Celsius",
+        "joule",
+        "watt",
+        "kelvin"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The SI base unit for thermodynamic temperature is the kelvin.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-01",
+      "topic_id": "ecat_physics/unit/part-i-chapter-01/topic/measurements",
+      "slo_reference": "ecat_physics-i-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the dimensional formula for speed?",
+      "options": [
+        "L T^-1",
+        "L T^-2",
+        "M L T^-1",
+        "M L T^-2"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Speed is distance divided by time, so its dimension is length times time to the power minus one.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-01",
+      "topic_id": "ecat_physics/unit/part-i-chapter-01/topic/measurements",
+      "slo_reference": "ecat_physics-i-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "How many significant figures are in 0.005060?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Leading zeros do not count, but the zero between 5 and 6 and the final decimal zero do count.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-01",
+      "topic_id": "ecat_physics/unit/part-i-chapter-01/topic/measurements",
+      "slo_reference": "ecat_physics-i-chapter-1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is 54 km/h in m/s?",
+      "options": [
+        "12 m/s",
+        "18 m/s",
+        "15 m/s",
+        "20 m/s"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Multiplying by 1000/3600 converts km/h to m/s, giving 15 m/s.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-01",
+      "topic_id": "ecat_physics/unit/part-i-chapter-01/topic/measurements",
+      "slo_reference": "ecat_physics-i-chapter-1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "Three measurements are 2.4 m, 2.6 m and 2.5 m. What is their arithmetic mean?",
+      "options": [
+        "2.4 m",
+        "2.6 m",
+        "7.5 m",
+        "2.5 m"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Their sum is 7.5 m, and dividing by 3 gives 2.5 m.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-01",
+      "topic_id": "ecat_physics/unit/part-i-chapter-01/topic/measurements",
+      "slo_reference": "ecat_physics-i-chapter-1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-1; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A 0.50 m wire carrying 3.0 A is perpendicular to a uniform magnetic field of 0.40 T. What is the magnetic force on the wire?",
+      "options": [
+        "0.24 N",
+        "0.60 N",
+        "1.5 N",
+        "6.0 N"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "For a perpendicular wire, F = BIL = 0.40 times 3.0 times 0.50 = 0.60 N.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-10",
+      "topic_id": "ecat_physics/unit/part-i-chapter-10/topic/electromagnetism",
+      "slo_reference": "ecat_physics-i-chapter-10",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-10; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A net force of 12 N acts on a 4 kg object. What is its acceleration?",
+      "options": [
+        "0.33 m/s^2",
+        "8 m/s^2",
+        "48 m/s^2",
+        "3 m/s^2"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Newton's second law gives a = F/m = 12/4 = 3 m/s^2.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-02",
+      "topic_id": "ecat_physics/unit/part-i-chapter-02/topic/force-and-motion",
+      "slo_reference": "ecat_physics-i-chapter-2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "An object starts from rest and accelerates at 3 m/s^2 for 4 s. What is its final speed?",
+      "options": [
+        "12 m/s",
+        "7 m/s",
+        "1.3 m/s",
+        "24 m/s"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Using v = u + at gives v = 0 + 3(4) = 12 m/s.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-02",
+      "topic_id": "ecat_physics/unit/part-i-chapter-02/topic/force-and-motion",
+      "slo_reference": "ecat_physics-i-chapter-2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A car's velocity changes from 20 m/s to 8 m/s in 4 s. What is its average acceleration?",
+      "options": [
+        "3 m/s^2",
+        "-3 m/s^2",
+        "-7 m/s^2",
+        "7 m/s^2"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Average acceleration is (8 - 20)/4 = -3 m/s^2.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-02",
+      "topic_id": "ecat_physics/unit/part-i-chapter-02/topic/force-and-motion",
+      "slo_reference": "ecat_physics-i-chapter-2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A 2 kg object moving at 5 m/s is acted on by a constant net force of 10 N in its direction for 2 s. What is its final speed?",
+      "options": [
+        "10 m/s",
+        "20 m/s",
+        "15 m/s",
+        "5 m/s"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The acceleration is 10/2 = 5 m/s^2, so the speed increases by 5(2) = 10 m/s.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-02",
+      "topic_id": "ecat_physics/unit/part-i-chapter-02/topic/force-and-motion",
+      "slo_reference": "ecat_physics-i-chapter-2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What net force is required to give a 60 kg object an acceleration of 2 m/s^2?",
+      "options": [
+        "30 N",
+        "62 N",
+        "240 N",
+        "120 N"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Newton's second law gives F = ma = 60(2) = 120 N.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-02",
+      "topic_id": "ecat_physics/unit/part-i-chapter-02/topic/force-and-motion",
+      "slo_reference": "ecat_physics-i-chapter-2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A point on a wheel is 0.50 m from its axis. If the wheel's angular speed is 4 rad/s, what is the point's tangential speed?",
+      "options": [
+        "0.125 m/s",
+        "4.5 m/s",
+        "2.0 m/s",
+        "8.0 m/s"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Tangential speed is r times angular speed, so v = 0.50(4) = 2.0 m/s.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-03",
+      "topic_id": "ecat_physics/unit/part-i-chapter-03/topic/circular-and-rotational-motion",
+      "slo_reference": "ecat_physics-i-chapter-3",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "An object moves at 6 m/s in a circle of radius 3 m. What is its centripetal acceleration?",
+      "options": [
+        "2 m/s^2",
+        "18 m/s^2",
+        "36 m/s^2",
+        "12 m/s^2"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Centripetal acceleration is v^2/r = 36/3 = 12 m/s^2.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-03",
+      "topic_id": "ecat_physics/unit/part-i-chapter-03/topic/circular-and-rotational-motion",
+      "slo_reference": "ecat_physics-i-chapter-3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A wheel completes one revolution in 0.50 s. What is its rotation frequency?",
+      "options": [
+        "2 Hz",
+        "0.50 Hz",
+        "1 Hz",
+        "4 Hz"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Frequency is the reciprocal of period, so f = 1/0.50 = 2 Hz.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-03",
+      "topic_id": "ecat_physics/unit/part-i-chapter-03/topic/circular-and-rotational-motion",
+      "slo_reference": "ecat_physics-i-chapter-3",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A 2 kg object moves at 5 m/s in a circle of radius 2.5 m. What is the required centripetal force?",
+      "options": [
+        "10 N",
+        "20 N",
+        "25 N",
+        "50 N"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Centripetal force is mv^2/r = 2(25)/2.5 = 20 N.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-03",
+      "topic_id": "ecat_physics/unit/part-i-chapter-03/topic/circular-and-rotational-motion",
+      "slo_reference": "ecat_physics-i-chapter-3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A perpendicular 8 N force acts 0.25 m from a pivot. What is the torque magnitude about the pivot?",
+      "options": [
+        "0.5 N m",
+        "8.25 N m",
+        "2 N m",
+        "32 N m"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "For a perpendicular force, torque magnitude is rF = 0.25(8) = 2 N m.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-03",
+      "topic_id": "ecat_physics/unit/part-i-chapter-03/topic/circular-and-rotational-motion",
+      "slo_reference": "ecat_physics-i-chapter-3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-3; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A constant force of 25 N moves an object 4 m in the direction of the force. How much work is done?",
+      "options": [
+        "29 J",
+        "80 J",
+        "100 J",
+        "125 J"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Work is force times displacement in the force direction: 25 times 4 = 100 J.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-04",
+      "topic_id": "ecat_physics/unit/part-i-chapter-04/topic/work-energy-and-power",
+      "slo_reference": "ecat_physics-i-chapter-4",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A 2 kg object starts from rest and gains 36 J of net work. What is its final speed?",
+      "options": [
+        "3 m/s",
+        "sqrt(18) m/s",
+        "18 m/s",
+        "6 m/s"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The work-energy theorem gives 36 = one half times 2 times v squared. Thus v squared is 36 and the speed is 6 m/s.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-04",
+      "topic_id": "ecat_physics/unit/part-i-chapter-04/topic/work-energy-and-power",
+      "slo_reference": "ecat_physics-i-chapter-4",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-4; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A 150 N force acts perpendicularly and uniformly on an area of 0.030 m^2. What pressure does it produce?",
+      "options": [
+        "4500 Pa",
+        "6000 Pa",
+        "7500 Pa",
+        "5000 Pa"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Pressure is force divided by area: 150/0.030 = 5000 Pa.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-05",
+      "topic_id": "ecat_physics/unit/part-i-chapter-05/topic/solids-and-fluid-dynamics",
+      "slo_reference": "ecat_physics-i-chapter-5",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-5; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "An ideal hydraulic system has input-piston area 2 cm^2 and output-piston area 50 cm^2. What output force results from an input force of 40 N?",
+      "options": [
+        "1000 N",
+        "800 N",
+        "400 N",
+        "2500 N"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Equal pressure in the two pistons gives output force 40 times (50/2) = 1000 N.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-05",
+      "topic_id": "ecat_physics/unit/part-i-chapter-05/topic/solids-and-fluid-dynamics",
+      "slo_reference": "ecat_physics-i-chapter-5",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-5; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "How much heat is needed to raise 0.20 kg of water by 5 K? Use a specific heat capacity of 4200 J kg^-1 K^-1.",
+      "options": [
+        "4200 J",
+        "2100 J",
+        "840 J",
+        "42000 J"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Using Q = mc delta T gives 0.20 times 4200 times 5 = 4200 J.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-06",
+      "topic_id": "ecat_physics/unit/part-i-chapter-06/topic/heat-and-thermodynamics",
+      "slo_reference": "ecat_physics-i-chapter-6",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-6; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A fixed amount of ideal gas is heated from 300 K to 450 K at constant volume. By what factor does its pressure change?",
+      "options": [
+        "It doubles",
+        "It becomes 1.5 times as large",
+        "It becomes 0.67 times as large",
+        "It remains unchanged"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "At fixed volume and amount, pressure is proportional to absolute temperature. The ratio is 450/300 = 1.5.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-06",
+      "topic_id": "ecat_physics/unit/part-i-chapter-06/topic/heat-and-thermodynamics",
+      "slo_reference": "ecat_physics-i-chapter-6",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-6; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A wave has frequency 5 Hz and wavelength 2 m. What is its speed?",
+      "options": [
+        "2.5 m/s",
+        "10 m/s",
+        "7 m/s",
+        "20 m/s"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Wave speed equals frequency times wavelength: 5 times 2 = 10 m/s.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-07",
+      "topic_id": "ecat_physics/unit/part-i-chapter-07/topic/waves-and-vibrations",
+      "slo_reference": "ecat_physics-i-chapter-7",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-7; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "Two coherent sources emit equal-amplitude waves in phase. At a point, their path difference is one half wavelength. What interference occurs there?",
+      "options": [
+        "Constructive interference",
+        "No interference",
+        "Destructive interference",
+        "The waves continue without combining"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "A half-wavelength path difference gives a phase difference of pi radians, so equal amplitudes cancel.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-07",
+      "topic_id": "ecat_physics/unit/part-i-chapter-07/topic/waves-and-vibrations",
+      "slo_reference": "ecat_physics-i-chapter-7",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-7; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "What is the equivalent resistance of 6 ohms and 3 ohms connected in parallel?",
+      "options": [
+        "3 ohms",
+        "2 ohms",
+        "4.5 ohms",
+        "9 ohms"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "For parallel resistors, 1/R = 1/6 + 1/3 = 1/2, so R = 2 ohms.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-i-chapter-09",
+      "topic_id": "ecat_physics/unit/part-i-chapter-09/topic/electrostatics-and-current-electricity",
+      "slo_reference": "ecat_physics-i-chapter-9",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-i-chapter-9; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A periodic motion has a period of 0.25 s. What is its frequency?",
+      "options": [
+        "0.25 Hz",
+        "2 Hz",
+        "8 Hz",
+        "4 Hz"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Frequency is the reciprocal of period, so f = 1/0.25 = 4 Hz.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-ii-chapter-02",
+      "topic_id": "ecat_physics/unit/part-ii-chapter-02/topic/simple-harmonic-motion",
+      "slo_reference": "ecat_physics-ii-chapter-2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-ii-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "For x = A sin(omega t), what is the displacement at t = T/4?",
+      "options": [
+        "A",
+        "0",
+        "A/2",
+        "-A"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "At one quarter of a period, omega t = pi/2, and sin(pi/2) = 1.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-ii-chapter-02",
+      "topic_id": "ecat_physics/unit/part-ii-chapter-02/topic/simple-harmonic-motion",
+      "slo_reference": "ecat_physics-ii-chapter-2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-ii-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "An oscillator has amplitude 0.20 m and angular frequency 10 rad/s. What is its maximum speed?",
+      "options": [
+        "0.5 m/s",
+        "2 m/s",
+        "10.2 m/s",
+        "20 m/s"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The maximum speed is omega A = 10(0.20) = 2 m/s.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-ii-chapter-02",
+      "topic_id": "ecat_physics/unit/part-ii-chapter-02/topic/simple-harmonic-motion",
+      "slo_reference": "ecat_physics-ii-chapter-2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-ii-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "For an ideal mass-spring oscillator, what happens to the period if the mass is multiplied by 4 while the spring constant is unchanged?",
+      "options": [
+        "It becomes four times as large",
+        "It is halved",
+        "It doubles",
+        "It is unchanged"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Since T = 2 pi sqrt(m/k), multiplying m by 4 multiplies T by sqrt(4) = 2.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-ii-chapter-02",
+      "topic_id": "ecat_physics/unit/part-ii-chapter-02/topic/simple-harmonic-motion",
+      "slo_reference": "ecat_physics-ii-chapter-2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-ii-chapter-2; UET topic-level inclusion is not individually confirmed."
+    },
+    {
+      "question": "A simple pendulum's length is reduced from 1.0 m to 0.25 m. For small oscillations, how does its period change?",
+      "options": [
+        "It doubles",
+        "It becomes one quarter as large",
+        "It is unchanged",
+        "It becomes half as large"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The period is proportional to the square root of length, and sqrt(0.25/1.0) = 0.5.",
+      "subject": "ecat_physics",
+      "unit_id": "ecat_physics/unit/part-ii-chapter-02",
+      "topic_id": "ecat_physics/unit/part-ii-chapter-02/topic/simple-harmonic-motion",
+      "slo_reference": "ecat_physics-ii-chapter-2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "Arena original item; independently authored for UET ECAT Pre-Engineering and mapped to PECTAA chapter-heading reference ecat_physics-ii-chapter-2; UET topic-level inclusion is not individually confirmed."
+    }
+  ]
+}

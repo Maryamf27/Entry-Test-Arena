@@ -14,6 +14,7 @@ import {
 } from "@/lib/practice/difficulty";
 import { questionsQuerySchema } from "@/lib/practice/validation";
 import { listActiveQuestions } from "@/lib/practice/repository";
+import { countMockEligibleQuestions } from "@/lib/practice/mock-question-count";
 import { ApiError } from "@/lib/practice/errors";
 import { DifficultyBadge } from "@/components/practice/question-card";
 
@@ -87,7 +88,9 @@ type RpcArgs = {
  * tests can prove the repository strips them. Any table read throws: the
  * repository must never load the question bank.
  */
-function fakeDb(bank: DbRow[], opts: { rawRows?: DbRow[]; error?: string } = {}) {
+type SubjectAssociation = { question_id: string; subject_id: string; status: string; is_active: boolean };
+
+function fakeDb(bank: DbRow[], opts: { rawRows?: DbRow[]; error?: string; associations?: SubjectAssociation[] } = {}) {
   const calls: Array<{ name: string; args: RpcArgs }> = [];
   const db = {
     from() {
@@ -99,7 +102,7 @@ function fakeDb(bank: DbRow[], opts: { rawRows?: DbRow[]; error?: string } = {})
       if (opts.rawRows) return { data: opts.rawRows, error: null };
       const rows = bank
         .filter((r) => r.is_active)
-        .filter((r) => !args.p_subject_id || r.subject_id === args.p_subject_id)
+        .filter((r) => !args.p_subject_id || r.subject_id === args.p_subject_id || opts.associations?.some((a) => a.question_id === r.id && a.subject_id === args.p_subject_id))
         .filter((r) => !args.p_unit_id || r.unit_id === args.p_unit_id)
         .filter((r) => !args.p_topic_id || r.topic_id === args.p_topic_id)
         .filter((r) => !args.p_slo_node_id || r.slo_node_id === args.p_slo_node_id)
@@ -282,12 +285,69 @@ describe("listActiveQuestions: sampling", () => {
     assert.equal(mismatch.length, 0, "a unit from a different subject matches nothing");
   });
 
+  it("retrieves shared ECAT practice questions through their exam-subject association", async () => {
+    const bank = makeBank();
+    const ecatEnglish = "00000000-0000-4000-8000-0000000000e1";
+    const associations = bank.slice(0, 19).map((question) => ({
+      question_id: question.id,
+      subject_id: ecatEnglish,
+      status: "draft",
+      is_active: false,
+    }));
+    const { db, calls } = fakeDb(bank, { associations });
+    const out = await listActiveQuestions(db, { scope: { subjectId: ecatEnglish }, limit: 50 });
+    assert.equal(calls[0].args.p_subject_id, ecatEnglish);
+    assert.equal(out.length, 19);
+    assert.ok(out.every((question) => question.subject_id === SUBJECT), "original question ownership remains the returned provenance");
+  });
+
   it("surfaces database failures as a 502 database_error without leaking details", async () => {
     const { db } = fakeDb([], { error: "function public.sample_practice_questions does not exist" });
     await assert.rejects(
       () => listActiveQuestions(db, { scope: { subjectId: SUBJECT }, limit: 10 }),
       (e: unknown) => e instanceof ApiError && e.status === 502 && e.code === "database_error" && !/sample_practice/.test(e.message)
     );
+  });
+});
+
+describe("mock question availability", () => {
+  function countDb() {
+    const calls: Array<Record<string, unknown>> = [];
+    const query = {
+      select(columns: string, options: Record<string, unknown>) { calls.push({ columns, options }); return this; },
+      eq(column: string, value: unknown) { calls.push({ column, value }); return this; },
+      then(resolve: (value: { count: number; error: null }) => unknown, reject: (reason: unknown) => unknown) {
+        return Promise.resolve({ count: 19, error: null }).then(resolve, reject);
+      },
+    };
+    return {
+      calls,
+      db: {
+        from(table: string) { calls.push({ table }); return query; },
+        async rpc(name: string, args: Record<string, unknown>) {
+          calls.push({ rpc: name, args });
+          return { data: 19, error: null };
+        },
+      } as unknown as SupabaseClient,
+    };
+  }
+
+  it("keeps MDCAT mock availability on original subject ownership", async () => {
+    const { db, calls } = countDb();
+    await countMockEligibleQuestions(db, SUBJECT, "mdcat");
+    assert.equal(calls[0].table, "questions");
+    assert.ok(calls.some((call) => call.column === "subject_id" && call.value === SUBJECT));
+    assert.ok(calls.some((call) => call.column === "is_active" && call.value === true));
+  });
+
+  it("counts ECAT mocks through published active associations and active source questions", async () => {
+    const { db, calls } = countDb();
+    const result = await countMockEligibleQuestions(db, "00000000-0000-4000-8000-0000000000e1", "ecat");
+    assert.equal(result.count, 19);
+    assert.deepEqual(calls[0], {
+      rpc: "count_mock_questions_for_subject",
+      args: { p_subject_id: "00000000-0000-4000-8000-0000000000e1" },
+    });
   });
 });
 

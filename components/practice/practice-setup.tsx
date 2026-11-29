@@ -80,11 +80,11 @@ export function PracticeSetup({
           options={[{ value: "", label: "All topics" }, ...(selectedUnit?.topics.map((topic) => ({ value: topic.id, label: topic.label })) ?? [])]}
         />
         <Select
-          label="Syllabus learning outcome (SLO)"
+          label="Syllabus reference"
           value={sloId}
           disabled={!selectedTopic || busy}
           onChange={setSloId}
-          options={[{ value: "", label: "All SLOs" }, ...(selectedTopic?.slos.map((slo) => ({ value: slo.id, label: slo.label })) ?? [])]}
+          options={[{ value: "", label: "All references" }, ...(selectedTopic?.slos.map((slo) => ({ value: slo.id, label: slo.label })) ?? [])]}
         />
       </div>
       {treeError ? <p role="status" className="text-small text-warning">{treeError} You can still practice with no syllabus filter.</p> : null}

@@ -1,0 +1,30 @@
+# Original initial ECAT practice set. @ values are existing chapter references,
+# not invented SLOs or topic-level UET claims.
+
+@ ecat_mathematics-i-chapter-1
+E|For z = 3 - 4i, what is the modulus of z?|5|1|7|25|The modulus is sqrt(3^2 + (-4)^2), which equals 5.
+E|What is the complex conjugate of 2 + 5i?|2 - 5i|2 + 5i|-2 - 5i|-2 + 5i|Conjugation changes the sign of the imaginary part and leaves the real part unchanged.
+E|What is i^6?| -1|1|i|-i|Since i^4 = 1, i^6 = i^4 times i^2 = -1.
+M|What is the product (2 + i)(1 - 2i)?|4 - 3i|4 + 3i|2 - 3i|3 - 4i|Expanding gives 2 - 4i + i - 2i^2, and i^2 = -1, so the result is 4 - 3i.
+M|If z = a + bi and z plus its conjugate equals 10, what is a?|5|10|0| -5|The sum of z and its conjugate is 2a, so 2a = 10 and a = 5.
+
+@ ecat_mathematics-i-chapter-2
+E|If f(x) = 3x - 2, what is f(4)?|10|8|12|14|Substituting x = 4 gives 3 times 4 minus 2, which is 10.
+E|What is the domain of f(x) = sqrt(x - 5) over the real numbers?|x >= 5|x > 5|x <= 5|All real numbers|The radicand must be nonnegative, so x - 5 >= 0 and x >= 5.
+M|If f(x) = 2x + 7, what is the inverse function f^-1(x)?|(x - 7)/2|(x + 7)/2|2x - 7|7 - 2x|Writing y = 2x + 7 and solving for x gives x = (y - 7)/2.
+M|What is the range of f(x) = (x - 1)^2 over the real numbers?|y >= 0|y > 0|y <= 0|All real numbers|A square is never negative and equals zero at x = 1.
+H|Let f(x) = x^2 - 1 and g(x) = 2x + 1. What is f(g(-1))?|0| -1|1|3|First g(-1) = -1, then f(-1) = (-1)^2 - 1 = 0.
+
+@ ecat_mathematics-i-chapter-3
+E|For x^2 - 7x + 10 = 0, what is the product of the roots?|10|7| -10| -7|For ax^2 + bx + c = 0, the product of the roots is c/a, which here is 10.
+E|How many real roots does 2x^2 + 3x + 4 = 0 have?|0|1|2|Infinitely many|Its discriminant is 3^2 - 4(2)(4) = -23, which is negative.
+M|What is the vertex of y = x^2 - 6x + 5?|(3, -4)|(-3, -4)|(3, 4)|(6, 5)|The vertex x-coordinate is -b/(2a) = 3; substituting 3 gives y = -4.
+M|What are the solutions of x^2 - 9 = 0?|x = -3 or x = 3|x = -9 or x = 9|x = 3 only|x = -3 only|Factoring gives (x - 3)(x + 3) = 0, so both -3 and 3 are solutions.
+H|What are the roots of 2x^2 - 5x + 3 = 0?|x = 1 and x = 3/2|x = -1 and x = -3/2|x = 2 and x = 3|x = 1/2 and x = 3|Factoring gives (2x - 3)(x - 1) = 0, so the roots are 3/2 and 1.
+
+@ ecat_mathematics-i-chapter-4
+E|What is the determinant of the matrix with rows [2, 3] and [1, 4]?|5|11|8| -5|The determinant is 2 times 4 minus 3 times 1, which equals 5.
+E|For any 2 by 2 matrix A, what is I times A when I is the 2 by 2 identity matrix?|A|The zero matrix|The transpose of A|2A|The identity matrix leaves a matrix unchanged under multiplication.
+M|If A has rows [1, 2] and [3, 0], what is A times the column vector [2, -1]?|[0, 6]|[0, 5]|[4, 6]|[2, -3]|The first component is 1(2) + 2(-1) = 0; the second is 3(2) + 0(-1) = 6.
+M|For what value of k does the determinant of the matrix with rows [k, 2] and [3, 4] equal 2?|2|1|3|4|The determinant is 4k - 6. Setting it equal to 2 gives 4k = 8, so k = 2.
+H|If A is a 2 by 2 matrix, how does det(3A) relate to det(A)?|det(3A) = 9 det(A)|det(3A) = 3 det(A)|det(3A) = det(A) + 3|det(3A) = 27 det(A)|Scaling each of two rows by 3 scales the determinant by 3 times 3, or 9.

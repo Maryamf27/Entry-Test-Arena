@@ -32,7 +32,7 @@ function flagValue(name: string): string | undefined {
 
 const dryRun = argv.includes("--dry-run");
 const trackKey = flagValue("--track") ?? "mdcat";
-if (!(trackKey in TRACKS)) {
+if (!Object.hasOwn(TRACKS, trackKey)) {
   console.error(`ERROR: unknown track "${trackKey}". Choose mdcat, ecat, or nts_nat.`);
   process.exit(1);
 }
@@ -40,6 +40,17 @@ const track = TRACKS[trackKey as keyof typeof TRACKS];
 const syllabus = path.resolve(flagValue("--syllabus") ?? track.syllabus);
 const datasetOverride = flagValue("--dataset");
 const datasets = datasetOverride ? [path.resolve(datasetOverride)] : [...track.datasets];
+let syllabusMetadata: { exam_key?: string; coverage_status?: string };
+try {
+  syllabusMetadata = JSON.parse(fs.readFileSync(syllabus, "utf-8"))?.metadata ?? {};
+} catch (error) {
+  console.error(`ERROR: cannot read syllabus metadata from ${syllabus}: ${error instanceof Error ? error.message : error}`);
+  process.exit(1);
+}
+if (syllabusMetadata.exam_key && syllabusMetadata.exam_key !== trackKey) {
+  console.error(`ERROR: syllabus examination "${syllabusMetadata.exam_key}" does not match selected track "${trackKey}".`);
+  process.exit(1);
+}
 const missing = [syllabus, ...datasets.map((dataset) => path.resolve(dataset))]
   .filter((file) => !fs.existsSync(file));
 if (missing.length) {
@@ -47,15 +58,21 @@ if (missing.length) {
   process.exit(1);
 }
 
-const tsxCli = path.resolve("node_modules/tsx/dist/cli.mjs");
-if (!fs.existsSync(tsxCli)) {
-  console.error("ERROR: local tsx CLI was not found.");
-  process.exit(1);
-}
-
 for (const dataset of datasets) {
   console.log(`\n===== ${dataset}${dryRun ? " (dry run)" : ""} =====`);
-  const args = [tsxCli, "scripts/import-questions.ts", "--dataset", dataset, "--syllabus", syllabus];
+  // Run the importer directly under Node's TS loader. This avoids a second
+  // tsx CLI process and carries inherited Node hooks into dry-run subprocesses.
+  const inheritedArgs: string[] = [];
+  for (let index = 0; index < process.execArgv.length; index++) {
+    const arg = process.execArgv[index];
+    if (arg === "--import" && process.execArgv[index + 1] === "tsx") {
+      index++;
+      continue;
+    }
+    if (arg === "--import=tsx") continue;
+    inheritedArgs.push(arg);
+  }
+  const args = [...inheritedArgs, "--import", "tsx", "scripts/import-questions.ts", "--dataset", dataset, "--syllabus", syllabus];
   if (dryRun) args.push("--dry-run");
   const result = spawnSync(process.execPath, args, { stdio: "inherit" });
   if (result.error || result.status !== 0) {

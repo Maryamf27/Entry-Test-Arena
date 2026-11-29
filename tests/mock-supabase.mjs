@@ -6,6 +6,9 @@ import crypto from "node:crypto";
 const dataset = JSON.parse(
   fs.readFileSync("scraper/output/biology/authored-sample.json", "utf-8")
 );
+const englishDataset = JSON.parse(
+  fs.readFileSync("scraper/output/english/authored-questions.json", "utf-8")
+);
 
 const uuid = (seed) => {
   const h = crypto.createHash("md5").update(seed).digest("hex");
@@ -14,6 +17,7 @@ const uuid = (seed) => {
 };
 
 export const SUBJECT_ID = uuid("subject:biology");
+export const ENGLISH_SUBJECT_ID = uuid("subject:english");
 const nodes = [];
 const unitIds = new Map();
 const topicIds = new Map();
@@ -64,9 +68,45 @@ export const questions = dataset.questions.map((q, i) => ({
   is_active: true,
   created_at: "2026-11-23T00:00:00Z",
 }));
+const englishUnitIds = new Map();
+const englishTopicIds = new Map();
+const englishSloIds = new Map();
+const englishQuestionRows = englishDataset.questions.map((q, i) => {
+  if (!englishUnitIds.has(q.unit_id)) englishUnitIds.set(q.unit_id, uuid(`node:${q.unit_id}`));
+  if (!englishTopicIds.has(q.topic_id)) englishTopicIds.set(q.topic_id, uuid(`node:${q.topic_id}`));
+  const sloKey = `${q.topic_id}:${q.slo_reference}`;
+  if (!englishSloIds.has(sloKey)) englishSloIds.set(sloKey, uuid(`node:${sloKey}`));
+  return {
+    id: uuid(`english-question:${i}`),
+    question: q.question,
+    question_text: q.question,
+    options: q.options,
+    correct_answer_index: q.correct_answer_index,
+    explanation: q.explanation,
+    subject_id: ENGLISH_SUBJECT_ID,
+    unit_id: englishUnitIds.get(q.unit_id),
+    topic_id: englishTopicIds.get(q.topic_id),
+    syllabus_node_id: englishTopicIds.get(q.topic_id),
+    slo_node_id: englishSloIds.get(sloKey),
+    slo_reference: q.slo_reference,
+    difficulty: ({ easy: "easy", medium: "moderate", hard: "difficult" })[q.difficulty],
+    source_type: q.source_type,
+    source_reference: q.source_reference,
+    source_name: q.source_reference,
+    content_hash: uuid(`english-hash:${i}`),
+    status: "published",
+    is_active: true,
+    created_at: "2026-11-23T00:00:00Z",
+  };
+});
+export const ECAT_ENGLISH_SUBJECT_ID = uuid("subject:ecat_english");
+export const questionSubjectAssociations = englishQuestionRows
+  .filter((q) => !q.question.startsWith("Choose the correct indirect speech:"))
+  .map((q) => ({ question_id: q.id, subject_id: ECAT_ENGLISH_SUBJECT_ID, status: "draft", is_active: false }));
 // An inactive question that must never be served or scored.
 export const INACTIVE_ID = uuid("question:inactive");
 questions.push({ ...questions[0], id: INACTIVE_ID, question: "inactive question", is_active: false, status: "draft" });
+const allQuestions = [...questions, ...englishQuestionRows];
 
 // profiles table emulation (rows: { user_id, display_name, role, created_at }).
 export const profileRows = [];
@@ -101,10 +141,11 @@ const newSubjectRows = [
 const tables = {
   subjects: [
     { id: SUBJECT_ID, code: "BIO", subject_key: "biology", exam_key: "mdcat", category_key: null, name: "Biology" },
+    { id: ENGLISH_SUBJECT_ID, code: "ENG", subject_key: "english", exam_key: "mdcat", category_key: null, name: "English" },
     ...newSubjectRows,
   ],
   syllabus_nodes: nodes,
-  questions,
+  questions: allQuestions,
   profiles: profileRows,
 };
 
@@ -128,9 +169,9 @@ function handleRpc(name, body, res) {
   // active rows only, AND-ed filters, DB difficulty words, random order, <= 50 rows,
   // answer-free columns only. Real SQL behaviour is tested against Postgres in tests/sql/.
   if (name === "sample_practice_questions") {
-    const rows = questions
+    const rows = allQuestions
       .filter((q) => q.is_active)
-      .filter((q) => !body.p_subject_id || q.subject_id === body.p_subject_id)
+      .filter((q) => !body.p_subject_id || q.subject_id === body.p_subject_id || questionSubjectAssociations.some((a) => a.question_id === q.id && a.subject_id === body.p_subject_id))
       .filter((q) => !body.p_unit_id || q.unit_id === body.p_unit_id)
       .filter((q) => !body.p_topic_id || q.topic_id === body.p_topic_id)
       .filter((q) => !body.p_slo_node_id || q.slo_node_id === body.p_slo_node_id)
@@ -156,7 +197,7 @@ function handleRpc(name, body, res) {
       return res.end(JSON.stringify({ alreadySubmitted: true, attemptId: body.p_attempt_id, submittedAt: "2026-11-23T00:00:00Z", score: a.score, totalPoints: a.total, answers: a.answers }));
     }
     const correct = body.p_answers.filter((x) => x.selectedIndex !== null &&
-      x.selectedIndex === questions.find((q) => q.id === x.questionId)?.correct_answer_index).length;
+      x.selectedIndex === allQuestions.find((q) => q.id === x.questionId)?.correct_answer_index).length;
     if (correct !== body.p_expected_correct) return rpcError(res, "score_mismatch");
     Object.assign(a, { status: "submitted", score: correct, total: body.p_answers.length, answers: body.p_answers });
     res.writeHead(200, { "Content-Type": "application/json" });

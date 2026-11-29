@@ -1,6 +1,11 @@
 {
   "metadata": {
     "title": "Uniform Curriculum for MDCAT 2025",
+    "exam_key": "mdcat",
+    "category_key": null,
+    "exam_name": "MDCAT",
+    "coverage_status": "verified_official_syllabus",
+    "question_provenance_template": "MDCAT Arena original item; independently authored against PM&DC MDCAT 2025 syllabus SLO {slo}",
     "issuing_body": "Pakistan Medical & Dental Council (PM&DC)",
     "source_document": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
     "copyright_notice": "Copyright © June 2025, Pakistan Medical & Dental Council",

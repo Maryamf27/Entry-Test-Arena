@@ -69,9 +69,15 @@ Additional normalized fields:
 - `question_hash`, a unique md5 of normalized question text. Legacy `content_hash` remains unchanged.
 - `is_active`, backfilled from `status`; existing rows with `active`, `approved`, `published`, `live`, or `enabled` are active, and other statuses are inactive. New rows default active.
 
+## 4. Shared exam-subject associations
+
+Migration `20261128000200_shared_exam_subject_questions.sql` adds `public.question_subject_associations` for additional exam-subject visibility. Its composite key is `(question_id, subject_id)`; workflow fields are `status`, `is_active`, and `alignment_status`. An association does not change `questions.subject_id`, any question ID/hash, or the source syllabus nodes.
+
+The migration associates 19 reviewed MDCAT English question hashes with ECAT English as `draft`, inactive, and `unconfirmed` for ECAT curriculum alignment. It omits the ambiguous indirect-speech question. No ECAT English syllabus references are created. Practice retrieval uses the explicit association while the original question remains active; mock eligibility requires a published, active association, so these draft rows do not enter a mock.
+
 Integrity that plain FKs cannot give is enforced by trigger `questions_validate_hierarchy`: node types, same subject, topic under unit, SLO under topic. It avoids adding a composite unique key to `syllabus_nodes`, so the syllabus table is untouched.
 
-## 4. RLS and answer-key protection
+## 5. RLS and answer-key protection
 
 The corrected migration deliberately does not enable/disable RLS, change grants, or create/drop policies on the existing table. This preserves the live access configuration. The following is the intended access model to compare with the policies already configured in Supabase; the migration does not install it.
 
@@ -97,7 +103,7 @@ This needs attempt tables that do not exist. Planned shape:
 - It verifies `auth.uid()` owns the attempt and that it is not already submitted, stores answers, marks the attempt submitted, scores it, and only then returns `correct_answer_index` and `explanation` for the questions in that attempt.
 - Revoke execute from `anon` and `public`.
 
-## 5. Unresolved items
+## 6. Unresolved items
 
 1. **`subjects` and `syllabus_nodes` DDL is not in the repo.** Column types (uuid ids, `node_type` text vs enum) are inferred. The migration checks dependency columns and UUID id types before changing anything.
 2. **Syllabus rows may not be imported yet.** It is unknown whether `import:syllabus` has been run against the live DB. Resolution returns zero rows until it has (expected 239 topics, 326 SLOs).

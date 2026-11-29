@@ -3,6 +3,7 @@ import { requireUser } from "@/lib/auth/user";
 import { ApiError } from "@/lib/practice/errors";
 import { errorResponse, ok } from "@/lib/practice/http";
 import { assertAdmin, blueprintDbFields, configSchema } from "@/lib/practice/mock-exams";
+import { countMockEligibleQuestions } from "@/lib/practice/mock-question-count";
 import { SUBJECT_META } from "@/lib/subjects";
 import { createAdminClient } from "@/lib/supabase/admin";
 
@@ -49,7 +50,9 @@ export async function PATCH(request: Request, context: { params: Promise<{ id: s
         subjectQuery = configRow.category_key === null ? subjectQuery.is("category_key", null) : subjectQuery.eq("category_key", configRow.category_key);
         const { data: row, error: subjectError } = await subjectQuery.maybeSingle();
         if (subjectError) throw new ApiError(502, "database_error", "Question availability could not be checked");
-        const { count, error: countError } = row ? await db.from("questions").select("id", { count: "exact", head: true }).eq("subject_id", row.id).eq("is_active", true) : { count: 0, error: null };
+        const { count, error: countError } = row
+          ? await countMockEligibleQuestions(db, row.id as string, configRow.exam_key as string)
+          : { count: 0, error: null };
         if (countError) throw new ApiError(502, "database_error", "Question availability could not be checked");
         if ((count ?? 0) < requested) shortages.push({ subject, available: count ?? 0, required: requested });
       }

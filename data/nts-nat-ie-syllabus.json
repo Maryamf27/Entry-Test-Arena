@@ -1,0 +1,114 @@
+{
+  "metadata": {
+    "title": "NTS NAT-IE official paper-pattern references",
+    "exam_key": "nts_nat",
+    "category_key": "nat_ie",
+    "exam_name": "NTS NAT-IE",
+    "verification_status": "verified",
+    "verified_at": "2026-11-28",
+    "coverage_status": "partial_official_pattern",
+    "source_name": "NTS NAT Paper Pattern and Questions Distribution",
+    "source_url": "https://nts.org.pk/Products/NTSNAT/nat-paper-pattern.php",
+    "sources": [
+      {
+        "name": "NTS NAT Paper Pattern and Questions Distribution",
+        "url": "https://nts.org.pk/Products/NTSNAT/nat-paper-pattern.php",
+        "verification_status": "verified",
+        "verified_at": "2026-11-28"
+      }
+    ],
+    "question_count": 90,
+    "duration_minutes": 120,
+    "question_provenance_template": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference {slo}.",
+    "reference_node_label": "NTS reference",
+    "reference_model_note": "NTS publishes the section and subtopic codes below, but not SLO wording. A1-C3 are official pattern subtopics. D1-D3 identify the official Pre-Engineering subject sections only; detailed Physics, Chemistry, and Mathematics outcomes are not present on the reviewed NTS page. Arena's unit grouping is structural and is not represented as an NTS unit taxonomy.",
+    "scoring_note": "This syllabus file records question distribution only. It makes no claim about NAT scoring or negative marking."
+  },
+  "subjects": [
+    {
+      "id": "nat_ie_english",
+      "name": "English",
+      "official_units": [
+        {
+          "unit_number": "A",
+          "title": "English",
+          "topics": [
+            { "name": "Sentence Completion", "slos": [{ "id": "A1", "text": "Sentence Completion", "reference_type": "official_pattern_subtopic", "question_count": 5 }] },
+            { "name": "Analogy", "slos": [{ "id": "A2", "text": "Analogy", "reference_type": "official_pattern_subtopic", "question_count": 3 }] },
+            { "name": "Antonym", "slos": [{ "id": "A3", "text": "Antonym", "reference_type": "official_pattern_subtopic", "question_count": 4 }] },
+            { "name": "Comprehension", "slos": [{ "id": "A4", "text": "Comprehension", "reference_type": "official_pattern_subtopic", "question_count": 5 }] },
+            { "name": "Synonym", "slos": [{ "id": "A5", "text": "Synonym", "reference_type": "official_pattern_subtopic", "question_count": 3 }] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nat_ie_analytical",
+      "name": "Analytical",
+      "official_units": [
+        {
+          "unit_number": "B",
+          "title": "Analytical",
+          "topics": [
+            { "name": "Scenario Based", "slos": [{ "id": "B1", "text": "Scenario Based", "reference_type": "official_pattern_subtopic", "question_count": 12 }] },
+            { "name": "Statements Based", "slos": [{ "id": "B2", "text": "Statements Based", "reference_type": "official_pattern_subtopic", "question_count": 8 }] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nat_ie_quantitative",
+      "name": "Quantitative",
+      "official_units": [
+        {
+          "unit_number": "C",
+          "title": "Quantitative",
+          "topics": [
+            { "name": "Arithmetic", "slos": [{ "id": "C1", "text": "Arithmetic", "reference_type": "official_pattern_subtopic", "question_count": 13 }] },
+            { "name": "Algebra", "slos": [{ "id": "C2", "text": "Algebra", "reference_type": "official_pattern_subtopic", "question_count": 4 }] },
+            { "name": "Geometry", "slos": [{ "id": "C3", "text": "Geometry", "reference_type": "official_pattern_subtopic", "question_count": 3 }] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nat_ie_physics",
+      "name": "Physics",
+      "official_units": [
+        {
+          "unit_number": "D",
+          "title": "Subject (Pre-Engineering Group)",
+          "topics": [
+            { "name": "Physics", "slos": [{ "id": "D1", "text": "Physics subject section (10 questions); detailed learning outcomes are not specified on the NTS source page.", "reference_type": "official_subject_section", "question_count": 10 }] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nat_ie_chemistry",
+      "name": "Chemistry",
+      "official_units": [
+        {
+          "unit_number": "D",
+          "title": "Subject (Pre-Engineering Group)",
+          "topics": [
+            { "name": "Chemistry", "slos": [{ "id": "D2", "text": "Chemistry subject section (10 questions); detailed learning outcomes are not specified on the NTS source page.", "reference_type": "official_subject_section", "question_count": 10 }] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nat_ie_mathematics",
+      "name": "Mathematics",
+      "official_units": [
+        {
+          "unit_number": "D",
+          "title": "Subject (Pre-Engineering Group)",
+          "topics": [
+            { "name": "Mathematics", "slos": [{ "id": "D3", "text": "Mathematics subject section (10 questions); detailed learning outcomes are not specified on the NTS source page.", "reference_type": "official_subject_section", "question_count": 10 }] }
+          ]
+        }
+      ]
+    }
+  ]
+}
