@@ -28,6 +28,10 @@ The linked science items are the easy/basic ones from the ECAT bank (12 of 14 ea
 6. After reviewing them, promote: `psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/sql/promote-nat-ie-shared-questions.sql`. It rolls back unless each science section has at least 10 mock-eligible questions.
 7. Publish the "NTS NAT-IE" mock from the admin screen. The publish guard blocks it until every section meets its blueprint count.
 
+## Practice vs mock
+
+Practice draws from owned questions and from any association, including draft ones; the subject cards use `count_practice_questions_for_subject` (migration `20261129000200_practice_question_count.sql`) so the count matches. Mocks use only published, active associations, so run the promote script before publishing the NAT-IE mock. Practice sessions that pick a specific NAT-IE unit, topic or SLO return nothing for shared ECAT questions, because those carry ECAT syllabus nodes; leave the filters on "all".
+
 ## Tests
 
 - `python3 -m unittest scraper.test_question_dataset_pipeline` covers dataset validation and subtopic coverage of the three skill sections.

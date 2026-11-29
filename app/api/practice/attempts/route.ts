@@ -1,5 +1,5 @@
 import type { NextRequest } from "next/server";
-import { requireUser } from "@/lib/auth/user";
+import { requireStudent } from "@/lib/auth/user";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { ApiError } from "@/lib/practice/errors";
 import { errorResponse, ok } from "@/lib/practice/http";
@@ -14,7 +14,7 @@ import { startAttemptSchema } from "@/lib/practice/validation";
  */
 export async function POST(request: NextRequest) {
   try {
-    const user = await requireUser();
+    const user = await requireStudent();
 
     let json: unknown;
     try {

@@ -6,6 +6,7 @@ import {
   LayoutDashboard,
   Library,
   PencilLine,
+  ShieldCheck,
   UserRound,
   type LucideIcon,
 } from "lucide-react";
@@ -30,6 +31,11 @@ export const NAV_ITEMS: readonly NavItem[] = [
   { href: "/profile", label: "Profile", icon: UserRound },
 ];
 
+/** Shown in the sidebar only to signed-in users whose profile role is "admin". */
+export const ADMIN_NAV_ITEMS: readonly NavItem[] = [
+  { href: "/admin/mock-tests", label: "Manage Mock Tests", icon: ShieldCheck },
+];
+
 function matches(item: NavItem, pathname: string): boolean {
   if (item.exact) return pathname === item.href;
   return pathname === item.href || pathname.startsWith(`${item.href}/`);
@@ -41,7 +47,7 @@ function matches(item: NavItem, pathname: string): boolean {
  * "Practice" and "/mock-tests/history" would also light up "Mock Tests",
  * because each is a path-prefix match of its parent.
  */
-export function getActiveHref(pathname: string, items: readonly NavItem[] = NAV_ITEMS): string | null {
+export function getActiveHref(pathname: string, items: readonly NavItem[] = [...NAV_ITEMS, ...ADMIN_NAV_ITEMS]): string | null {
   let best: NavItem | null = null;
   for (const item of items) {
     if (matches(item, pathname) && (!best || item.href.length > best.href.length)) best = item;

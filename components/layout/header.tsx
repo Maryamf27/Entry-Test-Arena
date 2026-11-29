@@ -18,6 +18,7 @@ const STATIC_TITLES: Record<string, string> = {
   "/performance": "Performance",
   "/history": "History",
   "/profile": "Profile",
+  "/admin/mock-tests": "Mock Test Administration",
 };
 
 function describe(pathname: string): { title: string; crumbs: Crumb[] } {

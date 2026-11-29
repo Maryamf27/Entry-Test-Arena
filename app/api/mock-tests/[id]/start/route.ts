@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { requireUser } from "@/lib/auth/user";
+import { requireStudent } from "@/lib/auth/user";
 import { ApiError } from "@/lib/practice/errors";
 import { errorResponse, ok } from "@/lib/practice/http";
 import { throwRpc } from "@/lib/practice/mock-exams";
@@ -8,7 +8,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 const schema = z.object({}).strict();
 export async function POST(request: Request, context: { params: Promise<{ id: string }> }) {
   try {
-    const user = await requireUser();
+    const user = await requireStudent();
     const raw = await request.json().catch(() => null);
     schema.parse(raw);
     const { id } = await context.params;

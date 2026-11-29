@@ -9,7 +9,7 @@ export type SubjectRecord = {
   meta: SubjectMeta;
   name: string;
   unitCount: number | null;
-  /** Exact count of questions whose database row is marked active; null means unavailable. */
+  /** Exact count of active questions practice can serve (owned or shared); null means unavailable. */
   questionCount: number | null;
 };
 
@@ -65,11 +65,22 @@ export async function getSubjects(): Promise<SubjectsResult> {
     const subjects = await Promise.all(SUBJECT_META.map(async (meta): Promise<SubjectRecord> => {
       const row = rowsByCode.get(meta.code);
       if (!row) return { id: null, meta, name: meta.label, unitCount: 0, questionCount: 0 };
-      const { count, error: countError } = await admin
-        .from("questions")
-        .select("id", { count: "exact", head: true })
-        .eq("subject_id", row.id)
-        .eq("is_active", true);
+      // Same rule the practice sampler uses: owned questions plus shared (associated) ones.
+      // Falls back to owned-only if the count function is not deployed yet.
+      let count: number | null = null;
+      let countError: { message: string } | null = null;
+      const shared = await admin.rpc("count_practice_questions_for_subject", { p_subject_id: row.id });
+      if (!shared.error && typeof shared.data === "number") {
+        count = shared.data;
+      } else {
+        const owned = await admin
+          .from("questions")
+          .select("id", { count: "exact", head: true })
+          .eq("subject_id", row.id)
+          .eq("is_active", true);
+        count = owned.count;
+        countError = owned.error;
+      }
       if (countError) {
         console.error(`[subjects] question count unavailable for ${meta.code}:`, countError.message);
       }

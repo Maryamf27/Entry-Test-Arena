@@ -36,3 +36,20 @@ export async function requireUser(): Promise<AuthenticatedUser> {
   }
   return user;
 }
+
+/**
+ * Like requireUser(), but rejects administrator accounts. Used by the routes that
+ * take a test (start / answer / submit). Admins manage mock tests; they never
+ * create attempts, so they cannot pollute student results or analytics.
+ */
+export async function requireStudent(): Promise<AuthenticatedUser> {
+  const user = await requireUser();
+  const { createAdminClient } = await import("@/lib/supabase/admin");
+  const { data, error } = await createAdminClient()
+    .from("profiles").select("role").eq("user_id", user.id).maybeSingle();
+  if (error) throw new ApiError(502, "database_error", "Account type could not be checked");
+  if (data?.role === "admin") {
+    throw new ApiError(403, "admin_cannot_take_tests", "Administrator accounts cannot take tests. Use a student account.");
+  }
+  return user;
+}

@@ -1,5 +1,5 @@
 import type { NextRequest } from "next/server";
-import { requireUser } from "@/lib/auth/user";
+import { requireStudent } from "@/lib/auth/user";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { ApiError } from "@/lib/practice/errors";
 import { errorResponse, ok } from "@/lib/practice/http";
@@ -22,7 +22,7 @@ const MAX_BODY_BYTES = 16 * 1024;
  */
 export async function POST(request: NextRequest) {
   try {
-    const user = await requireUser();
+    const user = await requireStudent();
 
     const declared = Number(request.headers.get("content-length") ?? 0);
     if (declared > MAX_BODY_BYTES) {

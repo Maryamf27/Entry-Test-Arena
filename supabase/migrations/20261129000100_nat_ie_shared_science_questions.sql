@@ -1,15 +1,5 @@
 begin;
 
--- NAT-IE Physics, Chemistry and Mathematics share the reviewed basic-level
--- subset of the existing ECAT Pre-Engineering bank (both track syllabi are
--- HSSC Pre-Engineering based; NTS publishes no chapter list for NAT-IE).
--- Questions keep their ECAT ownership and syllabus provenance. This only adds
--- draft, inactive, curriculum-unconfirmed NAT-IE associations, which stay out
--- of mocks until promoted by scripts/sql/promote-nat-ie-shared-questions.sql.
---
--- Prerequisite: the ECAT datasets must already be imported
--- (npm run import:questions:all -- --track ecat). The migration fails loudly,
--- writing nothing, if any allowlisted question is missing or inactive.
 do $$
 declare
   v_pair record;

@@ -4,10 +4,32 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { X } from "lucide-react";
 import { Brand } from "./brand";
-import { NAV_ITEMS, isActive } from "./nav-items";
+import { useIsAdmin } from "@/components/auth/use-is-admin";
+import { ADMIN_NAV_ITEMS, NAV_ITEMS, isActive, type NavItem } from "./nav-items";
 
 export function SidebarContent({ onNavigate, onClose }: { onNavigate?: () => void; onClose?: () => void }) {
   const pathname = usePathname();
+  const isAdmin = useIsAdmin();
+
+  const renderItem = (item: NavItem) => {
+    const active = isActive(item, pathname);
+    const Icon = item.icon;
+    return (
+      <li key={item.href}>
+        <Link
+          href={item.href}
+          onClick={onNavigate}
+          aria-current={active ? "page" : undefined}
+          className={`flex items-center gap-3 rounded-control px-4 py-2 font-heading text-sm font-semibold no-underline transition-colors ${
+            active ? "bg-primary text-white" : "text-ink hover:bg-mint-soft hover:text-primary"
+          }`}
+        >
+          <Icon size={20} aria-hidden />
+          {item.label}
+        </Link>
+      </li>
+    );
+  };
 
   return (
     <div className="flex h-full flex-col">
@@ -27,28 +49,14 @@ export function SidebarContent({ onNavigate, onClose }: { onNavigate?: () => voi
 
       <nav aria-label="Main navigation" className="flex-1 overflow-y-auto p-4">
         <ul className="flex flex-col gap-1">
-          {NAV_ITEMS.map((item) => {
-            const active = isActive(item, pathname);
-            const Icon = item.icon;
-            return (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  onClick={onNavigate}
-                  aria-current={active ? "page" : undefined}
-                  className={`flex items-center gap-3 rounded-control px-4 py-2 font-heading text-sm font-semibold no-underline transition-colors ${
-                    active
-                      ? "bg-primary text-white"
-                      : "text-ink hover:bg-mint-soft hover:text-primary"
-                  }`}
-                >
-                  <Icon size={20} aria-hidden />
-                  {item.label}
-                </Link>
-              </li>
-            );
-          })}
+          {NAV_ITEMS.map(renderItem)}
         </ul>
+        {isAdmin ? (
+          <div className="mt-6 border-t border-line pt-4">
+            <p className="px-4 pb-2 text-xs font-bold uppercase tracking-wide text-muted">Admin</p>
+            <ul className="flex flex-col gap-1">{ADMIN_NAV_ITEMS.map(renderItem)}</ul>
+          </div>
+        ) : null}
       </nav>
 
     </div>
