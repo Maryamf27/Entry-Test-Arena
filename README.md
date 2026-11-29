@@ -183,4 +183,6 @@ GitHub: [@Maryamf27](https://github.com/Maryamf27)
 
 **If MDCAT Arena helps you, give it a ⭐ on GitHub.**
 
-*Built to help students prepare with confi
+*Built to help students prepare with confidence.*
+
+</div>
