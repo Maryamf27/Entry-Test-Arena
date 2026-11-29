@@ -60,6 +60,9 @@ export const submitSchema = z
   })
   .strict()
   .superRefine((body, ctx) => {
+    if (body.answers.every((a) => a.selectedIndex === null)) {
+      ctx.addIssue({ code: "custom", path: ["answers"], message: "select an answer for at least one question before submitting" });
+    }
     const seen = new Set<string>();
     body.answers.forEach((a, i) => {
       if (seen.has(a.questionId)) {

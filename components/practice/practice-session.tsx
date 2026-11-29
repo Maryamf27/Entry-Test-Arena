@@ -118,6 +118,10 @@ export function PracticeSession({
 
   async function submit() {
     if (!attemptId) return;
+    if (Object.keys(answers).length === 0) {
+      setSubmitError("Select an answer for at least one question before submitting.");
+      return;
+    }
     setSubmitError(null);
     setPhase({ name: "submitting" });
     try {
@@ -321,7 +325,8 @@ export function PracticeSession({
             type="button"
             className={`btn ${isLast ? "btn-primary" : "btn-secondary"}`}
             onClick={submit}
-            disabled={submitting}
+            disabled={submitting || answeredCount === 0}
+            title={answeredCount === 0 ? "Answer at least one question to submit" : undefined}
           >
             <Send size={16} aria-hidden />
             {submitting ? "Submitting…" : "Submit answers"}
@@ -329,7 +334,9 @@ export function PracticeSession({
         </div>
       </div>
 
-      {unanswered > 0 ? (
+      {answeredCount === 0 ? (
+        <p className="mt-3 text-right text-small text-muted">Select an answer to at least one question to enable submit.</p>
+      ) : unanswered > 0 ? (
         <p className="mt-3 text-right text-small text-muted">
           {unanswered} unanswered question{unanswered === 1 ? "" : "s"} will count as incorrect.
         </p>

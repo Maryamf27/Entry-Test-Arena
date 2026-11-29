@@ -16,9 +16,18 @@ export async function POST(request: Request, context: { params: Promise<{ attemp
     const { data: attempt, error: lookupError } = await db.from("attempts").select("expires_at").eq("id", attemptId).eq("user_id", user.id).maybeSingle();
     if (lookupError) throw new ApiError(502, "database_error", "The examination could not be submitted");
     if (!attempt) throw new ApiError(404, "attempt_not_found", "This examination attempt was not found");
+    const expired = Date.now() >= new Date(attempt.expires_at).getTime();
+    if (!expired) {
+      // A manual submit needs at least one selected option. When the timer has run out the
+      // attempt must still be finalised, even with no answers, so that case is exempt.
+      const { count, error: countError } = await db.from("attempt_answers").select("question_id", { count: "exact", head: true })
+        .eq("attempt_id", attemptId).not("selected_option_index", "is", null);
+      if (countError) throw new ApiError(502, "database_error", "The examination could not be submitted");
+      if (!count) throw new ApiError(422, "no_answers", "Select an answer for at least one question before submitting");
+    }
     const { data, error } = await db.rpc("submit_mock_attempt", {
       p_attempt_id: attemptId, p_user_id: user.id,
-      p_force_expired: Date.now() >= new Date(attempt.expires_at).getTime(),
+      p_force_expired: expired,
     });
     if (error) throwRpc(error);
     return ok(data);
