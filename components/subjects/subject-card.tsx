@@ -32,14 +32,20 @@ export function SubjectCard({ subject }: { subject: SubjectRecord }) {
         <p className="text-small text-muted">{subject.meta.blurb}</p>
       </div>
 
-      <Link
-        href={`/practice/${subject.meta.key}`}
-        className="btn btn-secondary w-full"
-        aria-label={`Practice ${subject.name}`}
-      >
-        Practice
-        <ArrowRight size={16} aria-hidden />
-      </Link>
+      {subject.questionCount === 0 ? (
+        <span className="btn btn-secondary w-full cursor-not-allowed opacity-50" aria-disabled="true">
+          Practice unavailable
+        </span>
+      ) : (
+        <Link
+          href={`/practice/${subject.meta.key}`}
+          className="btn btn-secondary w-full"
+          aria-label={`Practice ${subject.name}`}
+        >
+          Practice
+          <ArrowRight size={16} aria-hidden />
+        </Link>
+      )}
     </article>
   );
 }

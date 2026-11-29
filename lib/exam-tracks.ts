@@ -1,8 +1,11 @@
 /**
- * Exam-track metadata used by the frontend.
- * The source of truth for subject-level data remains SUBJECT_META and the backend.
+ * Static presentation metadata for each exam track.
+ *
+ * Availability (practice questions, published mocks) is deliberately NOT stored
+ * here: it is derived at runtime from the backend. See lib/exam-availability.ts.
+ * Subject-level metadata remains in SUBJECT_META (lib/subjects.ts).
  */
-import type { ExamKey } from "@/lib/subjects";
+import { SUBJECT_META, type ExamKey, type SubjectMeta } from "@/lib/subjects";
 
 export type ExamTrack = {
   key: ExamKey;
@@ -11,12 +14,6 @@ export type ExamTrack = {
   categoryKey: string | null;
   categoryLabel: string | null;
   description: string;
-  /** Set to true when mock tests have published questions and are available. */
-  mockAvailable: boolean;
-  /** Set to true when practice questions exist for at least one subject. */
-  practiceAvailable: boolean;
-  /** Additional note shown when mocks are not yet available. */
-  comingSoonNote: string | null;
 };
 
 export const EXAM_TRACKS: readonly ExamTrack[] = [
@@ -26,32 +23,23 @@ export const EXAM_TRACKS: readonly ExamTrack[] = [
     shortLabel: "MDCAT",
     categoryKey: null,
     categoryLabel: null,
-    description: "Medical and dental college admission test. Biology, Chemistry, Physics, English, and Logical Reasoning.",
-    mockAvailable: false,
-    practiceAvailable: true,
-    comingSoonNote: "MDCAT mock examinations are being prepared.",
+    description: "Medical and dental college admission test.",
   },
   {
     key: "ecat",
-    label: "UET ECAT Pre-Engineering",
+    label: "UET ECAT",
     shortLabel: "ECAT",
     categoryKey: "pre_engineering",
     categoryLabel: "Pre-Engineering",
-    description: "UET engineering college admission test. Mathematics, Physics, Chemistry, and English.",
-    mockAvailable: true,
-    practiceAvailable: true,
-    comingSoonNote: null,
+    description: "UET engineering college admission test.",
   },
   {
     key: "nts_nat",
-    label: "NTS NAT-IE",
+    label: "NTS NAT",
     shortLabel: "NAT-IE",
     categoryKey: "nat_ie",
     categoryLabel: "NAT-IE",
-    description: "National testing service intelligence and engineering. English, Analytical, Quantitative, Physics, Chemistry, and Mathematics.",
-    mockAvailable: false,
-    practiceAvailable: false,
-    comingSoonNote: "NAT-IE question bank is being developed. Practice and mock tests will be available once questions are imported and reviewed.",
+    description: "National Testing Service aptitude test for intelligence and engineering.",
   },
 ] as const;
 
@@ -59,6 +47,16 @@ export function getExamTrack(examKey: string): ExamTrack | undefined {
   return EXAM_TRACKS.find((track) => track.key === examKey);
 }
 
+/** Full display name, e.g. "UET ECAT · Pre-Engineering". */
 export function getExamLabel(examKey: string): string {
-  return getExamTrack(examKey)?.label ?? examKey;
+  const track = getExamTrack(examKey);
+  if (!track) return examKey;
+  return track.categoryLabel ? `${track.label} · ${track.categoryLabel}` : track.label;
+}
+
+/** Subjects that belong to a track, in registry order. */
+export function getTrackSubjects(track: ExamTrack): SubjectMeta[] {
+  return SUBJECT_META.filter(
+    (subject) => subject.examKey === track.key && (track.categoryKey === null || subject.categoryKey === track.categoryKey),
+  );
 }

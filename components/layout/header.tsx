@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronRight, Menu } from "lucide-react";
 import { UserMenu } from "@/components/auth/user-menu";
+import { getExamLabel, getExamTrack } from "@/lib/exam-tracks";
 import { SUBJECT_META, isSubjectKey, getSubjectMetaByKey } from "@/lib/subjects";
 
 type Crumb = { label: string; href?: string };
@@ -11,6 +12,7 @@ type Crumb = { label: string; href?: string };
 const STATIC_TITLES: Record<string, string> = {
   "/": "Dashboard",
   "/practice": "Practice",
+  "/exams": "Examinations",
   "/mock-tests": "Mock Tests",
   "/subjects": "Subjects",
   "/performance": "Performance",
@@ -20,6 +22,14 @@ const STATIC_TITLES: Record<string, string> = {
 
 function describe(pathname: string): { title: string; crumbs: Crumb[] } {
   const parts = pathname.split("/").filter(Boolean);
+  if (parts[0] === "exams" && parts[1]) {
+    const key = decodeURIComponent(parts[1]);
+    const label = getExamTrack(key) ? getExamLabel(key) : "Examination";
+    return { title: label, crumbs: [{ label: "Exams", href: "/exams" }, { label }] };
+  }
+  if (parts[0] === "mock-tests" && parts[1] && !["history", "attempt", "results"].includes(parts[1])) {
+    return { title: "Examination instructions", crumbs: [{ label: "Mock Tests", href: "/mock-tests" }, { label: "Instructions" }] };
+  }
   if (parts[0] === "practice" && parts[1] === "history") {
     return parts[2]
       ? { title: "Saved results", crumbs: [{ label: "History", href: "/practice/history" }, { label: "Results" }] }

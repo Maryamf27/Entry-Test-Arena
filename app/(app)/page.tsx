@@ -3,6 +3,7 @@ import { PerformanceSection } from "@/components/dashboard/performance-section";
 import { PracticeEntry } from "@/components/dashboard/practice-entry";
 import { WelcomeSection } from "@/components/dashboard/welcome-section";
 import { SubjectsSection, SubjectsSkeleton } from "@/components/subjects/subjects-section";
+import { ExamTracksSection, ExamTracksSkeleton } from "@/components/exams/exam-tracks-section";
 import { SectionHeading } from "@/components/ui/section";
 import { PerformanceSkeleton } from "@/components/dashboard/performance-skeleton";
 
@@ -18,6 +19,16 @@ export default function Home() {
         />
         <Suspense fallback={<PerformanceSkeleton />}>
           <PerformanceSection />
+        </Suspense>
+      </section>
+
+      <section id="exams" className="scroll-mt-24">
+        <SectionHeading
+          title="Your examination"
+          description="Open MDCAT, UET ECAT Pre-Engineering or NTS NAT-IE to see its subjects and mock examinations."
+        />
+        <Suspense fallback={<ExamTracksSkeleton />}>
+          <ExamTracksSection />
         </Suspense>
       </section>
 

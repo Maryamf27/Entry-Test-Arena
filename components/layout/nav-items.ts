@@ -1,6 +1,7 @@
 import {
   ChartNoAxesColumn,
   FileCheck2,
+  GraduationCap,
   History,
   LayoutDashboard,
   Library,
@@ -19,6 +20,7 @@ export type NavItem = {
 
 export const NAV_ITEMS: readonly NavItem[] = [
   { href: "/", label: "Dashboard", icon: LayoutDashboard, exact: true },
+  { href: "/exams", label: "Exams", icon: GraduationCap },
   { href: "/practice", label: "Practice", icon: PencilLine },
   { href: "/mock-tests", label: "Mock Tests", icon: FileCheck2 },
   { href: "/subjects", label: "Subjects", icon: Library },
