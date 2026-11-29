@@ -2,7 +2,7 @@ import { getSubjects } from "@/lib/subjects-data";
 import { Skeleton } from "@/components/ui/states";
 import { SubjectCard } from "./subject-card";
 
-const GRID = "grid gap-4 sm:grid-cols-2 xl:grid-cols-3";
+const GRID = "grid gap-4 sm:grid-cols-2 xl:grid-cols-3 min-[120rem]:grid-cols-4";
 const EXAM_GROUPS = [
   { key: "mdcat", title: "MDCAT", description: "Medical and dental entry test practice." },
   { key: "ecat", title: "UET ECAT · Pre-Engineering", description: "Mathematics, Physics, Chemistry, and English." },

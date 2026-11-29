@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, ArrowRight, Bookmark, Check, Clock3, Send } from "lucide-react";
+import { clearPosition, parsePosition, positionKey, readPosition, writePosition } from "@/lib/mock-tests/position";
 
 type Question = { id: string; question: string; options: string[]; difficulty: string; position: number; visited: boolean; markedForReview: boolean; selectedIndex: number | null; subject_id: string; slo_reference: string };
 type Session = { attempt: { id: string; started_at: string; expires_at: string; status: string }; test: { title: string; duration_seconds: number }; questions: Question[] };
@@ -27,12 +28,14 @@ export function MockExamSession({ attemptId }: { attemptId: string }) {
   const requestLocks = useRef(new Map<string, boolean>());
   const latestPayload = useRef(new Map<string, PendingAnswer>());
   const submitLock = useRef(false);
+  const paletteRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     let active = true;
     fetch(`/api/mock-tests/attempts/${attemptId}`, { cache: "no-store" }).then(async (response) => {
       const body = await response.json();
       if (response.status === 409 && body?.error?.code === "already_submitted") {
+        clearPosition(attemptId);
         router.replace(`/mock-tests/results/${attemptId}`);
         return;
       }
@@ -46,6 +49,7 @@ export function MockExamSession({ attemptId }: { attemptId: string }) {
       const nextReview: Record<string, boolean> = {};
       data.questions.forEach((q) => { nextAnswers[q.id] = q.selectedIndex; nextVisited[q.id] = q.visited; nextReview[q.id] = q.markedForReview; });
       setAnswers(nextAnswers); setVisited(nextVisited); setReview(nextReview);
+      setCurrent(readPosition(attemptId, data.questions.length));
     }).catch((e: unknown) => { if (active) setError(e instanceof Error ? e.message : "The session could not be restored"); });
     return () => { active = false; };
   }, [attemptId, router]);
@@ -80,9 +84,36 @@ export function MockExamSession({ attemptId }: { attemptId: string }) {
       const response = await fetch(`/api/mock-tests/attempts/${attemptId}/submit`, { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" });
       const body = await response.json();
       if (!response.ok) throw new Error(body?.error?.message ?? "Submission failed");
+      clearPosition(attemptId);
       router.replace(`/mock-tests/results/${attemptId}`);
     } catch (e) { setError(e instanceof Error ? e.message : "Submission failed. Retry when connected."); submitLock.current = false; setSubmitting(false); }
   }, [attemptId, router]);
+
+  // Follow the question position of the same attempt open in another tab. The browser
+  // fires `storage` only in the OTHER tabs, so this cannot echo back or loop.
+  const questionCount = session?.questions.length ?? 0;
+  useEffect(() => {
+    if (!questionCount) return;
+    const key = positionKey(attemptId);
+    const onStorage = (event: StorageEvent) => {
+      if (event.key !== key) return;
+      const index = parsePosition(event.newValue, questionCount);
+      if (index !== null) setCurrent(index);
+    };
+    window.addEventListener("storage", onStorage);
+    return () => window.removeEventListener("storage", onStorage);
+  }, [attemptId, questionCount]);
+
+  // Keep the active question visible inside the palette's own scroll area. Adjusts only the
+  // palette container's scrollTop, so the page itself never scrolls.
+  useEffect(() => {
+    const box = paletteRef.current;
+    const btn = box?.querySelector<HTMLElement>('[aria-current="step"]');
+    if (!box || !btn) return;
+    const top = btn.offsetTop;
+    if (top < box.scrollTop) box.scrollTop = top - 4;
+    else if (top + btn.offsetHeight > box.scrollTop + box.clientHeight) box.scrollTop = top + btn.offsetHeight - box.clientHeight + 4;
+  }, [current, questionCount]);
 
   useEffect(() => {
     if (!session) return;
@@ -108,7 +139,9 @@ export function MockExamSession({ attemptId }: { attemptId: string }) {
     if (!session || !question) return;
     updateQuestion({ visited: true });
     const target = session.questions[index];
+    if (!target) return;
     setCurrent(index);
+    writePosition(attemptId, index);
     if (target && !visited[target.id]) {
       setVisited((state) => ({ ...state, [target.id]: true }));
       void save({ questionId: target.id, selectedIndex: answers[target.id] ?? null, markedForReview: review[target.id] ?? false, visited: true });
@@ -119,10 +152,10 @@ export function MockExamSession({ attemptId }: { attemptId: string }) {
   if (!session || !question) return <div className="mx-auto max-w-4xl card p-6" role="status">Restoring your examination session…</div>;
   const left = session.questions.length - counts.answered;
   const urgent = remaining <= 300;
-  return <main className="mx-auto flex max-w-6xl flex-col gap-4">
+  return <main className="page-wide flex flex-col gap-4">
     <header className="card flex flex-wrap items-center justify-between gap-4 p-4 md:px-6">
       <div className="min-w-0"><p className="text-caption">MDCAT Arena · Timed examination</p><h1 className="truncate text-heading">{session.test.title}</h1><p className="text-small text-muted">{counts.answered} of {session.questions.length} answered</p></div>
-      <div className={`flex items-center gap-2 rounded-[10px] border px-4 py-2 font-heading text-lg font-bold tabular-nums ${urgent ? "border-[#e4b6b4] bg-[#fdf5f4] text-error" : "border-line bg-canvas text-ink"}`} role="timer" aria-live="off"><Clock3 aria-hidden="true"/>{formatTime(remaining)}<span className="sr-only">remaining</span></div>
+      <div className={`flex items-center gap-2 rounded-control border px-4 py-2 font-heading text-lg font-bold tabular-nums lg:hidden ${urgent ? "border-[#e4b6b4] bg-[#fdf5f4] text-error" : "border-line bg-canvas text-ink"}`} aria-hidden="true"><Clock3 aria-hidden="true"/>{formatTime(remaining)}</div>
     </header>
     <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_280px]">
       <section className="flex min-w-0 flex-col gap-4">
@@ -132,14 +165,19 @@ export function MockExamSession({ attemptId }: { attemptId: string }) {
         </article>
         <div className="flex flex-wrap justify-between gap-3"><button type="button" className="btn btn-ghost" disabled={current === 0 || submitting} onClick={() => navigate(current - 1)}><ArrowLeft aria-hidden="true"/>Previous</button><div className="flex gap-3">{current < session.questions.length - 1 ? <button type="button" className="btn btn-primary" disabled={submitting} onClick={() => navigate(current + 1)}>Next<ArrowRight aria-hidden="true"/></button> : null}<button type="button" className="btn btn-secondary" disabled={submitting} onClick={() => setConfirm(true)}><Send aria-hidden="true"/>Submit</button></div></div>
       </section>
-      <aside className="card p-4 md:p-5"><h2 className="text-heading">Question palette</h2><p className="mt-1 text-small text-muted">Choose a number to jump to that question.</p><div className="mt-4 grid grid-cols-5 gap-2">{session.questions.map((item, index) => {
+      <aside className="card flex min-h-0 flex-col p-4 md:p-5 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)]" aria-label="Exam timer and question palette">
+        <div className={`flex shrink-0 items-center justify-center gap-2 rounded-control border px-4 py-2 font-heading text-lg font-bold tabular-nums ${urgent ? "border-[#e4b6b4] bg-[#fdf5f4] text-error" : "border-line bg-canvas text-ink"}`} role="timer" aria-live="off"><Clock3 aria-hidden="true"/>{formatTime(remaining)}<span className="sr-only">remaining</span></div>
+        <h2 className="mt-4 shrink-0 text-heading">Question palette</h2><p className="mt-1 shrink-0 text-small text-muted">Choose a number to jump to that question.</p>
+        <div ref={paletteRef} className="palette-scroll relative mt-3 max-h-64 min-h-0 overflow-y-auto overscroll-contain rounded-lg p-1 lg:max-h-none lg:flex-1" tabIndex={-1}><div className="grid grid-cols-5 gap-2">{session.questions.map((item, index) => {
         const answered = answers[item.id] !== null && answers[item.id] !== undefined;
         const marked = review[item.id]; const active = index === current;
         const style = active ? "border-primary bg-primary text-white" : marked ? answered ? "border-warning bg-[#fff3d7] text-ink" : "border-warning bg-white text-warning" : answered ? "border-primary bg-mint-soft text-primary" : visited[item.id] ? "border-muted bg-canvas text-muted" : "border-line bg-white text-muted";
-        return <button type="button" key={item.id} aria-label={`Question ${index + 1}${answered ? ", answered" : visited[item.id] ? ", visited unanswered" : ", not visited"}${marked ? ", marked for review" : ""}`} aria-current={active ? "step" : undefined} className={`grid aspect-square place-items-center rounded-[8px] border font-heading text-sm font-bold ${style}`} onClick={() => navigate(index)}>{index + 1}</button>;
-      })}</div><ul className="mt-5 flex flex-col gap-2 text-xs text-muted"><li className="flex items-center gap-2"><span className="size-3 rounded-sm border border-line bg-white"/>Not visited</li><li className="flex items-center gap-2"><span className="size-3 rounded-sm border border-muted bg-canvas"/>Visited unanswered</li><li className="flex items-center gap-2"><span className="size-3 rounded-sm border border-primary bg-mint-soft"/>Answered</li><li className="flex items-center gap-2"><span className="size-3 rounded-sm border border-warning bg-white"/>Marked for review</li><li className="flex items-center gap-2"><span className="size-3 rounded-sm border border-warning bg-[#fff3d7]"/>Answered + review</li></ul><div className="mt-5 border-t border-line pt-4 text-small text-muted">{left} unanswered · {counts.review} for review</div></aside>
+        return <button type="button" key={item.id} aria-label={`Question ${index + 1}${answered ? ", answered" : visited[item.id] ? ", visited unanswered" : ", not visited"}${marked ? ", marked for review" : ""}`} aria-current={active ? "step" : undefined} className={`grid aspect-square place-items-center rounded-lg border font-heading text-sm font-bold ${style}`} onClick={() => navigate(index)}>{index + 1}</button>;
+      })}</div></div>
+        <div className="mt-4 shrink-0"><ul className="grid grid-cols-2 gap-x-3 gap-y-1.5 text-xs text-muted lg:grid-cols-1 xl:grid-cols-2"><li className="flex items-center gap-2"><span className="size-3 rounded-sm border border-line bg-white"/>Not visited</li><li className="flex items-center gap-2"><span className="size-3 rounded-sm border border-muted bg-canvas"/>Visited unanswered</li><li className="flex items-center gap-2"><span className="size-3 rounded-sm border border-primary bg-mint-soft"/>Answered</li><li className="flex items-center gap-2"><span className="size-3 rounded-sm border border-warning bg-white"/>Marked for review</li><li className="flex items-center gap-2"><span className="size-3 rounded-sm border border-warning bg-[#fff3d7]"/>Answered + review</li></ul><div className="mt-3 border-t border-line pt-3 text-small text-muted">{left} unanswered · {counts.review} for review</div></div>
+      </aside>
     </div>
-    {error ? <p role="alert" className="rounded-[10px] border border-[#efc4c2] bg-[#fdf5f4] p-3 text-small text-error">{error} {saveState === "failed" ? <button className="underline" onClick={() => question && updateQuestion({})}>Retry save</button> : null}</p> : null}
+    {error ? <p role="alert" className="rounded-control border border-[#efc4c2] bg-[#fdf5f4] p-3 text-small text-error">{error} {saveState === "failed" ? <button className="underline" onClick={() => question && updateQuestion({})}>Retry save</button> : null}</p> : null}
     {confirm ? <div className="fixed inset-0 z-50 grid place-items-center bg-ink/50 p-4"><section role="dialog" aria-modal="true" aria-labelledby="submit-title" className="card w-full max-w-lg p-6"><h2 id="submit-title" className="text-title">Submit examination?</h2><p className="mt-2 text-small text-muted">Your answers cannot be changed after submission.</p><dl className="mt-5 grid grid-cols-2 gap-3 text-small"><dt>Total questions</dt><dd className="text-right font-bold">{session.questions.length}</dd><dt>Answered</dt><dd className="text-right font-bold">{counts.answered}</dd><dt>Unanswered</dt><dd className="text-right font-bold">{left}</dd><dt>Marked for review</dt><dd className="text-right font-bold">{counts.review}</dd><dt>Time remaining</dt><dd className="text-right font-bold">{formatTime(remaining)}</dd></dl>{saveState !== "saved" ? <p className="mt-3 text-small text-warning">Some answers may still be saving. Wait for the saved indicator before continuing.</p> : null}<div className="mt-6 flex justify-end gap-3"><button type="button" className="btn btn-ghost" onClick={() => setConfirm(false)} disabled={submitting}>Continue exam</button><button type="button" className="btn btn-primary" onClick={() => { setConfirm(false); void finish(); }} disabled={submitting || saveState !== "saved"}>{submitting ? "Submitting…" : "Confirm submission"}</button></div></section></div> : null}
   </main>;
 }

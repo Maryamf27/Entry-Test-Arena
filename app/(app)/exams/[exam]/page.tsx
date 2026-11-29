@@ -28,7 +28,7 @@ export default async function ExamDashboardPage({ params }: { params: Promise<Pa
   if (!track) notFound();
 
   return (
-    <div className="mx-auto flex max-w-6xl flex-col gap-10">
+    <div className="page-wide flex flex-col gap-10">
       <Suspense fallback={<ExamBodySkeleton track={track} />}>
         <ExamBody track={track} />
       </Suspense>

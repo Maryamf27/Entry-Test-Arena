@@ -1,3 +1,11 @@
+/**
+ * Minimal diagnostic: starts the mock + dev server exactly as the full E2E does,
+ * waits for the server to be ready, then fires ONLY the 8 persistence-section
+ * requests and prints the raw result (status code or error cause).
+ *
+ * Run from the project root:
+ *   node tests/diagnose-persistence.mjs
+ */
 import { spawn, spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { startMock, STUDENT, questions, attempts, SUBJECT_ID } from "./mock-supabase.mjs";

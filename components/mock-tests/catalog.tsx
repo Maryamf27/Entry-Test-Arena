@@ -10,7 +10,7 @@ export function MockTestCatalog() {
   const { tests, loading, error, retry } = usePublishedMocks();
 
   return (
-    <div className="mx-auto flex max-w-6xl flex-col gap-8">
+    <div className="page-wide flex flex-col gap-8">
       <header className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
         <div>
           <p className="text-caption">MDCAT Arena · Assessments</p>
@@ -40,7 +40,7 @@ export function MockTestCatalog() {
           action={<button type="button" className="btn btn-secondary" onClick={retry}><RotateCw size={16} aria-hidden />Try again</button>}
         />
       ) : tests.length ? (
-        <div className="grid gap-4 md:grid-cols-2">{tests.map((test) => <MockTestCard key={test.id} test={test} />)}</div>
+        <div className="grid gap-4 md:grid-cols-2 min-[120rem]:grid-cols-3">{tests.map((test) => <MockTestCard key={test.id} test={test} />)}</div>
       ) : (
         <EmptyState
           icon={BookOpenCheck}

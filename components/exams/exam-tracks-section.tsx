@@ -26,7 +26,7 @@ export async function ExamTracksSection() {
   return (
     <div className="flex flex-col gap-4">
       {result.availabilityMessage ? (
-        <p role="status" className="rounded-control border border-line bg-white px-4 py-3 text-small text-muted">{result.availabilityMessage}</p>
+        <p role="status" className="rounded-[10px] border border-line bg-white px-4 py-3 text-small text-muted">{result.availabilityMessage}</p>
       ) : null}
       <ExamTrackGrid tracks={tracks} />
     </div>

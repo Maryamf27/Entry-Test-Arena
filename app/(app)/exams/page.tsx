@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function ExamsPage() {
   return (
-    <div className="mx-auto flex max-w-6xl flex-col gap-8">
+    <div className="page-wide flex flex-col gap-8">
       <header>
         <p className="text-caption">MDCAT Arena</p>
         <h1 className="mt-2 text-display">Examination tracks</h1>

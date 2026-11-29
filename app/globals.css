@@ -50,6 +50,34 @@
   --radius-control: 10px;
 }
 
+/* Page width tiers: content grows on large screens instead of leaving wide empty margins.
+   page-wide   -> dashboards, catalogs, subject/exam grids, the exam screen
+   page-medium -> lists and detail pages (history, results, profile)
+   Reading/focus pages (instructions, practice session, review) intentionally keep max-w-3xl. */
+@utility page-wide {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 72rem;
+  @media (min-width: 96rem) { max-width: 84rem; }
+  @media (min-width: 120rem) { max-width: 96rem; }
+  @media (min-width: 150rem) { max-width: 108rem; }
+}
+@utility page-medium {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 64rem;
+  @media (min-width: 96rem) { max-width: 72rem; }
+  @media (min-width: 120rem) { max-width: 80rem; }
+  @media (min-width: 150rem) { max-width: 88rem; }
+}
+
+/* Question palette stays scrollable (wheel, touch, keyboard) but shows no visible scrollbar. */
+@utility palette-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  &::-webkit-scrollbar { display: none; width: 0; height: 0; }
+}
+
 @layer base {
   html {
     background: var(--background);

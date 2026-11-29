@@ -148,7 +148,7 @@ export function MockTestAdmin() {
   const examSubjects = SUBJECT_META.filter((subject) => subject.examKey === examKey && subject.categoryKey === categoryKey);
 
   return (
-    <main className="mx-auto flex max-w-6xl flex-col gap-8">
+    <main className="page-wide flex flex-col gap-8">
       <header className="flex flex-wrap items-end justify-between gap-4">
         <div><p className="text-caption">Authorized administrators</p><h1 className="mt-2 text-display">Mock test management</h1><p className="mt-2 text-muted">Configure an examination track, its blueprint, and verified question coverage.</p></div>
         <Link href="/mock-tests" className="btn btn-ghost">Student view</Link>

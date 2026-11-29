@@ -9,7 +9,7 @@ import { PerformanceSkeleton } from "@/components/dashboard/performance-skeleton
 
 export default function Home() {
   return (
-    <div className="mx-auto flex max-w-6xl flex-col gap-10">
+    <div className="page-wide flex flex-col gap-10">
       <WelcomeSection />
 
       <section id="performance" className="scroll-mt-24">

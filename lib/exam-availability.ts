@@ -1,17 +1,22 @@
+/**
+ * Pure availability derivation for an exam track. Inputs come from the backend
+ * (active question counts per subject, published mock tests); nothing here is
+ * configured by hand, so an empty question bank can never be shown as available.
+ */
 export type TrackAvailabilityInput = {
- 
+  /** Active question count per subject; null when the count could not be read. */
   subjectQuestionCounts: readonly (number | null)[];
-  
+  /** Number of published mocks for the track; null when the list could not be loaded. */
   publishedMockCount: number | null;
 };
 
 export type TrackAvailability = {
   status: "ready" | "practice_only" | "awaiting_content" | "unknown";
- 
+  /** Sum of the counts that are known. Exact only when `countsComplete` is true. */
   activeQuestions: number;
   countsComplete: boolean;
   hasPractice: boolean;
-  
+  /** true / false when known, null when the mock list could not be loaded. */
   hasMock: boolean | null;
 };
 

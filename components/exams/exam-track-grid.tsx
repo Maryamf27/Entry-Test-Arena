@@ -61,13 +61,13 @@ export function ExamTrackGrid({ tracks }: { tracks: TrackSummary[] }) {
             </div>
 
             {awaiting ? (
-              <p className="flex items-start gap-2 rounded-control border border-line bg-canvas px-3 py-2 text-xs text-muted">
+              <p className="flex items-start gap-2 rounded-[10px] border border-line bg-canvas px-3 py-2 text-xs text-muted">
                 <Hourglass size={14} className="mt-0.5 shrink-0" aria-hidden />
                 No active questions have been published for {track.shortLabel} yet. Practice and mock examinations open once the question bank is populated.
               </p>
             ) : null}
             {availability.status === "unknown" && !loading ? (
-              <p className="rounded-control border border-line bg-canvas px-3 py-2 text-xs text-muted">
+              <p className="rounded-[10px] border border-line bg-canvas px-3 py-2 text-xs text-muted">
                 Current availability could not be checked. Open the track to see what is available.
               </p>
             ) : null}
