@@ -17,7 +17,8 @@
     "typecheck": "tsc --noEmit",
     "test:unit": "node --import tsx --test tests/practice-retrieval.test.tsx tests/navigation-profile.test.ts tests/exam-tracks.test.ts tests/mock-position.test.ts tests/performance-aggregation.test.ts",
     "test:sampling-sql": "bash tests/sql/run-sampling-test.sh",
-    "test:shared-associations": "bash tests/sql/run-shared-question-associations-test.sh"
+    "test:shared-associations": "bash tests/sql/run-shared-question-associations-test.sh",
+    "test:nat-shared-associations": "bash tests/sql/run-nat-ie-shared-associations-test.sh"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

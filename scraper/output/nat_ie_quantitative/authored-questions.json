@@ -1,0 +1,737 @@
+{
+  "schema_version": 1,
+  "reference_scheme": "subject/unit/{unit_number}/topic/{topic_slug}",
+  "answer_index_base": 0,
+  "metadata": {
+    "exam_key": "nts_nat",
+    "category_key": "nat_ie",
+    "syllabus_source_url": "https://nts.org.pk/Products/NTSNAT/nat-paper-pattern.php",
+    "syllabus_source_urls": [
+      "https://nts.org.pk/Products/NTSNAT/nat-paper-pattern.php"
+    ],
+    "verification_status": "verified",
+    "coverage_status": "partial_official_pattern"
+  },
+  "questions": [
+    {
+      "question": "What is 15 percent of 240?",
+      "options": [
+        "24",
+        "36",
+        "32",
+        "40"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "15 percent of 240 is 0.15 x 240 = 36.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "A shirt marked at Rs 800 is sold at a 25 percent discount. What is the selling price?",
+      "options": [
+        "Rs 200",
+        "Rs 650",
+        "Rs 600",
+        "Rs 750"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The discount is 0.25 x 800 = 200, so the price is 800 - 200 = 600.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "The price of an item is increased by 20 percent and then decreased by 20 percent. What is the net change in the price?",
+      "options": [
+        "No change",
+        "4 percent increase",
+        "2 percent decrease",
+        "4 percent decrease"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The price becomes 1.2 x 0.8 = 0.96 of the original, a 4 percent decrease.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "Rs 1,200 is divided between two people in the ratio 3 : 5. What is the larger share?",
+      "options": [
+        "Rs 750",
+        "Rs 450",
+        "Rs 600",
+        "Rs 800"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The total parts are 8, so the larger share is 5/8 x 1200 = 750.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "The average of five numbers is 12. If one of the numbers, 8, is removed, what is the average of the remaining four numbers?",
+      "options": [
+        "12",
+        "13",
+        "11",
+        "14"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The total is 60, and removing 8 leaves 52, so the new average is 52/4 = 13.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "A car travels 150 km in 2.5 hours. What is its average speed?",
+      "options": [
+        "50 km/h",
+        "65 km/h",
+        "60 km/h",
+        "375 km/h"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Speed is distance divided by time, 150/2.5 = 60 km/h.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "How long does it take to cover 360 km at a steady speed of 90 km/h?",
+      "options": [
+        "3 hours",
+        "5 hours",
+        "3.5 hours",
+        "4 hours"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Time equals distance divided by speed, 360/90 = 4 hours.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "What is the simple interest on Rs 5,000 at 8 percent per annum for 3 years?",
+      "options": [
+        "Rs 1,200",
+        "Rs 400",
+        "Rs 1,000",
+        "Rs 1,500"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Simple interest is 5000 x 0.08 x 3 = 1200.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "What is the compound interest on Rs 10,000 at 10 percent per annum, compounded annually, for 2 years?",
+      "options": [
+        "Rs 2,000",
+        "Rs 2,100",
+        "Rs 1,100",
+        "Rs 12,100"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The amount is 10000 x 1.1 x 1.1 = 12,100, so the interest is 2,100.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "An item bought for Rs 400 is sold for Rs 500. What is the profit percentage?",
+      "options": [
+        "20 percent",
+        "10 percent",
+        "25 percent",
+        "100 percent"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Profit is 100 on a cost of 400, which is 25 percent.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "A trader sells an article at a 10 percent loss for Rs 900. What was its cost price?",
+      "options": [
+        "Rs 990",
+        "Rs 810",
+        "Rs 1,100",
+        "Rs 1,000"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "If 0.9 x cost = 900, then the cost is 1,000.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "Ayesha can finish a job in 12 days and Bina can finish it in 6 days. Working together, how many days will they take?",
+      "options": [
+        "4 days",
+        "9 days",
+        "6 days",
+        "3 days"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Their daily rates add to 1/12 + 1/6 = 1/4, so they take 4 days.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "A tank is filled by one pipe in 6 hours and emptied by another pipe in 12 hours. If both pipes are open together, how long will the empty tank take to fill?",
+      "options": [
+        "9 hours",
+        "12 hours",
+        "18 hours",
+        "4 hours"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The net rate is 1/6 - 1/12 = 1/12 of the tank per hour, so it takes 12 hours.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "A car travels from town A to town B at 60 km/h and returns at 40 km/h. What is its average speed for the round trip?",
+      "options": [
+        "50 km/h",
+        "52 km/h",
+        "48 km/h",
+        "45 km/h"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Average speed is 2 x 60 x 40 / (60 + 40) = 48 km/h.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "45 is what percent of 180?",
+      "options": [
+        "20 percent",
+        "40 percent",
+        "45 percent",
+        "25 percent"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "45/180 = 0.25, which is 25 percent.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "How many litres of water must be added to 10 litres of a 40 percent acid solution to make it a 25 percent solution?",
+      "options": [
+        "6 litres",
+        "4 litres",
+        "5 litres",
+        "8 litres"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The 4 litres of acid must be 25 percent of the total, so the total is 16 litres and 6 litres of water are added.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "What is the highest common factor of 36 and 48?",
+      "options": [
+        "6",
+        "12",
+        "24",
+        "18"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The common factors are 1, 2, 3, 4, 6 and 12, with 12 the greatest.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "What is the least common multiple of 12 and 18?",
+      "options": [
+        "6",
+        "72",
+        "36",
+        "216"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The multiples of 18 are 18, 36, and 36 is the first that is also a multiple of 12.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "What is the value of 3/4 + 5/6?",
+      "options": [
+        "8/10",
+        "15/24",
+        "9/12",
+        "19/12"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "With a common denominator of 12, the sum is 9/12 + 10/12 = 19/12.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "What is the remainder when 2 raised to the power 10 is divided by 7?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "2 raised to 10 is 1024, and 1024 = 7 x 146 + 2.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "What number comes next in the series 2, 5, 10, 17, 26, ?",
+      "options": [
+        "36",
+        "37",
+        "35",
+        "38"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The differences are 3, 5, 7, 9, so the next difference is 11 and the next term is 37.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "A town's population of 20,000 grows by 5 percent each year. What is the population after 2 years?",
+      "options": [
+        "22,000",
+        "21,000",
+        "22,050",
+        "22,500"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The population is 20000 x 1.05 x 1.05 = 22,050.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "Eight workers can build a wall in 15 days. How many days will 10 workers take to build the same wall at the same rate?",
+      "options": [
+        "18 days",
+        "10 days",
+        "19 days",
+        "12 days"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The work is 8 x 15 = 120 worker-days, and 120/10 = 12 days.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "What is the average of the first ten natural numbers?",
+      "options": [
+        "5.5",
+        "5",
+        "6",
+        "10"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The sum is 55, and 55/10 = 5.5.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "A train 200 m long passes a pole in 10 seconds. What is its speed in km/h?",
+      "options": [
+        "20 km/h",
+        "72 km/h",
+        "60 km/h",
+        "36 km/h"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The speed is 200/10 = 20 m/s, and 20 x 3.6 = 72 km/h.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "The ratio of boys to girls in a class of 40 students is 3 : 2. How many girls are in the class?",
+      "options": [
+        "24",
+        "20",
+        "16",
+        "12"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The ratio has 5 parts, so each part is 8 students and the girls are 2 x 8 = 16.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/arithmetic",
+      "slo_reference": "C1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C1."
+    },
+    {
+      "question": "If 3x - 7 = 11, what is the value of x?",
+      "options": [
+        "4",
+        "6",
+        "18",
+        "2"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Adding 7 gives 3x = 18, so x = 6.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/algebra",
+      "slo_reference": "C2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C2."
+    },
+    {
+      "question": "If x + 1/x = 3, what is the value of x squared plus 1/x squared?",
+      "options": [
+        "9",
+        "6",
+        "7",
+        "11"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Squaring gives x^2 + 2 + 1/x^2 = 9, so x^2 + 1/x^2 = 7.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/algebra",
+      "slo_reference": "C2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C2."
+    },
+    {
+      "question": "What are the solutions of x^2 - 5x + 6 = 0?",
+      "options": [
+        "1 and 6",
+        "-2 and -3",
+        "-1 and 6",
+        "2 and 3"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The equation factors as (x - 2)(x - 3) = 0.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/algebra",
+      "slo_reference": "C2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C2."
+    },
+    {
+      "question": "If x + y = 10 and x - y = 4, what is the value of x?",
+      "options": [
+        "7",
+        "3",
+        "6",
+        "14"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Adding the equations gives 2x = 14, so x = 7.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/algebra",
+      "slo_reference": "C2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C2."
+    },
+    {
+      "question": "If a + b = 7 and ab = 12, what is the value of a squared plus b squared?",
+      "options": [
+        "49",
+        "25",
+        "19",
+        "37"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "a^2 + b^2 = (a + b)^2 - 2ab = 49 - 24 = 25.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/algebra",
+      "slo_reference": "C2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C2."
+    },
+    {
+      "question": "Which values of x satisfy 2x - 3 < 7?",
+      "options": [
+        "x > 5",
+        "x < 2",
+        "x < 5",
+        "x > 2"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Adding 3 gives 2x < 10, so x < 5.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/algebra",
+      "slo_reference": "C2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C2."
+    },
+    {
+      "question": "The sum of two consecutive integers is 41. What is the larger integer?",
+      "options": [
+        "20",
+        "22",
+        "19",
+        "21"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "If the integers are n and n + 1, then 2n + 1 = 41, so n = 20 and the larger is 21.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/algebra",
+      "slo_reference": "C2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C2."
+    },
+    {
+      "question": "If 2 raised to the power (x + 1) equals 32, what is x?",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "16"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "32 is 2^5, so x + 1 = 5 and x = 4.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/algebra",
+      "slo_reference": "C2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C2."
+    },
+    {
+      "question": "A rectangle is 12 cm long and 5 cm wide. What is the length of its diagonal?",
+      "options": [
+        "17 cm",
+        "7 cm",
+        "15 cm",
+        "13 cm"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "By the Pythagorean theorem the diagonal is the square root of 144 + 25 = 169, which is 13.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/geometry",
+      "slo_reference": "C3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C3."
+    },
+    {
+      "question": "Two angles of a triangle measure 50 degrees and 60 degrees. What is the third angle?",
+      "options": [
+        "70 degrees",
+        "80 degrees",
+        "60 degrees",
+        "110 degrees"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The angles of a triangle sum to 180, so the third is 180 - 110 = 70.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/geometry",
+      "slo_reference": "C3",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C3."
+    },
+    {
+      "question": "Taking pi as 22/7, what is the circumference of a circle of radius 7 cm?",
+      "options": [
+        "22 cm",
+        "44 cm",
+        "154 cm",
+        "49 cm"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Circumference is 2 x (22/7) x 7 = 44 cm.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/geometry",
+      "slo_reference": "C3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C3."
+    },
+    {
+      "question": "What is the area of a triangle with base 10 cm and height 6 cm?",
+      "options": [
+        "60 square cm",
+        "16 square cm",
+        "30 square cm",
+        "36 square cm"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Area is one half of base times height, 0.5 x 10 x 6 = 30.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/geometry",
+      "slo_reference": "C3",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C3."
+    },
+    {
+      "question": "The diagonal of a square is 10 times the square root of 2 cm. What is its area?",
+      "options": [
+        "200 square cm",
+        "50 square cm",
+        "20 square cm",
+        "100 square cm"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The side is the diagonal divided by the square root of 2, which is 10 cm, so the area is 100.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/geometry",
+      "slo_reference": "C3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C3."
+    },
+    {
+      "question": "What is the sum of the interior angles of a hexagon?",
+      "options": [
+        "720 degrees",
+        "540 degrees",
+        "360 degrees",
+        "1,080 degrees"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The sum is (6 - 2) x 180 = 720 degrees.",
+      "subject": "nat_ie_quantitative",
+      "unit_id": "nat_ie_quantitative/unit/C",
+      "topic_id": "nat_ie_quantitative/unit/C/topic/geometry",
+      "slo_reference": "C3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference C3."
+    }
+  ]
+}

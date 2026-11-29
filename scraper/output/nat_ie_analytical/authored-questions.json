@@ -1,0 +1,737 @@
+{
+  "schema_version": 1,
+  "reference_scheme": "subject/unit/{unit_number}/topic/{topic_slug}",
+  "answer_index_base": 0,
+  "metadata": {
+    "exam_key": "nts_nat",
+    "category_key": "nat_ie",
+    "syllabus_source_url": "https://nts.org.pk/Products/NTSNAT/nat-paper-pattern.php",
+    "syllabus_source_urls": [
+      "https://nts.org.pk/Products/NTSNAT/nat-paper-pattern.php"
+    ],
+    "verification_status": "verified",
+    "coverage_status": "partial_official_pattern"
+  },
+  "questions": [
+    {
+      "question": "Five friends are compared by height. Asad is taller than Bilal, Bilal is taller than Chand, Danish is taller than Asad, and Ehsan is shorter than Chand. Who is the tallest?",
+      "options": [
+        "Danish",
+        "Asad",
+        "Bilal",
+        "Ehsan"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The order from tallest is Danish, Asad, Bilal, Chand, Ehsan.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "In a race, Sara finished before Mina, Mina finished before Noor, and Hina finished after Noor but before Zoya. Who finished third?",
+      "options": [
+        "Mina",
+        "Noor",
+        "Hina",
+        "Zoya"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The finishing order is Sara, Mina, Noor, Hina, Zoya, so Noor was third.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Five coloured books stand on a shelf. Red is to the left of blue, blue is to the left of green, yellow is to the right of green, and black is between red and blue. Which book is in the middle position?",
+      "options": [
+        "Black",
+        "Green",
+        "Blue",
+        "Red"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The left-to-right order is red, black, blue, green, yellow, so blue is in the middle.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Biology, Physics, English, Math and Chemistry are each taught on a different day from Monday to Friday. Biology is on Monday. Chemistry is the day after Math, Math is the day after English, and Physics is before English. Which subject is taught on Wednesday?",
+      "options": [
+        "Physics",
+        "Math",
+        "Chemistry",
+        "English"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "English, Math and Chemistry must be consecutive, and Physics must come before English, so Physics is Tuesday and English is Wednesday.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Ahmed is the father of Bilal. Bilal's sister Sana is married to Kamran. How is Ahmed related to Kamran?",
+      "options": [
+        "Father-in-law",
+        "Brother-in-law",
+        "Uncle",
+        "Father"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Ahmed is Sana's father, and Sana is Kamran's wife, so Ahmed is Kamran's father-in-law.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Pointing to a photograph, Sara says, He is the only son of my mother's only brother. How is the person in the photograph related to Sara?",
+      "options": [
+        "Brother",
+        "Cousin",
+        "Uncle",
+        "Nephew"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The mother's brother is Sara's maternal uncle, and his son is her cousin.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Usman walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. How far is he from his starting point and in which direction?",
+      "options": [
+        "3 km west",
+        "8 km east",
+        "3 km east",
+        "5 km north"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "After north and then east and then south, the north and south legs cancel, leaving 3 km east.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Zain faces north. He turns 90 degrees clockwise and then 180 degrees anticlockwise. Which direction is he facing now?",
+      "options": [
+        "East",
+        "South",
+        "North",
+        "West"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Turning clockwise from north gives east, and a 180 degree anticlockwise turn from east gives west.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Today is Wednesday. What day of the week will it be after 100 days?",
+      "options": [
+        "Friday",
+        "Thursday",
+        "Saturday",
+        "Monday"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "One hundred days is 14 weeks plus 2 days, so the day is two days after Wednesday.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Five students sit in a row facing north. Hamza sits at the extreme left, Iqra sits next to Hamza, Jamal sits at the extreme right, and Kiran sits next to Jamal. Laiba is the fifth student. Who sits in the middle?",
+      "options": [
+        "Iqra",
+        "Laiba",
+        "Kiran",
+        "Hamza"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The order is Hamza, Iqra, Laiba, Kiran, Jamal, so Laiba is in the middle.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Four people sit around a square table, one on each side. Ali faces Bilal, Chand sits on Ali's right, and Dania is the fourth person. Who sits on Ali's left?",
+      "options": [
+        "Bilal",
+        "Chand",
+        "Dania",
+        "Nobody"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Dania sits opposite Chand, so she is on the side opposite Ali's right, which is Ali's left.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Only one of three boxes contains a prize. The gold box is labelled The prize is in this box. The silver box is labelled The prize is not in this box. The lead box is labelled The prize is not in the gold box. Exactly one label is true. Where is the prize?",
+      "options": [
+        "Gold box",
+        "Lead box",
+        "It cannot be determined",
+        "Silver box"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Testing each case, only when the prize is in the silver box is exactly one label true, namely the lead label.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "A bus leaves a stop every 15 minutes and a van leaves every 20 minutes. Both leave together at 8:00. When will they next leave together?",
+      "options": [
+        "9:00",
+        "8:30",
+        "8:45",
+        "9:15"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The least common multiple of 15 and 20 is 60 minutes, so they next leave together at 9:00.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Amna is twice as old as Bushra. Four years ago Amna was three times as old as Bushra. How old is Amna now?",
+      "options": [
+        "12",
+        "16",
+        "20",
+        "8"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "If Bushra is b, then 2b - 4 = 3(b - 4), so b = 8 and Amna is 16.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Rashid is 7th from the front and 12th from the back of a queue. How many people are in the queue?",
+      "options": [
+        "19",
+        "20",
+        "18",
+        "17"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The total is 7 + 12 - 1 = 18 because Rashid is counted in both positions.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "At a meeting, each of 6 people shakes hands exactly once with every other person. How many handshakes take place?",
+      "options": [
+        "12",
+        "30",
+        "36",
+        "15"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The number of pairs is 6 x 5 / 2 = 15.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Saad, Taha and Umar each own a different pet from cat, dog and parrot. Saad does not own a dog. Taha owns neither a cat nor a dog. Who owns the cat?",
+      "options": [
+        "Saad",
+        "Taha",
+        "Umar",
+        "It cannot be determined"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Taha owns the parrot, and since Saad does not own a dog, Saad owns the cat and Umar the dog.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "What is the angle between the hour hand and the minute hand of a clock at 3:15?",
+      "options": [
+        "0 degrees",
+        "7.5 degrees",
+        "15 degrees",
+        "22.5 degrees"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The minute hand is at 90 degrees and the hour hand is at 97.5 degrees, a difference of 7.5 degrees.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "In a certain code, CAT is written as DBU. How is DOG written in the same code?",
+      "options": [
+        "DPH",
+        "EOH",
+        "EPH",
+        "CNF"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Each letter is moved one place forward in the alphabet, so D, O, G become E, P, H.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "In a code language, sun moon star is written ka mi lo, moon rain is written mi zu, and star cloud is written lo ne. What is the code for sun?",
+      "options": [
+        "mi",
+        "lo",
+        "zu",
+        "ka"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Moon is common to the first two and star to the first and third, so the remaining code ka stands for sun.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "A cube painted red on all faces is cut into 27 equal small cubes. How many small cubes have exactly two painted faces?",
+      "options": [
+        "12",
+        "8",
+        "6",
+        "1"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The 12 edge cubes that are not corners each show exactly two painted faces.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Ten pencils are shared among three children so that each child gets at least two pencils and no two children get the same number. What is the largest number of pencils one child can get?",
+      "options": [
+        "6",
+        "5",
+        "4",
+        "7"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The other two must have at least 2 and 3, leaving 10 - 5 = 5 for the third child.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Among eight identical-looking coins, one is slightly heavier. What is the smallest number of weighings on a balance that is guaranteed to find the heavy coin?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Weigh three against three, then narrow the heavy group of three or the remaining two with one more weighing, so two weighings always suffice.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "If the day before yesterday was Thursday, what day will it be tomorrow?",
+      "options": [
+        "Saturday",
+        "Monday",
+        "Friday",
+        "Sunday"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Today is Saturday, so tomorrow is Sunday.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/scenario-based",
+      "slo_reference": "B1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B1."
+    },
+    {
+      "question": "Statements: All doctors are graduates. Some graduates are teachers. Conclusion I: Some doctors are teachers. Conclusion II: Some teachers are graduates. Which conclusion follows?",
+      "options": [
+        "Only II follows",
+        "Only I follows",
+        "Both I and II follow",
+        "Neither follows"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "II is the converse of the second statement, but I does not follow because the graduates who teach may not be doctors.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "Statements: All pens are books. All books are tables. Conclusion I: All pens are tables. Conclusion II: Some tables are pens. Which conclusion follows?",
+      "options": [
+        "Only I follows",
+        "Both I and II follow",
+        "Only II follows",
+        "Neither follows"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Chaining the statements gives I, and since every pen is a table, some tables are pens.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "Statements: No cat is a dog. Some dogs are animals. Conclusion I: Some animals are not cats. Conclusion II: No animal is a cat. Which conclusion follows?",
+      "options": [
+        "Only II follows",
+        "Both I and II follow",
+        "Only I follows",
+        "Neither follows"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The dogs that are animals are not cats, so I follows, but nothing rules out other animals being cats, so II does not.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "Statements: Some roses are flowers. All flowers are plants. Conclusion I: Some roses are plants. Conclusion II: All plants are flowers. Which conclusion follows?",
+      "options": [
+        "Only II follows",
+        "Both I and II follow",
+        "Neither follows",
+        "Only I follows"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The roses that are flowers are plants, but plants need not all be flowers.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "The advice is: Use public transport to reduce traffic congestion. Which assumption is implicit in this advice?",
+      "options": [
+        "Using public transport reduces the number of vehicles on the road",
+        "Public transport is free of cost",
+        "Traffic congestion cannot be reduced",
+        "All private vehicles will be banned"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The advice only makes sense if more public transport use means fewer vehicles.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "If it rains, the match will be cancelled. The match was not cancelled. What can be concluded?",
+      "options": [
+        "It rained",
+        "It did not rain",
+        "The match was played in the rain",
+        "The teams were absent"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "If rain always cancels the match, a match that was not cancelled means no rain fell.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "All metals conduct electricity. Copper conducts electricity. Therefore copper is a metal. Which statement about this reasoning is correct?",
+      "options": [
+        "It is valid because copper conducts electricity",
+        "It is valid because all metals are copper",
+        "It is not valid because non-metals could also conduct electricity",
+        "It is not valid because copper is not a metal"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "The premises say metals conduct, not that only metals conduct, so the conclusion does not follow from them.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "Schools in a city introduced a daily 20-minute reading period, and reading scores rose the next year. Which fact most strengthens the claim that the reading period caused the rise?",
+      "options": [
+        "Some students dislike reading",
+        "The reading period started in September",
+        "The test papers were printed in colour",
+        "Schools without the reading period showed no rise in scores"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "If similar schools without the period saw no rise, the period is more likely the cause.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "A company claims its new fertiliser doubles crop yield. Which finding most weakens the claim?",
+      "options": [
+        "Farms using ordinary fertiliser also reported doubled yields that year",
+        "The fertiliser is sold in large bags",
+        "Farmers like the company's slogan",
+        "The fertiliser is made in a factory"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "If yields also doubled without the new fertiliser, the doubling cannot be attributed to it.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "Many road accidents occur because of overspeeding. Which course of action is most appropriate?",
+      "options": [
+        "Ban all vehicles",
+        "Install speed cameras and enforce speed limits",
+        "Ignore the problem",
+        "Close all roads at night"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Enforcing limits directly targets overspeeding without unreasonable side effects.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "Statement I: The price of tomatoes rose sharply this month. Statement II: Heavy floods destroyed tomato crops in the main growing areas. Which relationship is most likely?",
+      "options": [
+        "Statement I is the cause and Statement II is its effect",
+        "Both are independent and unrelated",
+        "Statement II is the cause and Statement I is its effect",
+        "Both are effects of a cause not stated"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Crop destruction reduces supply, which raises prices.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "Every member of the chess club attended Saturday's tournament. Faiza did not attend. Which is certainly true?",
+      "options": [
+        "The tournament was cancelled",
+        "Faiza dislikes chess",
+        "Some members were absent",
+        "Faiza is not a member of the chess club"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Since all members attended, a person who did not attend cannot be a member.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "No reptile is warm-blooded. Some animals in the zoo are reptiles. Which must be true?",
+      "options": [
+        "Some animals in the zoo are not warm-blooded",
+        "All zoo animals are reptiles",
+        "No zoo animal is warm-blooded",
+        "Some reptiles are not in the zoo"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The reptiles in the zoo are animals that are not warm-blooded.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "A student must score at least 50 percent in each paper to pass. Nadia scored 62, 48 and 70 percent in three papers. What follows?",
+      "options": [
+        "Nadia passed because her average is above 50 percent",
+        "Nadia did not pass",
+        "Nadia passed because two papers were above 50 percent",
+        "Nadia's result cannot be determined"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The rule applies to each paper, and 48 percent is below the minimum, so she did not pass.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "The request is: Please wear helmets while riding motorcycles. Assumption I: Helmets can protect riders from injury. Assumption II: Every rider will obey this request. Which assumption is implicit?",
+      "options": [
+        "Only II is implicit",
+        "Both I and II are implicit",
+        "Only I is implicit",
+        "Neither is implicit"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "A request makes sense only if helmets help, but it does not assume that everyone will comply.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    },
+    {
+      "question": "In a class, everyone who plays cricket also plays football, and some who play football play hockey. Which statement is definitely true?",
+      "options": [
+        "Some cricket players play hockey",
+        "Everyone who plays hockey plays cricket",
+        "All football players play cricket",
+        "Anyone who does not play football does not play cricket"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The contrapositive of every cricket player plays football is that a non-football player is not a cricket player.",
+      "subject": "nat_ie_analytical",
+      "unit_id": "nat_ie_analytical/unit/B",
+      "topic_id": "nat_ie_analytical/unit/B/topic/statements-based",
+      "slo_reference": "B2",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference B2."
+    }
+  ]
+}

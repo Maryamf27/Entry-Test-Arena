@@ -20,7 +20,9 @@ const TRACKS = {
   },
   nts_nat: {
     syllabus: "data/nts-nat-ie-syllabus.json",
-    datasets: ["nat_ie_english", "nat_ie_analytical", "nat_ie_quantitative", "nat_ie_physics", "nat_ie_chemistry", "nat_ie_mathematics"].map((subject) => `scraper/output/${subject}/authored-questions.json`),
+    // NAT-IE Physics, Chemistry and Mathematics are served from reviewed ECAT questions linked by
+    // migration 20261129000100 (see docs/nat-ie-workflow.md), so only the skill sections are imported here.
+    datasets: ["nat_ie_english", "nat_ie_analytical", "nat_ie_quantitative"].map((subject) => `scraper/output/${subject}/authored-questions.json`),
   },
 } as const;
 

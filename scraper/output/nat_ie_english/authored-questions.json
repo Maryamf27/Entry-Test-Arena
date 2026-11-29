@@ -1,0 +1,737 @@
+{
+  "schema_version": 1,
+  "reference_scheme": "subject/unit/{unit_number}/topic/{topic_slug}",
+  "answer_index_base": 0,
+  "metadata": {
+    "exam_key": "nts_nat",
+    "category_key": "nat_ie",
+    "syllabus_source_url": "https://nts.org.pk/Products/NTSNAT/nat-paper-pattern.php",
+    "syllabus_source_urls": [
+      "https://nts.org.pk/Products/NTSNAT/nat-paper-pattern.php"
+    ],
+    "verification_status": "verified",
+    "coverage_status": "partial_official_pattern"
+  },
+  "questions": [
+    {
+      "question": "The scientist's evidence was so ______ that even her harshest critics could find no flaw in it.",
+      "options": [
+        "dubious",
+        "flimsy",
+        "convincing",
+        "ambiguous"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Critics who cannot find a flaw are facing evidence that is convincing; the other options describe weak evidence.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/sentence-completion",
+      "slo_reference": "A1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A1."
+    },
+    {
+      "question": "The road was so ______ with ice that the driver proceeded with extreme caution.",
+      "options": [
+        "spacious",
+        "negligible",
+        "hospitable",
+        "treacherous"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Ice makes a road dangerous, so treacherous fits the need for extreme caution.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/sentence-completion",
+      "slo_reference": "A1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A1."
+    },
+    {
+      "question": "Ali is so ______ that he never takes a decision without consulting everyone concerned.",
+      "options": [
+        "cautious",
+        "reckless",
+        "arrogant",
+        "stubborn"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Consulting everyone before deciding shows caution, the opposite of recklessness or arrogance.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/sentence-completion",
+      "slo_reference": "A1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A1."
+    },
+    {
+      "question": "Not only did the committee reject the proposal, ______ it also criticised the way it was presented.",
+      "options": [
+        "and",
+        "but",
+        "so",
+        "although"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The correlative pair is \"not only ... but also\", so \"but\" completes the sentence.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/sentence-completion",
+      "slo_reference": "A1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A1."
+    },
+    {
+      "question": "Hardly had the speaker begun ______ the lights went out.",
+      "options": [
+        "than",
+        "after",
+        "when",
+        "until"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "\"Hardly\" is followed by \"when\" in this construction; \"than\" goes with \"no sooner\".",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/sentence-completion",
+      "slo_reference": "A1",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A1."
+    },
+    {
+      "question": "The manager, together with his assistants, ______ preparing the annual report.",
+      "options": [
+        "are",
+        "were",
+        "have been",
+        "is"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The subject is the singular \"manager\"; the phrase \"together with his assistants\" does not change the verb number.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/sentence-completion",
+      "slo_reference": "A1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A1."
+    },
+    {
+      "question": "If I ______ you, I would accept the scholarship offer.",
+      "options": [
+        "were",
+        "am",
+        "had been",
+        "would be"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "A present unreal condition uses \"were\" in the if-clause.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/sentence-completion",
+      "slo_reference": "A1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A1."
+    },
+    {
+      "question": "The new policy has been widely ______ for failing to protect small farmers.",
+      "options": [
+        "applauded",
+        "criticised",
+        "inherited",
+        "rehearsed"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Failing to protect farmers would draw criticism, not applause.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/sentence-completion",
+      "slo_reference": "A1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A1."
+    },
+    {
+      "question": "She spoke so ______ that the students in the back rows could not hear a word.",
+      "options": [
+        "loudly",
+        "clearly",
+        "softly",
+        "boldly"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Not being heard at the back means she spoke softly.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/sentence-completion",
+      "slo_reference": "A1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A1."
+    },
+    {
+      "question": "The villagers were grateful ______ the engineer for rebuilding the bridge.",
+      "options": [
+        "at",
+        "with",
+        "against",
+        "to"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The correct preposition after \"grateful\" before a person is \"to\".",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/sentence-completion",
+      "slo_reference": "A1",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A1."
+    },
+    {
+      "question": "Book : Library :: Painting : ?",
+      "options": [
+        "Canvas",
+        "Artist",
+        "Gallery",
+        "Frame"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "A library is where books are kept and displayed; a gallery is where paintings are kept and displayed.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/analogy",
+      "slo_reference": "A2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A2."
+    },
+    {
+      "question": "Doctor : Hospital :: Teacher : ?",
+      "options": [
+        "Student",
+        "Chalk",
+        "Lesson",
+        "School"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "A doctor works in a hospital in the way a teacher works in a school.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/analogy",
+      "slo_reference": "A2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A2."
+    },
+    {
+      "question": "Hot : Cold :: Expand : ?",
+      "options": [
+        "Contract",
+        "Heat",
+        "Grow",
+        "Stretch"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The pairs are opposites, and the opposite of expand is contract.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/analogy",
+      "slo_reference": "A2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A2."
+    },
+    {
+      "question": "Pen : Write :: Knife : ?",
+      "options": [
+        "Sharp",
+        "Cut",
+        "Steel",
+        "Kitchen"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The relationship is tool to its main function, and a knife is used to cut.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/analogy",
+      "slo_reference": "A2",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A2."
+    },
+    {
+      "question": "Fear : Terror :: Anger : ?",
+      "options": [
+        "Calm",
+        "Joy",
+        "Rage",
+        "Silence"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Terror is an extreme degree of fear, and rage is an extreme degree of anger.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/analogy",
+      "slo_reference": "A2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A2."
+    },
+    {
+      "question": "Orchestra : Conductor :: Ship : ?",
+      "options": [
+        "Sailor",
+        "Harbour",
+        "Anchor",
+        "Captain"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "A conductor leads an orchestra in the way a captain leads a ship.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/analogy",
+      "slo_reference": "A2",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A2."
+    },
+    {
+      "question": "Choose the word opposite in meaning to BENEVOLENT.",
+      "options": [
+        "generous",
+        "kind",
+        "charitable",
+        "malevolent"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Benevolent means well-meaning, so malevolent (wishing harm) is its opposite.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/antonym",
+      "slo_reference": "A3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A3."
+    },
+    {
+      "question": "Choose the word opposite in meaning to SCARCE.",
+      "options": [
+        "abundant",
+        "rare",
+        "limited",
+        "meagre"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Scarce means in short supply; abundant means plentiful.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/antonym",
+      "slo_reference": "A3",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A3."
+    },
+    {
+      "question": "Choose the word opposite in meaning to CANDID.",
+      "options": [
+        "honest",
+        "evasive",
+        "blunt",
+        "open"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Candid means frank and direct, so evasive is the opposite.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/antonym",
+      "slo_reference": "A3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A3."
+    },
+    {
+      "question": "Choose the word opposite in meaning to TRANSIENT.",
+      "options": [
+        "brief",
+        "fleeting",
+        "permanent",
+        "momentary"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Transient means lasting only a short time; permanent means lasting.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/antonym",
+      "slo_reference": "A3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A3."
+    },
+    {
+      "question": "Choose the word opposite in meaning to FRUGAL.",
+      "options": [
+        "thrifty",
+        "economical",
+        "careful",
+        "extravagant"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Frugal means sparing with money, and extravagant means wasteful with it.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/antonym",
+      "slo_reference": "A3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A3."
+    },
+    {
+      "question": "Choose the word opposite in meaning to HOSTILE.",
+      "options": [
+        "friendly",
+        "aggressive",
+        "bitter",
+        "cruel"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Hostile means unfriendly or antagonistic, so friendly is the opposite.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/antonym",
+      "slo_reference": "A3",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A3."
+    },
+    {
+      "question": "Choose the word opposite in meaning to DILIGENT.",
+      "options": [
+        "industrious",
+        "indolent",
+        "hardworking",
+        "careful"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Diligent means hardworking, and indolent means lazy.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/antonym",
+      "slo_reference": "A3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A3."
+    },
+    {
+      "question": "Choose the word opposite in meaning to OBSCURE.",
+      "options": [
+        "hidden",
+        "vague",
+        "clear",
+        "dim"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Obscure means unclear or not easily understood, so clear is the opposite.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/antonym",
+      "slo_reference": "A3",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A3."
+    },
+    {
+      "question": "Solar panels convert sunlight directly into electricity. Unlike coal plants, they release no smoke while operating, although making them requires energy and raw materials. According to the passage, what is true of solar panels while they operate?",
+      "options": [
+        "They burn coal",
+        "They need sunlight to be stored as smoke",
+        "They use raw materials to run",
+        "They release no smoke"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The passage says they release no smoke while operating; raw materials are needed only for making them.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/comprehension",
+      "slo_reference": "A4",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A4."
+    },
+    {
+      "question": "Hira practises the violin for two hours every evening. Her teacher says that although talent matters, steady practice is what turns promise into skill. What is the teacher's main point?",
+      "options": [
+        "Steady practice develops skill",
+        "Talent is unnecessary",
+        "Violins are hard to learn",
+        "Evenings are the best time to study"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The teacher says practice turns promise into skill, which is the central claim.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/comprehension",
+      "slo_reference": "A4",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A4."
+    },
+    {
+      "question": "The town library, once nearly empty, now fills each afternoon after volunteers began free reading classes for children. What most likely caused the change?",
+      "options": [
+        "A larger building",
+        "Volunteer-run reading classes",
+        "Lower taxes",
+        "Fewer children in town"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The passage links the change to the start of free reading classes by volunteers.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/comprehension",
+      "slo_reference": "A4",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A4."
+    },
+    {
+      "question": "Although the experiment failed, Dr. Rana was not discouraged; she noted every result carefully and began planning a revised method. The passage suggests that Dr. Rana is",
+      "options": [
+        "careless",
+        "easily discouraged",
+        "persistent",
+        "indifferent"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Planning a revised method after failure shows persistence.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/comprehension",
+      "slo_reference": "A4",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A4."
+    },
+    {
+      "question": "The old bridge was so fragile that engineers forbade heavy trucks from crossing it. In the passage, the word fragile most nearly means",
+      "options": [
+        "extremely long",
+        "very expensive",
+        "recently built",
+        "easily damaged"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Banning heavy trucks implies the bridge could be damaged easily.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/comprehension",
+      "slo_reference": "A4",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A4."
+    },
+    {
+      "question": "Many people believe that the more hours a student studies, the better the results. Yet research shows that sleep-deprived students remember less than rested ones who study fewer hours. The passage suggests that",
+      "options": [
+        "adequate sleep supports learning",
+        "longer study always raises scores",
+        "rested students need not study",
+        "memory is unaffected by sleep"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "Rested students who study less remember more, so sleep supports learning.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/comprehension",
+      "slo_reference": "A4",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A4."
+    },
+    {
+      "question": "Water boils at 100 degrees Celsius at sea level, but at higher altitudes the lower air pressure makes it boil at a lower temperature. Why does water boil at a lower temperature on a mountain?",
+      "options": [
+        "The air is warmer",
+        "The air pressure is lower",
+        "The water contains more salt",
+        "The mountain is closer to the sea"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "The passage attributes the lower boiling point to lower air pressure.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/comprehension",
+      "slo_reference": "A4",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A4."
+    },
+    {
+      "question": "Zara wanted to open a small bakery. She saved money for three years, took a baking course, and tested recipes on neighbours before renting a shop. Which statement best describes her approach?",
+      "options": [
+        "She acted on impulse",
+        "She relied on luck",
+        "She prepared step by step",
+        "She gave up early"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Saving, training and testing before renting shows careful preparation.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/comprehension",
+      "slo_reference": "A4",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A4."
+    },
+    {
+      "question": "Not everything that is popular is beneficial; some trends spread quickly simply because they are entertaining, not because they are useful. The author implies that popularity",
+      "options": [
+        "proves value",
+        "is always harmful",
+        "is rare",
+        "does not guarantee usefulness"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "The author separates popularity from usefulness, so popularity alone does not prove benefit.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/comprehension",
+      "slo_reference": "A4",
+      "difficulty": "hard",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A4."
+    },
+    {
+      "question": "Honeybees visit flowers to collect nectar, and in doing so carry pollen from one flower to another. This pollination allows many plants to produce fruit and seeds. The passage is mainly about",
+      "options": [
+        "the role of bees in pollination",
+        "how honey is made",
+        "the types of flowers",
+        "the seasons of the year"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "The passage centres on bees moving pollen and enabling plants to reproduce.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/comprehension",
+      "slo_reference": "A4",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A4."
+    },
+    {
+      "question": "Choose the word closest in meaning to METICULOUS.",
+      "options": [
+        "careless",
+        "hasty",
+        "painstaking",
+        "rude"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Meticulous means showing great attention to detail, which is painstaking.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/synonym",
+      "slo_reference": "A5",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A5."
+    },
+    {
+      "question": "Choose the word closest in meaning to EMINENT.",
+      "options": [
+        "ordinary",
+        "hidden",
+        "humble",
+        "distinguished"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Eminent means famous and respected within a field.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/synonym",
+      "slo_reference": "A5",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A5."
+    },
+    {
+      "question": "Choose the word closest in meaning to AUGMENT.",
+      "options": [
+        "increase",
+        "reduce",
+        "cancel",
+        "repeat"
+      ],
+      "correct_answer_index": 0,
+      "explanation": "To augment is to make greater, which is to increase.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/synonym",
+      "slo_reference": "A5",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A5."
+    },
+    {
+      "question": "Choose the word closest in meaning to CONCISE.",
+      "options": [
+        "lengthy",
+        "brief",
+        "vague",
+        "complex"
+      ],
+      "correct_answer_index": 1,
+      "explanation": "Concise means expressing much in few words, so brief is closest.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/synonym",
+      "slo_reference": "A5",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A5."
+    },
+    {
+      "question": "Choose the word closest in meaning to PRUDENT.",
+      "options": [
+        "foolish",
+        "angry",
+        "sensible",
+        "greedy"
+      ],
+      "correct_answer_index": 2,
+      "explanation": "Prudent means acting with care and good judgement, so sensible is closest.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/synonym",
+      "slo_reference": "A5",
+      "difficulty": "medium",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A5."
+    },
+    {
+      "question": "Choose the word closest in meaning to VIGILANT.",
+      "options": [
+        "sleepy",
+        "careless",
+        "confused",
+        "watchful"
+      ],
+      "correct_answer_index": 3,
+      "explanation": "Vigilant means keeping careful watch for danger.",
+      "subject": "nat_ie_english",
+      "unit_id": "nat_ie_english/unit/A",
+      "topic_id": "nat_ie_english/unit/A/topic/synonym",
+      "slo_reference": "A5",
+      "difficulty": "easy",
+      "source_type": "original",
+      "source_reference": "MDCAT Arena original item; independently authored against NTS NAT-IE official pattern reference A5."
+    }
+  ]
+}

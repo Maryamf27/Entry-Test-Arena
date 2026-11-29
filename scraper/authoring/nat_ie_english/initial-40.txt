@@ -1,0 +1,53 @@
+# Original NAT-IE English practice set (first batch, 40 items).
+# Subtopic counts are twice the NTS pattern: A1 10, A2 6, A3 8, A4 10, A5 6.
+# @ values are the official NTS pattern subtopic codes. All items are original.
+
+@ A1
+E|The scientist's evidence was so ______ that even her harshest critics could find no flaw in it.|convincing|dubious|flimsy|ambiguous|Critics who cannot find a flaw are facing evidence that is convincing; the other options describe weak evidence.
+M|The road was so ______ with ice that the driver proceeded with extreme caution.|treacherous|spacious|negligible|hospitable|Ice makes a road dangerous, so treacherous fits the need for extreme caution.
+M|Ali is so ______ that he never takes a decision without consulting everyone concerned.|cautious|reckless|arrogant|stubborn|Consulting everyone before deciding shows caution, the opposite of recklessness or arrogance.
+M|Not only did the committee reject the proposal, ______ it also criticised the way it was presented.|but|and|so|although|The correlative pair is "not only ... but also", so "but" completes the sentence.
+M|Hardly had the speaker begun ______ the lights went out.|when|than|after|until|"Hardly" is followed by "when" in this construction; "than" goes with "no sooner".
+E|The manager, together with his assistants, ______ preparing the annual report.|is|are|were|have been|The subject is the singular "manager"; the phrase "together with his assistants" does not change the verb number.
+E|If I ______ you, I would accept the scholarship offer.|were|am|had been|would be|A present unreal condition uses "were" in the if-clause.
+E|The new policy has been widely ______ for failing to protect small farmers.|criticised|applauded|inherited|rehearsed|Failing to protect farmers would draw criticism, not applause.
+E|She spoke so ______ that the students in the back rows could not hear a word.|softly|loudly|clearly|boldly|Not being heard at the back means she spoke softly.
+E|The villagers were grateful ______ the engineer for rebuilding the bridge.|to|at|with|against|The correct preposition after "grateful" before a person is "to".
+
+@ A2
+E|Book : Library :: Painting : ?|Gallery|Canvas|Artist|Frame|A library is where books are kept and displayed; a gallery is where paintings are kept and displayed.
+E|Doctor : Hospital :: Teacher : ?|School|Student|Chalk|Lesson|A doctor works in a hospital in the way a teacher works in a school.
+E|Hot : Cold :: Expand : ?|Contract|Heat|Grow|Stretch|The pairs are opposites, and the opposite of expand is contract.
+E|Pen : Write :: Knife : ?|Cut|Sharp|Steel|Kitchen|The relationship is tool to its main function, and a knife is used to cut.
+M|Fear : Terror :: Anger : ?|Rage|Calm|Joy|Silence|Terror is an extreme degree of fear, and rage is an extreme degree of anger.
+M|Orchestra : Conductor :: Ship : ?|Captain|Sailor|Harbour|Anchor|A conductor leads an orchestra in the way a captain leads a ship.
+
+@ A3
+M|Choose the word opposite in meaning to BENEVOLENT.|malevolent|generous|kind|charitable|Benevolent means well-meaning, so malevolent (wishing harm) is its opposite.
+E|Choose the word opposite in meaning to SCARCE.|abundant|rare|limited|meagre|Scarce means in short supply; abundant means plentiful.
+M|Choose the word opposite in meaning to CANDID.|evasive|honest|blunt|open|Candid means frank and direct, so evasive is the opposite.
+M|Choose the word opposite in meaning to TRANSIENT.|permanent|brief|fleeting|momentary|Transient means lasting only a short time; permanent means lasting.
+M|Choose the word opposite in meaning to FRUGAL.|extravagant|thrifty|economical|careful|Frugal means sparing with money, and extravagant means wasteful with it.
+E|Choose the word opposite in meaning to HOSTILE.|friendly|aggressive|bitter|cruel|Hostile means unfriendly or antagonistic, so friendly is the opposite.
+M|Choose the word opposite in meaning to DILIGENT.|indolent|industrious|hardworking|careful|Diligent means hardworking, and indolent means lazy.
+M|Choose the word opposite in meaning to OBSCURE.|clear|hidden|vague|dim|Obscure means unclear or not easily understood, so clear is the opposite.
+
+@ A4
+E|Solar panels convert sunlight directly into electricity. Unlike coal plants, they release no smoke while operating, although making them requires energy and raw materials. According to the passage, what is true of solar panels while they operate?|They release no smoke|They burn coal|They need sunlight to be stored as smoke|They use raw materials to run|The passage says they release no smoke while operating; raw materials are needed only for making them.
+M|Hira practises the violin for two hours every evening. Her teacher says that although talent matters, steady practice is what turns promise into skill. What is the teacher's main point?|Steady practice develops skill|Talent is unnecessary|Violins are hard to learn|Evenings are the best time to study|The teacher says practice turns promise into skill, which is the central claim.
+M|The town library, once nearly empty, now fills each afternoon after volunteers began free reading classes for children. What most likely caused the change?|Volunteer-run reading classes|A larger building|Lower taxes|Fewer children in town|The passage links the change to the start of free reading classes by volunteers.
+M|Although the experiment failed, Dr. Rana was not discouraged; she noted every result carefully and began planning a revised method. The passage suggests that Dr. Rana is|persistent|careless|easily discouraged|indifferent|Planning a revised method after failure shows persistence.
+E|The old bridge was so fragile that engineers forbade heavy trucks from crossing it. In the passage, the word fragile most nearly means|easily damaged|extremely long|very expensive|recently built|Banning heavy trucks implies the bridge could be damaged easily.
+M|Many people believe that the more hours a student studies, the better the results. Yet research shows that sleep-deprived students remember less than rested ones who study fewer hours. The passage suggests that|adequate sleep supports learning|longer study always raises scores|rested students need not study|memory is unaffected by sleep|Rested students who study less remember more, so sleep supports learning.
+E|Water boils at 100 degrees Celsius at sea level, but at higher altitudes the lower air pressure makes it boil at a lower temperature. Why does water boil at a lower temperature on a mountain?|The air pressure is lower|The air is warmer|The water contains more salt|The mountain is closer to the sea|The passage attributes the lower boiling point to lower air pressure.
+M|Zara wanted to open a small bakery. She saved money for three years, took a baking course, and tested recipes on neighbours before renting a shop. Which statement best describes her approach?|She prepared step by step|She acted on impulse|She relied on luck|She gave up early|Saving, training and testing before renting shows careful preparation.
+H|Not everything that is popular is beneficial; some trends spread quickly simply because they are entertaining, not because they are useful. The author implies that popularity|does not guarantee usefulness|proves value|is always harmful|is rare|The author separates popularity from usefulness, so popularity alone does not prove benefit.
+E|Honeybees visit flowers to collect nectar, and in doing so carry pollen from one flower to another. This pollination allows many plants to produce fruit and seeds. The passage is mainly about|the role of bees in pollination|how honey is made|the types of flowers|the seasons of the year|The passage centres on bees moving pollen and enabling plants to reproduce.
+
+@ A5
+M|Choose the word closest in meaning to METICULOUS.|painstaking|careless|hasty|rude|Meticulous means showing great attention to detail, which is painstaking.
+M|Choose the word closest in meaning to EMINENT.|distinguished|ordinary|hidden|humble|Eminent means famous and respected within a field.
+E|Choose the word closest in meaning to AUGMENT.|increase|reduce|cancel|repeat|To augment is to make greater, which is to increase.
+E|Choose the word closest in meaning to CONCISE.|brief|lengthy|vague|complex|Concise means expressing much in few words, so brief is closest.
+M|Choose the word closest in meaning to PRUDENT.|sensible|foolish|angry|greedy|Prudent means acting with care and good judgement, so sensible is closest.
+E|Choose the word closest in meaning to VIGILANT.|watchful|sleepy|careless|confused|Vigilant means keeping careful watch for danger.

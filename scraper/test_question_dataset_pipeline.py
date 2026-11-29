@@ -217,5 +217,50 @@ class BuilderTests(unittest.TestCase):
         self.assertEqual(output["metadata"]["syllabus_source_url"], "https://ecat.uet.edu.pk/general/ecat")
 
 
+class NatAuthoredBankTests(unittest.TestCase):
+    """The committed NAT-IE skill-section datasets must cover the official pattern."""
+
+    SKILL_SUBJECTS = ("nat_ie_english", "nat_ie_analytical", "nat_ie_quantitative")
+
+    def _pattern_counts(self):
+        syllabus = load_json(NAT_IE)
+        counts = {}
+        for subject in syllabus["subjects"]:
+            for unit in subject["official_units"]:
+                for topic in unit["topics"]:
+                    for reference in topic["slos"]:
+                        counts[(subject["id"], reference["id"])] = reference["question_count"]
+        return syllabus, counts
+
+    def test_skill_section_datasets_validate_and_cover_every_pattern_subtopic(self):
+        syllabus, pattern = self._pattern_counts()
+        for subject in self.SKILL_SUBJECTS:
+            with self.subTest(subject=subject):
+                dataset = load_json(PROJECT_DIR / "scraper/output" / subject / "authored-questions.json")
+                self.assertEqual(validate_dataset(dataset, syllabus), [])
+                self.assertEqual(dataset["metadata"]["exam_key"], "nts_nat")
+                actual = {}
+                for question in dataset["questions"]:
+                    actual[question["slo_reference"]] = actual.get(question["slo_reference"], 0) + 1
+                for (owner, reference), required in pattern.items():
+                    if owner == subject:
+                        # A full mock needs at least the published count per subtopic.
+                        self.assertGreaterEqual(actual.get(reference, 0), required, reference)
+
+    def test_each_skill_section_can_fill_a_full_mock_section(self):
+        for subject in self.SKILL_SUBJECTS:
+            dataset = load_json(PROJECT_DIR / "scraper/output" / subject / "authored-questions.json")
+            self.assertGreaterEqual(len(dataset["questions"]), 20, subject)
+
+    def test_quantitative_answers_are_machine_checked(self):
+        import subprocess
+        import sys
+        result = subprocess.run(
+            [sys.executable, str(PROJECT_DIR / "scraper" / "check_nat_quantitative.py")],
+            capture_output=True, text=True,
+        )
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+
 if __name__ == "__main__":
     unittest.main()
