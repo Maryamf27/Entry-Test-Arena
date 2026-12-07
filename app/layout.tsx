@@ -15,13 +15,31 @@ const nunitoSans = Nunito_Sans({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://entry-test-arena.vercel.app/"),
   title: {
     default: "MDCAT Arena",
     template: "%s · MDCAT Arena",
   },
   description:
     "Prepare for MDCAT, UET ECAT Pre-Engineering, and NTS NAT-IE with subject practice, timed mock examinations, and saved results.",
+  openGraph: {
+    title: "Entry Tests Arena",
+    description:
+      "Prepare for MDCAT, UET ECAT Pre-Engineering, and NTS NAT-IE with subject practice, timed mock examinations, and saved results.",
+    url: "/",
+    siteName: "Entry Tests Arena",
+    images: [
+      {
+        url: "/og-image.png", // Change extension if it's .jpg or .webp
+        width: 1200,
+        height: 630,
+        alt: "Entry Tests Arena Preview",
+      },
+    ],
+    type: "website",
+  },
 };
+
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
