@@ -8,7 +8,7 @@ A focused exam-preparation platform for **MDCAT**, **UET ECAT (Pre-Engineering)*
 
 <br />
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-mdcat--arena--zeta.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mdcat-arena-zeta.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-mdcat--arena--zeta.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://entry-test-arena.vercel.app/)
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -16,7 +16,7 @@ A focused exam-preparation platform for **MDCAT**, **UET ECAT (Pre-Engineering)*
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-[**Live Demo**](https://mdcat-arena-zeta.vercel.app/) · [**Features**](#-features) · [**Getting Started**](#-getting-started) · [**Roadmap**](#-roadmap)
+[**Live Demo**]((https://entry-test-arena.vercel.app/)) · [**Features**](#-features) · [**Getting Started**](#-getting-started) · [**Roadmap**](#-roadmap)
 
 </div>
 
